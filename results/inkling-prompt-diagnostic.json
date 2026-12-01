@@ -1,0 +1,2771 @@
+{
+  "provenance": "measured",
+  "model": "ggml-org/TML-d24-varloop-research-GGUF",
+  "model_revision": "7af7f5e17b57395455bd8a37d8cfefa98824ca6e",
+  "gguf_sha256": "e9f70a167e54794bebce2d456b2118730b74fa7c35e23cb1abd4378f66b17bb2",
+  "llama_cpp": "version: 1.0.0-dev (build 12651, commit f5e6915c2)\nbuilt with AppleClang 21.0.0.21000101 for Darwin arm64",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "passes": 3,
+  "verified_layer_applications": 48,
+  "context": 512,
+  "temperature": 0,
+  "seed": 1729,
+  "reasoning_effort": "none",
+  "cache_prompt": false,
+  "selection": "First three original pilot examples per hop count",
+  "graph_suffix_format": "Edges: {edges}\nStart: {start}\nHops: {hops}",
+  "modes": {
+    "constrained_letter": {
+      "instruction": "Follow the directed edges for exactly the given number of hops. Reply with just the final node letter.",
+      "grammar": "root ::= [A-L]",
+      "max_tokens": 4
+    },
+    "free_letter": {
+      "instruction": "Follow the directed edges for exactly the given number of hops. Reply with just the final node letter.",
+      "grammar": null,
+      "max_tokens": 16
+    },
+    "written_path": {
+      "instruction": "Follow the directed edges for exactly the given number of hops. Write the visited nodes in order, starting with the start node. Use one line beginning with Path: and put -> between consecutive node letters.",
+      "grammar": null,
+      "max_tokens": 48
+    }
+  },
+  "cases": [
+    {
+      "id": "test-h1-01",
+      "hops": 1,
+      "edges": [
+        [
+          "K",
+          "G"
+        ],
+        [
+          "B",
+          "J"
+        ],
+        [
+          "L",
+          "C"
+        ],
+        [
+          "D",
+          "K"
+        ],
+        [
+          "G",
+          "H"
+        ],
+        [
+          "H",
+          "B"
+        ],
+        [
+          "C",
+          "I"
+        ],
+        [
+          "E",
+          "L"
+        ],
+        [
+          "J",
+          "A"
+        ],
+        [
+          "A",
+          "E"
+        ],
+        [
+          "I",
+          "F"
+        ],
+        [
+          "F",
+          "D"
+        ]
+      ],
+      "start": "L",
+      "target": "C"
+    },
+    {
+      "id": "test-h1-02",
+      "hops": 1,
+      "edges": [
+        [
+          "L",
+          "J"
+        ],
+        [
+          "I",
+          "H"
+        ],
+        [
+          "D",
+          "F"
+        ],
+        [
+          "G",
+          "E"
+        ],
+        [
+          "K",
+          "I"
+        ],
+        [
+          "A",
+          "D"
+        ],
+        [
+          "B",
+          "K"
+        ],
+        [
+          "E",
+          "B"
+        ],
+        [
+          "F",
+          "G"
+        ],
+        [
+          "J",
+          "C"
+        ],
+        [
+          "H",
+          "L"
+        ],
+        [
+          "C",
+          "A"
+        ]
+      ],
+      "start": "A",
+      "target": "D"
+    },
+    {
+      "id": "test-h1-03",
+      "hops": 1,
+      "edges": [
+        [
+          "J",
+          "H"
+        ],
+        [
+          "I",
+          "G"
+        ],
+        [
+          "G",
+          "A"
+        ],
+        [
+          "D",
+          "F"
+        ],
+        [
+          "A",
+          "K"
+        ],
+        [
+          "K",
+          "J"
+        ],
+        [
+          "E",
+          "I"
+        ],
+        [
+          "C",
+          "B"
+        ],
+        [
+          "L",
+          "C"
+        ],
+        [
+          "H",
+          "D"
+        ],
+        [
+          "F",
+          "L"
+        ],
+        [
+          "B",
+          "E"
+        ]
+      ],
+      "start": "D",
+      "target": "F"
+    },
+    {
+      "id": "test-h2-01",
+      "hops": 2,
+      "edges": [
+        [
+          "G",
+          "D"
+        ],
+        [
+          "F",
+          "L"
+        ],
+        [
+          "B",
+          "J"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "H",
+          "B"
+        ],
+        [
+          "L",
+          "E"
+        ],
+        [
+          "D",
+          "F"
+        ],
+        [
+          "C",
+          "A"
+        ],
+        [
+          "E",
+          "K"
+        ],
+        [
+          "I",
+          "G"
+        ],
+        [
+          "A",
+          "H"
+        ],
+        [
+          "K",
+          "C"
+        ]
+      ],
+      "start": "K",
+      "target": "A"
+    },
+    {
+      "id": "test-h2-02",
+      "hops": 2,
+      "edges": [
+        [
+          "K",
+          "L"
+        ],
+        [
+          "L",
+          "A"
+        ],
+        [
+          "J",
+          "C"
+        ],
+        [
+          "D",
+          "F"
+        ],
+        [
+          "I",
+          "E"
+        ],
+        [
+          "H",
+          "G"
+        ],
+        [
+          "F",
+          "H"
+        ],
+        [
+          "G",
+          "I"
+        ],
+        [
+          "B",
+          "J"
+        ],
+        [
+          "E",
+          "K"
+        ],
+        [
+          "C",
+          "D"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "start": "I",
+      "target": "K"
+    },
+    {
+      "id": "test-h2-03",
+      "hops": 2,
+      "edges": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "F"
+        ],
+        [
+          "G",
+          "L"
+        ],
+        [
+          "C",
+          "A"
+        ],
+        [
+          "E",
+          "K"
+        ],
+        [
+          "J",
+          "D"
+        ],
+        [
+          "H",
+          "E"
+        ],
+        [
+          "K",
+          "G"
+        ],
+        [
+          "L",
+          "J"
+        ],
+        [
+          "D",
+          "I"
+        ],
+        [
+          "I",
+          "C"
+        ],
+        [
+          "F",
+          "H"
+        ]
+      ],
+      "start": "A",
+      "target": "F"
+    },
+    {
+      "id": "test-h3-01",
+      "hops": 3,
+      "edges": [
+        [
+          "D",
+          "A"
+        ],
+        [
+          "L",
+          "K"
+        ],
+        [
+          "B",
+          "I"
+        ],
+        [
+          "E",
+          "F"
+        ],
+        [
+          "A",
+          "J"
+        ],
+        [
+          "I",
+          "H"
+        ],
+        [
+          "F",
+          "L"
+        ],
+        [
+          "K",
+          "C"
+        ],
+        [
+          "J",
+          "G"
+        ],
+        [
+          "G",
+          "E"
+        ],
+        [
+          "C",
+          "B"
+        ],
+        [
+          "H",
+          "D"
+        ]
+      ],
+      "start": "A",
+      "target": "E"
+    },
+    {
+      "id": "test-h3-02",
+      "hops": 3,
+      "edges": [
+        [
+          "L",
+          "D"
+        ],
+        [
+          "H",
+          "L"
+        ],
+        [
+          "A",
+          "F"
+        ],
+        [
+          "E",
+          "G"
+        ],
+        [
+          "K",
+          "I"
+        ],
+        [
+          "F",
+          "B"
+        ],
+        [
+          "J",
+          "E"
+        ],
+        [
+          "B",
+          "K"
+        ],
+        [
+          "G",
+          "H"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "I",
+          "C"
+        ],
+        [
+          "C",
+          "J"
+        ]
+      ],
+      "start": "L",
+      "target": "F"
+    },
+    {
+      "id": "test-h3-03",
+      "hops": 3,
+      "edges": [
+        [
+          "G",
+          "B"
+        ],
+        [
+          "K",
+          "I"
+        ],
+        [
+          "L",
+          "K"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "B",
+          "J"
+        ],
+        [
+          "F",
+          "L"
+        ],
+        [
+          "C",
+          "D"
+        ],
+        [
+          "J",
+          "C"
+        ],
+        [
+          "I",
+          "E"
+        ],
+        [
+          "E",
+          "G"
+        ],
+        [
+          "H",
+          "F"
+        ],
+        [
+          "A",
+          "H"
+        ]
+      ],
+      "start": "E",
+      "target": "J"
+    },
+    {
+      "id": "test-h4-01",
+      "hops": 4,
+      "edges": [
+        [
+          "C",
+          "L"
+        ],
+        [
+          "E",
+          "F"
+        ],
+        [
+          "I",
+          "G"
+        ],
+        [
+          "J",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ],
+        [
+          "D",
+          "H"
+        ],
+        [
+          "L",
+          "K"
+        ],
+        [
+          "H",
+          "I"
+        ],
+        [
+          "G",
+          "E"
+        ],
+        [
+          "F",
+          "J"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "K",
+          "A"
+        ]
+      ],
+      "start": "G",
+      "target": "C"
+    },
+    {
+      "id": "test-h4-02",
+      "hops": 4,
+      "edges": [
+        [
+          "E",
+          "F"
+        ],
+        [
+          "L",
+          "H"
+        ],
+        [
+          "G",
+          "C"
+        ],
+        [
+          "F",
+          "I"
+        ],
+        [
+          "C",
+          "K"
+        ],
+        [
+          "K",
+          "J"
+        ],
+        [
+          "I",
+          "D"
+        ],
+        [
+          "B",
+          "L"
+        ],
+        [
+          "J",
+          "A"
+        ],
+        [
+          "D",
+          "G"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "H",
+          "E"
+        ]
+      ],
+      "start": "H",
+      "target": "D"
+    },
+    {
+      "id": "test-h4-03",
+      "hops": 4,
+      "edges": [
+        [
+          "K",
+          "J"
+        ],
+        [
+          "H",
+          "G"
+        ],
+        [
+          "D",
+          "H"
+        ],
+        [
+          "B",
+          "I"
+        ],
+        [
+          "C",
+          "E"
+        ],
+        [
+          "L",
+          "A"
+        ],
+        [
+          "J",
+          "F"
+        ],
+        [
+          "E",
+          "D"
+        ],
+        [
+          "I",
+          "K"
+        ],
+        [
+          "G",
+          "L"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "F",
+          "C"
+        ]
+      ],
+      "start": "E",
+      "target": "L"
+    },
+    {
+      "id": "test_ood-h5-01",
+      "hops": 5,
+      "edges": [
+        [
+          "C",
+          "L"
+        ],
+        [
+          "L",
+          "K"
+        ],
+        [
+          "E",
+          "H"
+        ],
+        [
+          "J",
+          "C"
+        ],
+        [
+          "G",
+          "B"
+        ],
+        [
+          "I",
+          "A"
+        ],
+        [
+          "H",
+          "G"
+        ],
+        [
+          "B",
+          "D"
+        ],
+        [
+          "D",
+          "I"
+        ],
+        [
+          "K",
+          "E"
+        ],
+        [
+          "F",
+          "J"
+        ],
+        [
+          "A",
+          "F"
+        ]
+      ],
+      "start": "L",
+      "target": "B"
+    },
+    {
+      "id": "test_ood-h5-02",
+      "hops": 5,
+      "edges": [
+        [
+          "J",
+          "F"
+        ],
+        [
+          "H",
+          "K"
+        ],
+        [
+          "L",
+          "H"
+        ],
+        [
+          "B",
+          "D"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "I",
+          "E"
+        ],
+        [
+          "F",
+          "A"
+        ],
+        [
+          "K",
+          "I"
+        ],
+        [
+          "A",
+          "G"
+        ],
+        [
+          "G",
+          "L"
+        ],
+        [
+          "C",
+          "B"
+        ],
+        [
+          "D",
+          "J"
+        ]
+      ],
+      "start": "C",
+      "target": "A"
+    },
+    {
+      "id": "test_ood-h5-03",
+      "hops": 5,
+      "edges": [
+        [
+          "G",
+          "F"
+        ],
+        [
+          "H",
+          "D"
+        ],
+        [
+          "L",
+          "H"
+        ],
+        [
+          "J",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "E",
+          "K"
+        ],
+        [
+          "C",
+          "G"
+        ],
+        [
+          "I",
+          "J"
+        ],
+        [
+          "B",
+          "L"
+        ],
+        [
+          "D",
+          "C"
+        ],
+        [
+          "F",
+          "E"
+        ],
+        [
+          "K",
+          "I"
+        ]
+      ],
+      "start": "I",
+      "target": "H"
+    },
+    {
+      "id": "test_ood-h6-01",
+      "hops": 6,
+      "edges": [
+        [
+          "A",
+          "K"
+        ],
+        [
+          "L",
+          "B"
+        ],
+        [
+          "I",
+          "A"
+        ],
+        [
+          "B",
+          "E"
+        ],
+        [
+          "E",
+          "G"
+        ],
+        [
+          "H",
+          "F"
+        ],
+        [
+          "C",
+          "L"
+        ],
+        [
+          "K",
+          "D"
+        ],
+        [
+          "D",
+          "C"
+        ],
+        [
+          "F",
+          "I"
+        ],
+        [
+          "G",
+          "J"
+        ],
+        [
+          "J",
+          "H"
+        ]
+      ],
+      "start": "B",
+      "target": "I"
+    },
+    {
+      "id": "test_ood-h6-02",
+      "hops": 6,
+      "edges": [
+        [
+          "B",
+          "C"
+        ],
+        [
+          "I",
+          "D"
+        ],
+        [
+          "A",
+          "K"
+        ],
+        [
+          "F",
+          "A"
+        ],
+        [
+          "G",
+          "I"
+        ],
+        [
+          "K",
+          "B"
+        ],
+        [
+          "D",
+          "H"
+        ],
+        [
+          "L",
+          "E"
+        ],
+        [
+          "E",
+          "J"
+        ],
+        [
+          "C",
+          "G"
+        ],
+        [
+          "J",
+          "F"
+        ],
+        [
+          "H",
+          "L"
+        ]
+      ],
+      "start": "I",
+      "target": "F"
+    },
+    {
+      "id": "test_ood-h6-03",
+      "hops": 6,
+      "edges": [
+        [
+          "C",
+          "A"
+        ],
+        [
+          "D",
+          "G"
+        ],
+        [
+          "L",
+          "I"
+        ],
+        [
+          "B",
+          "K"
+        ],
+        [
+          "E",
+          "C"
+        ],
+        [
+          "I",
+          "D"
+        ],
+        [
+          "H",
+          "B"
+        ],
+        [
+          "K",
+          "J"
+        ],
+        [
+          "F",
+          "E"
+        ],
+        [
+          "G",
+          "H"
+        ],
+        [
+          "J",
+          "F"
+        ],
+        [
+          "A",
+          "L"
+        ]
+      ],
+      "start": "E",
+      "target": "G"
+    }
+  ],
+  "controls": [
+    {
+      "prompt": "Reply with just the capital letter H.",
+      "expected": "H",
+      "mode": "constrained_letter",
+      "prediction": "I",
+      "text": "I",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 21,
+        "total_tokens": 23,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.5491756659466773
+    },
+    {
+      "prompt": "Reply with just the capital letter H.",
+      "expected": "H",
+      "mode": "free_letter",
+      "prediction": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 21,
+        "total_tokens": 37,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.1870208329055458
+    },
+    {
+      "prompt": "Which letter follows C in the list D, C, F, B? Reply with just the letter.",
+      "expected": "F",
+      "mode": "constrained_letter",
+      "prediction": "D",
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 34,
+        "total_tokens": 36,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.8300524579826742
+    },
+    {
+      "prompt": "Which letter follows C in the list D, C, F, B? Reply with just the letter.",
+      "expected": "F",
+      "mode": "free_letter",
+      "prediction": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 34,
+        "total_tokens": 50,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.3472684579901397
+    },
+    {
+      "prompt": "Follow the directed edges for exactly the given number of hops. Reply with just the final node letter.\nEdges: A->B, B->C, C->A\nStart: A\nHops: 1",
+      "expected": "B",
+      "mode": "constrained_letter",
+      "prediction": "D",
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 59,
+        "total_tokens": 61,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.7507829579990357
+    },
+    {
+      "prompt": "Follow the directed edges for exactly the given number of hops. Reply with just the final node letter.\nEdges: A->B, B->C, C->A\nStart: A\nHops: 1",
+      "expected": "B",
+      "mode": "free_letter",
+      "prediction": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 59,
+        "total_tokens": 75,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.3009382088202983
+    }
+  ],
+  "answers": [
+    {
+      "case": "test-h1-01",
+      "hops": 1,
+      "mode": "constrained_letter",
+      "start": "L",
+      "target": "C",
+      "true_path": [
+        "L",
+        "C"
+      ],
+      "prediction": "L",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "L",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.7934580829460174
+    },
+    {
+      "case": "test-h1-01",
+      "hops": 1,
+      "mode": "free_letter",
+      "start": "L",
+      "target": "C",
+      "true_path": [
+        "L",
+        "C"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.3924797920044512
+    },
+    {
+      "case": "test-h1-01",
+      "hops": 1,
+      "mode": "written_path",
+      "start": "L",
+      "target": "C",
+      "true_path": [
+        "L",
+        "C"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.1619213330559433
+    },
+    {
+      "case": "test-h1-02",
+      "hops": 1,
+      "mode": "free_letter",
+      "start": "A",
+      "target": "D",
+      "true_path": [
+        "A",
+        "D"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.397238084115088
+    },
+    {
+      "case": "test-h1-02",
+      "hops": 1,
+      "mode": "written_path",
+      "start": "A",
+      "target": "D",
+      "true_path": [
+        "A",
+        "D"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.104701166972518
+    },
+    {
+      "case": "test-h1-02",
+      "hops": 1,
+      "mode": "constrained_letter",
+      "start": "A",
+      "target": "D",
+      "true_path": [
+        "A",
+        "D"
+      ],
+      "prediction": "D",
+      "predicted_path": null,
+      "correct": true,
+      "exact_path": null,
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.8042340830434114
+    },
+    {
+      "case": "test-h1-03",
+      "hops": 1,
+      "mode": "written_path",
+      "start": "D",
+      "target": "F",
+      "true_path": [
+        "D",
+        "F"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.2869831251446158
+    },
+    {
+      "case": "test-h1-03",
+      "hops": 1,
+      "mode": "constrained_letter",
+      "start": "D",
+      "target": "F",
+      "true_path": [
+        "D",
+        "F"
+      ],
+      "prediction": "D",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.7936925410758704
+    },
+    {
+      "case": "test-h1-03",
+      "hops": 1,
+      "mode": "free_letter",
+      "start": "D",
+      "target": "F",
+      "true_path": [
+        "D",
+        "F"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.3906338340602815
+    },
+    {
+      "case": "test-h2-01",
+      "hops": 2,
+      "mode": "constrained_letter",
+      "start": "K",
+      "target": "A",
+      "true_path": [
+        "K",
+        "C",
+        "A"
+      ],
+      "prediction": "D",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.7806144580245018
+    },
+    {
+      "case": "test-h2-01",
+      "hops": 2,
+      "mode": "free_letter",
+      "start": "K",
+      "target": "A",
+      "true_path": [
+        "K",
+        "C",
+        "A"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.3882114158477634
+    },
+    {
+      "case": "test-h2-01",
+      "hops": 2,
+      "mode": "written_path",
+      "start": "K",
+      "target": "A",
+      "true_path": [
+        "K",
+        "C",
+        "A"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.2555451658554375
+    },
+    {
+      "case": "test-h2-02",
+      "hops": 2,
+      "mode": "free_letter",
+      "start": "I",
+      "target": "K",
+      "true_path": [
+        "I",
+        "E",
+        "K"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.4828971661627293
+    },
+    {
+      "case": "test-h2-02",
+      "hops": 2,
+      "mode": "written_path",
+      "start": "I",
+      "target": "K",
+      "true_path": [
+        "I",
+        "E",
+        "K"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.438728916924447
+    },
+    {
+      "case": "test-h2-02",
+      "hops": 2,
+      "mode": "constrained_letter",
+      "start": "I",
+      "target": "K",
+      "true_path": [
+        "I",
+        "E",
+        "K"
+      ],
+      "prediction": "I",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "I",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.7992060410324484
+    },
+    {
+      "case": "test-h2-03",
+      "hops": 2,
+      "mode": "written_path",
+      "start": "A",
+      "target": "F",
+      "true_path": [
+        "A",
+        "B",
+        "F"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.1279388749971986
+    },
+    {
+      "case": "test-h2-03",
+      "hops": 2,
+      "mode": "constrained_letter",
+      "start": "A",
+      "target": "F",
+      "true_path": [
+        "A",
+        "B",
+        "F"
+      ],
+      "prediction": "D",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.9130649170838296
+    },
+    {
+      "case": "test-h2-03",
+      "hops": 2,
+      "mode": "free_letter",
+      "start": "A",
+      "target": "F",
+      "true_path": [
+        "A",
+        "B",
+        "F"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.442358833970502
+    },
+    {
+      "case": "test-h3-01",
+      "hops": 3,
+      "mode": "constrained_letter",
+      "start": "A",
+      "target": "E",
+      "true_path": [
+        "A",
+        "J",
+        "G",
+        "E"
+      ],
+      "prediction": "D",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.8064459168817848
+    },
+    {
+      "case": "test-h3-01",
+      "hops": 3,
+      "mode": "free_letter",
+      "start": "A",
+      "target": "E",
+      "true_path": [
+        "A",
+        "J",
+        "G",
+        "E"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.4615622498095036
+    },
+    {
+      "case": "test-h3-01",
+      "hops": 3,
+      "mode": "written_path",
+      "start": "A",
+      "target": "E",
+      "true_path": [
+        "A",
+        "J",
+        "G",
+        "E"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.0831890411209315
+    },
+    {
+      "case": "test-h3-02",
+      "hops": 3,
+      "mode": "free_letter",
+      "start": "L",
+      "target": "F",
+      "true_path": [
+        "L",
+        "D",
+        "A",
+        "F"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.5787080829031765
+    },
+    {
+      "case": "test-h3-02",
+      "hops": 3,
+      "mode": "written_path",
+      "start": "L",
+      "target": "F",
+      "true_path": [
+        "L",
+        "D",
+        "A",
+        "F"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.4666700419038534
+    },
+    {
+      "case": "test-h3-02",
+      "hops": 3,
+      "mode": "constrained_letter",
+      "start": "L",
+      "target": "F",
+      "true_path": [
+        "L",
+        "D",
+        "A",
+        "F"
+      ],
+      "prediction": "L",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "L",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.8424346668180078
+    },
+    {
+      "case": "test-h3-03",
+      "hops": 3,
+      "mode": "written_path",
+      "start": "E",
+      "target": "J",
+      "true_path": [
+        "E",
+        "G",
+        "B",
+        "J"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.1620287080295384
+    },
+    {
+      "case": "test-h3-03",
+      "hops": 3,
+      "mode": "constrained_letter",
+      "start": "E",
+      "target": "J",
+      "true_path": [
+        "E",
+        "G",
+        "B",
+        "J"
+      ],
+      "prediction": "D",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.8173918330576271
+    },
+    {
+      "case": "test-h3-03",
+      "hops": 3,
+      "mode": "free_letter",
+      "start": "E",
+      "target": "J",
+      "true_path": [
+        "E",
+        "G",
+        "B",
+        "J"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.4518685408402234
+    },
+    {
+      "case": "test-h4-01",
+      "hops": 4,
+      "mode": "constrained_letter",
+      "start": "G",
+      "target": "C",
+      "true_path": [
+        "G",
+        "E",
+        "F",
+        "J",
+        "C"
+      ],
+      "prediction": "D",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.8124727089889348
+    },
+    {
+      "case": "test-h4-01",
+      "hops": 4,
+      "mode": "free_letter",
+      "start": "G",
+      "target": "C",
+      "true_path": [
+        "G",
+        "E",
+        "F",
+        "J",
+        "C"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.4614343750290573
+    },
+    {
+      "case": "test-h4-01",
+      "hops": 4,
+      "mode": "written_path",
+      "start": "G",
+      "target": "C",
+      "true_path": [
+        "G",
+        "E",
+        "F",
+        "J",
+        "C"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.2412010829430073
+    },
+    {
+      "case": "test-h4-02",
+      "hops": 4,
+      "mode": "free_letter",
+      "start": "H",
+      "target": "D",
+      "true_path": [
+        "H",
+        "E",
+        "F",
+        "I",
+        "D"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.428894457872957
+    },
+    {
+      "case": "test-h4-02",
+      "hops": 4,
+      "mode": "written_path",
+      "start": "H",
+      "target": "D",
+      "true_path": [
+        "H",
+        "E",
+        "F",
+        "I",
+        "D"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.1503252079710364
+    },
+    {
+      "case": "test-h4-02",
+      "hops": 4,
+      "mode": "constrained_letter",
+      "start": "H",
+      "target": "D",
+      "true_path": [
+        "H",
+        "E",
+        "F",
+        "I",
+        "D"
+      ],
+      "prediction": "D",
+      "predicted_path": null,
+      "correct": true,
+      "exact_path": null,
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.8171433748211712
+    },
+    {
+      "case": "test-h4-03",
+      "hops": 4,
+      "mode": "written_path",
+      "start": "E",
+      "target": "L",
+      "true_path": [
+        "E",
+        "D",
+        "H",
+        "G",
+        "L"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.1383465419057757
+    },
+    {
+      "case": "test-h4-03",
+      "hops": 4,
+      "mode": "constrained_letter",
+      "start": "E",
+      "target": "L",
+      "true_path": [
+        "E",
+        "D",
+        "H",
+        "G",
+        "L"
+      ],
+      "prediction": "D",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.8104988329578191
+    },
+    {
+      "case": "test-h4-03",
+      "hops": 4,
+      "mode": "free_letter",
+      "start": "E",
+      "target": "L",
+      "true_path": [
+        "E",
+        "D",
+        "H",
+        "G",
+        "L"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.427598417038098
+    },
+    {
+      "case": "test_ood-h5-01",
+      "hops": 5,
+      "mode": "constrained_letter",
+      "start": "L",
+      "target": "B",
+      "true_path": [
+        "L",
+        "K",
+        "E",
+        "H",
+        "G",
+        "B"
+      ],
+      "prediction": "L",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "L",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.8139748750254512
+    },
+    {
+      "case": "test_ood-h5-01",
+      "hops": 5,
+      "mode": "free_letter",
+      "start": "L",
+      "target": "B",
+      "true_path": [
+        "L",
+        "K",
+        "E",
+        "H",
+        "G",
+        "B"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.4406764169689268
+    },
+    {
+      "case": "test_ood-h5-01",
+      "hops": 5,
+      "mode": "written_path",
+      "start": "L",
+      "target": "B",
+      "true_path": [
+        "L",
+        "K",
+        "E",
+        "H",
+        "G",
+        "B"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.2088582499418408
+    },
+    {
+      "case": "test_ood-h5-02",
+      "hops": 5,
+      "mode": "free_letter",
+      "start": "C",
+      "target": "A",
+      "true_path": [
+        "C",
+        "B",
+        "D",
+        "J",
+        "F",
+        "A"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.4658493329770863
+    },
+    {
+      "case": "test_ood-h5-02",
+      "hops": 5,
+      "mode": "written_path",
+      "start": "C",
+      "target": "A",
+      "true_path": [
+        "C",
+        "B",
+        "D",
+        "J",
+        "F",
+        "A"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.268560125026852
+    },
+    {
+      "case": "test_ood-h5-02",
+      "hops": 5,
+      "mode": "constrained_letter",
+      "start": "C",
+      "target": "A",
+      "true_path": [
+        "C",
+        "B",
+        "D",
+        "J",
+        "F",
+        "A"
+      ],
+      "prediction": "D",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.8382547500077635
+    },
+    {
+      "case": "test_ood-h5-03",
+      "hops": 5,
+      "mode": "written_path",
+      "start": "I",
+      "target": "H",
+      "true_path": [
+        "I",
+        "J",
+        "A",
+        "B",
+        "L",
+        "H"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.2941032499074936
+    },
+    {
+      "case": "test_ood-h5-03",
+      "hops": 5,
+      "mode": "constrained_letter",
+      "start": "I",
+      "target": "H",
+      "true_path": [
+        "I",
+        "J",
+        "A",
+        "B",
+        "L",
+        "H"
+      ],
+      "prediction": "I",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "I",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.8108590829651803
+    },
+    {
+      "case": "test_ood-h5-03",
+      "hops": 5,
+      "mode": "free_letter",
+      "start": "I",
+      "target": "H",
+      "true_path": [
+        "I",
+        "J",
+        "A",
+        "B",
+        "L",
+        "H"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.5483975829556584
+    },
+    {
+      "case": "test_ood-h6-01",
+      "hops": 6,
+      "mode": "constrained_letter",
+      "start": "B",
+      "target": "I",
+      "true_path": [
+        "B",
+        "E",
+        "G",
+        "J",
+        "H",
+        "F",
+        "I"
+      ],
+      "prediction": "B",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "B",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.9518610839731991
+    },
+    {
+      "case": "test_ood-h6-01",
+      "hops": 6,
+      "mode": "free_letter",
+      "start": "B",
+      "target": "I",
+      "true_path": [
+        "B",
+        "E",
+        "G",
+        "J",
+        "H",
+        "F",
+        "I"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.5611326668877155
+    },
+    {
+      "case": "test_ood-h6-01",
+      "hops": 6,
+      "mode": "written_path",
+      "start": "B",
+      "target": "I",
+      "true_path": [
+        "B",
+        "E",
+        "G",
+        "J",
+        "H",
+        "F",
+        "I"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 4.17039354192093
+    },
+    {
+      "case": "test_ood-h6-02",
+      "hops": 6,
+      "mode": "free_letter",
+      "start": "I",
+      "target": "F",
+      "true_path": [
+        "I",
+        "D",
+        "H",
+        "L",
+        "E",
+        "J",
+        "F"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.6271916660480201
+    },
+    {
+      "case": "test_ood-h6-02",
+      "hops": 6,
+      "mode": "written_path",
+      "start": "I",
+      "target": "F",
+      "true_path": [
+        "I",
+        "D",
+        "H",
+        "L",
+        "E",
+        "J",
+        "F"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.4139120001345873
+    },
+    {
+      "case": "test_ood-h6-02",
+      "hops": 6,
+      "mode": "constrained_letter",
+      "start": "I",
+      "target": "F",
+      "true_path": [
+        "I",
+        "D",
+        "H",
+        "L",
+        "E",
+        "J",
+        "F"
+      ],
+      "prediction": "I",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "I",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.8851499168667942
+    },
+    {
+      "case": "test_ood-h6-03",
+      "hops": 6,
+      "mode": "written_path",
+      "start": "E",
+      "target": "G",
+      "true_path": [
+        "E",
+        "C",
+        "A",
+        "L",
+        "I",
+        "D",
+        "G"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 48,
+        "prompt_tokens": 115,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 3.3083446249365807
+    },
+    {
+      "case": "test_ood-h6-03",
+      "hops": 6,
+      "mode": "constrained_letter",
+      "start": "E",
+      "target": "G",
+      "true_path": [
+        "E",
+        "C",
+        "A",
+        "L",
+        "I",
+        "D",
+        "G"
+      ],
+      "prediction": "D",
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "D",
+      "finish_reason": "stop",
+      "tokens": {
+        "completion_tokens": 2,
+        "prompt_tokens": 95,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 0.9921740000136197
+    },
+    {
+      "case": "test_ood-h6-03",
+      "hops": 6,
+      "mode": "free_letter",
+      "start": "E",
+      "target": "G",
+      "true_path": [
+        "E",
+        "C",
+        "A",
+        "L",
+        "I",
+        "D",
+        "G"
+      ],
+      "prediction": null,
+      "predicted_path": null,
+      "correct": false,
+      "exact_path": null,
+      "text": "",
+      "finish_reason": "length",
+      "tokens": {
+        "completion_tokens": 16,
+        "prompt_tokens": 95,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "seconds": 1.8673194169532508
+    }
+  ],
+  "max_system_swap_growth_mib": 2382.0699999999997,
+  "response_probe": {
+    "settings": {
+      "chat_default_parser": {
+        "reasoning_effort": "none",
+        "max_tokens": 24
+      },
+      "chat_unparsed": {
+        "reasoning_effort": "none",
+        "max_tokens": 24,
+        "reasoning_format": "none"
+      },
+      "chat_low_effort": {
+        "reasoning_effort": "low",
+        "max_tokens": 80,
+        "enable_thinking": true,
+        "reasoning_format": "deepseek"
+      }
+    },
+    "observations": [
+      {
+        "prompt": "Reply with just the capital letter H.",
+        "expected": "H",
+        "variant": "chat_default_parser",
+        "visible_final_answer": "",
+        "generated_thinking_marker": null,
+        "reasoning_chars": 112,
+        "completion_tokens": 24,
+        "finish_reason": "length"
+      },
+      {
+        "prompt": "Reply with just the capital letter H.",
+        "expected": "H",
+        "variant": "chat_unparsed",
+        "visible_final_answer": null,
+        "generated_thinking_marker": true,
+        "reasoning_chars": null,
+        "completion_tokens": 24,
+        "finish_reason": "length"
+      },
+      {
+        "prompt": "Reply with just the capital letter H.",
+        "expected": "H",
+        "variant": "chat_low_effort",
+        "visible_final_answer": "H",
+        "generated_thinking_marker": null,
+        "reasoning_chars": 148,
+        "completion_tokens": 41,
+        "finish_reason": "stop"
+      },
+      {
+        "prompt": "Follow the directed edges for exactly the given number of hops. Reply with just the final node letter.\nEdges: A->B, B->C, C->A\nStart: A\nHops: 1",
+        "expected": "B",
+        "variant": "chat_default_parser",
+        "visible_final_answer": "",
+        "generated_thinking_marker": null,
+        "reasoning_chars": 91,
+        "completion_tokens": 24,
+        "finish_reason": "length"
+      },
+      {
+        "prompt": "Follow the directed edges for exactly the given number of hops. Reply with just the final node letter.\nEdges: A->B, B->C, C->A\nStart: A\nHops: 1",
+        "expected": "B",
+        "variant": "chat_unparsed",
+        "visible_final_answer": null,
+        "generated_thinking_marker": true,
+        "reasoning_chars": null,
+        "completion_tokens": 24,
+        "finish_reason": "length"
+      },
+      {
+        "prompt": "Follow the directed edges for exactly the given number of hops. Reply with just the final node letter.\nEdges: A->B, B->C, C->A\nStart: A\nHops: 1",
+        "expected": "B",
+        "variant": "chat_low_effort",
+        "visible_final_answer": "B",
+        "generated_thinking_marker": null,
+        "reasoning_chars": 183,
+        "completion_tokens": 64,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

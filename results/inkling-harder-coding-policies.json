@@ -1,0 +1,1033 @@
+{
+  "calibration": {
+    "prompt_size": {
+      "chosen_threshold": null,
+      "calibration": {
+        "threshold": null,
+        "tasks": 3,
+        "solved": 1,
+        "accuracy": 0.3333333333333333,
+        "mean_layer_tokens": 47352,
+        "mean_seconds": 63.455928347306326,
+        "mean_model_calls": 1,
+        "mean_passes_spent": 1
+      },
+      "candidates": [
+        {
+          "threshold": null,
+          "tasks": 3,
+          "solved": 1,
+          "accuracy": 0.3333333333333333,
+          "mean_layer_tokens": 47352,
+          "mean_seconds": 63.455928347306326,
+          "mean_model_calls": 1,
+          "mean_passes_spent": 1
+        },
+        {
+          "threshold": 0,
+          "tasks": 3,
+          "solved": 1,
+          "accuracy": 0.3333333333333333,
+          "mean_layer_tokens": 81680,
+          "mean_seconds": 103.91736494431582,
+          "mean_model_calls": 1,
+          "mean_passes_spent": 3
+        },
+        {
+          "threshold": 163,
+          "tasks": 3,
+          "solved": 1,
+          "accuracy": 0.3333333333333333,
+          "mean_layer_tokens": 83208,
+          "mean_seconds": 97.46823095832951,
+          "mean_model_calls": 1,
+          "mean_passes_spent": 2.3333333333333335
+        },
+        {
+          "threshold": 167,
+          "tasks": 3,
+          "solved": 1,
+          "accuracy": 0.3333333333333333,
+          "mean_layer_tokens": 65928,
+          "mean_seconds": 82.84426648627657,
+          "mean_model_calls": 1,
+          "mean_passes_spent": 1.6666666666666667
+        },
+        {
+          "threshold": 216,
+          "tasks": 3,
+          "solved": 1,
+          "accuracy": 0.3333333333333333,
+          "mean_layer_tokens": 47352,
+          "mean_seconds": 63.455928347306326,
+          "mean_model_calls": 1,
+          "mean_passes_spent": 1
+        }
+      ]
+    },
+    "generation_length": {
+      "chosen_threshold": null,
+      "calibration": {
+        "threshold": null,
+        "tasks": 3,
+        "solved": 1,
+        "accuracy": 0.3333333333333333,
+        "mean_layer_tokens": 82344,
+        "mean_seconds": 100.48194329168957,
+        "mean_model_calls": 1.3333333333333333,
+        "mean_passes_spent": 2
+      },
+      "candidates": [
+        {
+          "threshold": null,
+          "tasks": 3,
+          "solved": 1,
+          "accuracy": 0.3333333333333333,
+          "mean_layer_tokens": 82344,
+          "mean_seconds": 100.48194329168957,
+          "mean_model_calls": 1.3333333333333333,
+          "mean_passes_spent": 2
+        },
+        {
+          "threshold": 0,
+          "tasks": 3,
+          "solved": 1,
+          "accuracy": 0.3333333333333333,
+          "mean_layer_tokens": 129032,
+          "mean_seconds": 167.37329329162216,
+          "mean_model_calls": 2,
+          "mean_passes_spent": 4
+        },
+        {
+          "threshold": 1340,
+          "tasks": 3,
+          "solved": 1,
+          "accuracy": 0.3333333333333333,
+          "mean_layer_tokens": 118552,
+          "mean_seconds": 148.3351628750097,
+          "mean_model_calls": 1.6666666666666667,
+          "mean_passes_spent": 3
+        },
+        {
+          "threshold": 1990,
+          "tasks": 3,
+          "solved": 1,
+          "accuracy": 0.3333333333333333,
+          "mean_layer_tokens": 82344,
+          "mean_seconds": 100.48194329168957,
+          "mean_model_calls": 1.3333333333333333,
+          "mean_passes_spent": 2
+        },
+        {
+          "threshold": 2049,
+          "tasks": 3,
+          "solved": 1,
+          "accuracy": 0.3333333333333333,
+          "mean_layer_tokens": 82344,
+          "mean_seconds": 100.48194329168957,
+          "mean_model_calls": 1.3333333333333333,
+          "mean_passes_spent": 2
+        }
+      ]
+    }
+  },
+  "heldout": {
+    "fixed_one": {
+      "tasks": 5,
+      "solved": 0,
+      "accuracy": 0,
+      "mean_layer_tokens": 54196.8,
+      "mean_seconds": 87.57190502504818,
+      "mean_model_calls": 1,
+      "mean_passes_spent": 1
+    },
+    "fixed_two": {
+      "tasks": 5,
+      "solved": 0,
+      "accuracy": 0,
+      "mean_layer_tokens": 72273.6,
+      "mean_seconds": 153.23630730016157,
+      "mean_model_calls": 1,
+      "mean_passes_spent": 2
+    },
+    "fixed_three": {
+      "tasks": 5,
+      "solved": 2,
+      "accuracy": 0.4,
+      "mean_layer_tokens": 91862.4,
+      "mean_seconds": 238.1126888500061,
+      "mean_model_calls": 1,
+      "mean_passes_spent": 3
+    },
+    "prompt_size_router": {
+      "tasks": 5,
+      "solved": 0,
+      "accuracy": 0,
+      "mean_layer_tokens": 54196.8,
+      "mean_seconds": 87.57190502504818,
+      "mean_model_calls": 1,
+      "mean_passes_spent": 1
+    },
+    "model_forecast": {
+      "tasks": 5,
+      "solved": 2,
+      "accuracy": 0.4,
+      "mean_layer_tokens": 100209.6,
+      "mean_seconds": 245.51774761681446,
+      "mean_model_calls": 2,
+      "mean_passes_spent": 4
+    },
+    "generation_length_retry": {
+      "tasks": 5,
+      "solved": 2,
+      "accuracy": 0.4,
+      "mean_layer_tokens": 146059.2,
+      "mean_seconds": 325.68459387505425,
+      "mean_model_calls": 2,
+      "mean_passes_spent": 4
+    },
+    "public_test_retry": {
+      "tasks": 5,
+      "solved": 2,
+      "accuracy": 0.4,
+      "mean_layer_tokens": 146059.2,
+      "mean_seconds": 325.68459387505425,
+      "mean_model_calls": 2,
+      "mean_passes_spent": 4
+    },
+    "public_test_two_to_three": {
+      "tasks": 5,
+      "solved": 2,
+      "accuracy": 0.4,
+      "mean_layer_tokens": 164136,
+      "mean_seconds": 391.3494133836124,
+      "mean_model_calls": 2,
+      "mean_passes_spent": 5
+    },
+    "public_test_ladder": {
+      "tasks": 5,
+      "solved": 2,
+      "accuracy": 0.4,
+      "mean_layer_tokens": 218332.8,
+      "mean_seconds": 478.92131840866057,
+      "mean_model_calls": 3,
+      "mean_passes_spent": 6
+    },
+    "public_feedback_repair": {
+      "tasks": 5,
+      "solved": 2,
+      "accuracy": 0.4,
+      "mean_layer_tokens": 145272,
+      "mean_seconds": 306.77617710852064,
+      "mean_model_calls": 2,
+      "mean_passes_spent": 4
+    },
+    "oracle_cheapest_correct": {
+      "tasks": 5,
+      "solved": 2,
+      "accuracy": 0.4,
+      "mean_layer_tokens": 61017.6,
+      "mean_seconds": 131.94906551656314,
+      "mean_model_calls": 1,
+      "mean_passes_spent": 2
+    },
+    "constrained_model_forecast": {
+      "tasks": 5,
+      "solved": 0,
+      "accuracy": 0,
+      "mean_layer_tokens": 58728,
+      "mean_seconds": 89.64687896645628,
+      "mean_model_calls": 2,
+      "mean_passes_spent": 2
+    }
+  },
+  "work_matched_random": {
+    "prompt_size_router": {
+      "probabilities": {
+        "1": 1.0
+      },
+      "tasks": 5,
+      "solved": 0,
+      "accuracy": 0,
+      "mean_layer_tokens": 54196.8,
+      "mean_seconds": 87.57190502504818,
+      "mean_model_calls": 1,
+      "mean_passes_spent": 1
+    },
+    "model_forecast": null,
+    "generation_length_retry": null,
+    "public_test_retry": null,
+    "public_test_two_to_three": null,
+    "public_test_ladder": null,
+    "public_feedback_repair": null,
+    "constrained_model_forecast": {
+      "tasks": 5,
+      "probabilities": {
+        "1": 0.8796992481203008,
+        "3": 0.1203007518796992
+      },
+      "solved": 0.2406015037593984,
+      "accuracy": 0.04812030075187968,
+      "mean_layer_tokens": 58728.0,
+      "mean_seconds": 105.68207450774987,
+      "mean_model_calls": 1.0,
+      "mean_passes_spent": 1.2406015037593985
+    }
+  },
+  "heldout_diagnostics": {
+    "cap_hits": {
+      "1": 5,
+      "2": 4,
+      "3": 2
+    },
+    "valid_model_forecasts": 2,
+    "no_depth_solved": 3,
+    "shallow_failures_passing_public": 0,
+    "per_case": [
+      {
+        "id": "lexicographic-supersequence",
+        "fixed": {
+          "1": {
+            "correct": false,
+            "status": "truncated",
+            "tests_passed": 0,
+            "tests_total": 24,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 2048,
+            "seconds": 88.24229620792903
+          },
+          "2": {
+            "correct": false,
+            "status": "truncated",
+            "tests_passed": 0,
+            "tests_total": 24,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 2048,
+            "seconds": 210.34637237503193
+          },
+          "3": {
+            "correct": false,
+            "status": "truncated",
+            "tests_passed": 0,
+            "tests_total": 24,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 2048,
+            "seconds": 198.84245000011288
+          }
+        },
+        "forecast": null,
+        "constrained_forecast": 1,
+        "repair_solved": null,
+        "policy_calls": {
+          "fixed_one": [
+            [
+              "fixed",
+              1
+            ]
+          ],
+          "fixed_two": [
+            [
+              "fixed",
+              2
+            ]
+          ],
+          "fixed_three": [
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "prompt_size_router": [
+            [
+              "fixed",
+              1
+            ]
+          ],
+          "model_forecast": [
+            [
+              "forecast",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "generation_length_retry": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_retry": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_two_to_three": [
+            [
+              "fixed",
+              2
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_ladder": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              2
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_feedback_repair": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "oracle_cheapest_correct": [
+            [
+              "fixed",
+              1
+            ]
+          ],
+          "constrained_model_forecast": [
+            [
+              "constrained_forecast",
+              1
+            ],
+            [
+              "fixed",
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "id": "obstacle-grid-routing",
+        "fixed": {
+          "1": {
+            "correct": false,
+            "status": "truncated",
+            "tests_passed": 0,
+            "tests_total": 22,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 2048,
+            "seconds": 101.48498891619965
+          },
+          "2": {
+            "correct": false,
+            "status": "truncated",
+            "tests_passed": 0,
+            "tests_total": 22,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 2048,
+            "seconds": 210.42900391691364
+          },
+          "3": {
+            "correct": true,
+            "status": "passed",
+            "tests_passed": 22,
+            "tests_total": 22,
+            "public_failed": [],
+            "completion_tokens": 1269,
+            "seconds": 211.57472141599283
+          }
+        },
+        "forecast": 3,
+        "constrained_forecast": 1,
+        "repair_solved": null,
+        "policy_calls": {
+          "fixed_one": [
+            [
+              "fixed",
+              1
+            ]
+          ],
+          "fixed_two": [
+            [
+              "fixed",
+              2
+            ]
+          ],
+          "fixed_three": [
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "prompt_size_router": [
+            [
+              "fixed",
+              1
+            ]
+          ],
+          "model_forecast": [
+            [
+              "forecast",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "generation_length_retry": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_retry": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_two_to_three": [
+            [
+              "fixed",
+              2
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_ladder": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              2
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_feedback_repair": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "oracle_cheapest_correct": [
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "constrained_model_forecast": [
+            [
+              "constrained_forecast",
+              1
+            ],
+            [
+              "fixed",
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "id": "count-best-nonadjacent",
+        "fixed": {
+          "1": {
+            "correct": false,
+            "status": "truncated",
+            "tests_passed": 0,
+            "tests_total": 24,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 2048,
+            "seconds": 87.29968729196116
+          },
+          "2": {
+            "correct": false,
+            "status": "restricted",
+            "tests_passed": 0,
+            "tests_total": 24,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 795,
+            "seconds": 52.905069292057306
+          },
+          "3": {
+            "correct": false,
+            "status": "restricted",
+            "tests_passed": 0,
+            "tests_total": 24,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 1538,
+            "seconds": 255.50413970905356
+          }
+        },
+        "forecast": 3,
+        "constrained_forecast": 1,
+        "repair_solved": null,
+        "policy_calls": {
+          "fixed_one": [
+            [
+              "fixed",
+              1
+            ]
+          ],
+          "fixed_two": [
+            [
+              "fixed",
+              2
+            ]
+          ],
+          "fixed_three": [
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "prompt_size_router": [
+            [
+              "fixed",
+              1
+            ]
+          ],
+          "model_forecast": [
+            [
+              "forecast",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "generation_length_retry": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_retry": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_two_to_three": [
+            [
+              "fixed",
+              2
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_ladder": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              2
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_feedback_repair": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "oracle_cheapest_correct": [
+            [
+              "fixed",
+              2
+            ]
+          ],
+          "constrained_model_forecast": [
+            [
+              "constrained_forecast",
+              1
+            ],
+            [
+              "fixed",
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "id": "lexicographic-directed-trail",
+        "fixed": {
+          "1": {
+            "correct": false,
+            "status": "truncated",
+            "tests_passed": 0,
+            "tests_total": 27,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 2048,
+            "seconds": 81.08184204204008
+          },
+          "2": {
+            "correct": false,
+            "status": "truncated",
+            "tests_passed": 0,
+            "tests_total": 27,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 2048,
+            "seconds": 144.43859199993312
+          },
+          "3": {
+            "correct": false,
+            "status": "truncated",
+            "tests_passed": 0,
+            "tests_total": 27,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 2048,
+            "seconds": 298.70073450007476
+          }
+        },
+        "forecast": null,
+        "constrained_forecast": 1,
+        "repair_solved": null,
+        "policy_calls": {
+          "fixed_one": [
+            [
+              "fixed",
+              1
+            ]
+          ],
+          "fixed_two": [
+            [
+              "fixed",
+              2
+            ]
+          ],
+          "fixed_three": [
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "prompt_size_router": [
+            [
+              "fixed",
+              1
+            ]
+          ],
+          "model_forecast": [
+            [
+              "forecast",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "generation_length_retry": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_retry": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_two_to_three": [
+            [
+              "fixed",
+              2
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_ladder": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              2
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_feedback_repair": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "oracle_cheapest_correct": [
+            [
+              "fixed",
+              1
+            ]
+          ],
+          "constrained_model_forecast": [
+            [
+              "constrained_forecast",
+              1
+            ],
+            [
+              "fixed",
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "id": "count-shortest-routes",
+        "fixed": {
+          "1": {
+            "correct": false,
+            "status": "truncated",
+            "tests_passed": 0,
+            "tests_total": 23,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 2048,
+            "seconds": 79.75071066711098
+          },
+          "2": {
+            "correct": false,
+            "status": "truncated",
+            "tests_passed": 0,
+            "tests_total": 23,
+            "public_failed": [
+              0,
+              1
+            ],
+            "completion_tokens": 2048,
+            "seconds": 148.06249891687185
+          },
+          "3": {
+            "correct": true,
+            "status": "passed",
+            "tests_passed": 23,
+            "tests_total": 23,
+            "public_failed": [],
+            "completion_tokens": 1615,
+            "seconds": 225.94139862479642
+          }
+        },
+        "forecast": null,
+        "constrained_forecast": 1,
+        "repair_solved": true,
+        "policy_calls": {
+          "fixed_one": [
+            [
+              "fixed",
+              1
+            ]
+          ],
+          "fixed_two": [
+            [
+              "fixed",
+              2
+            ]
+          ],
+          "fixed_three": [
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "prompt_size_router": [
+            [
+              "fixed",
+              1
+            ]
+          ],
+          "model_forecast": [
+            [
+              "forecast",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "generation_length_retry": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_retry": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_two_to_three": [
+            [
+              "fixed",
+              2
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_test_ladder": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "fixed",
+              2
+            ],
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "public_feedback_repair": [
+            [
+              "fixed",
+              1
+            ],
+            [
+              "repair",
+              3
+            ]
+          ],
+          "oracle_cheapest_correct": [
+            [
+              "fixed",
+              3
+            ]
+          ],
+          "constrained_model_forecast": [
+            [
+              "constrained_forecast",
+              1
+            ],
+            [
+              "fixed",
+              1
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

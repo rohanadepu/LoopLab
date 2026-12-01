@@ -1,0 +1,14 @@
+[experiment]
+seed = 42
+n_nodes = 12
+train_hops = [1, 2]
+ood_hops = [3]
+train_per_hop = 64
+eval_per_hop = 8
+width = 24
+heads = 4
+ff_width = 48
+loop_depths = [1, 2, 3]
+batch_size = 16
+steps = 6
+learning_rate = 0.001

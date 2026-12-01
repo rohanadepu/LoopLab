@@ -1,0 +1,3733 @@
+{
+  "provenance": "measured",
+  "settings": {
+    "seed": 527016,
+    "cases": [
+      {
+        "id": "short-10",
+        "stratum": "short",
+        "split": "test",
+        "hops": 6,
+        "edges": [
+          [
+            "B",
+            "J"
+          ],
+          [
+            "I",
+            "F"
+          ],
+          [
+            "C",
+            "K"
+          ],
+          [
+            "G",
+            "A"
+          ],
+          [
+            "D",
+            "E"
+          ],
+          [
+            "F",
+            "B"
+          ],
+          [
+            "A",
+            "C"
+          ],
+          [
+            "H",
+            "D"
+          ],
+          [
+            "L",
+            "I"
+          ],
+          [
+            "E",
+            "L"
+          ],
+          [
+            "J",
+            "G"
+          ],
+          [
+            "K",
+            "H"
+          ]
+        ],
+        "start": "L",
+        "target": "A"
+      },
+      {
+        "id": "short-04",
+        "stratum": "short",
+        "split": "train",
+        "hops": 4,
+        "edges": [
+          [
+            "C",
+            "D"
+          ],
+          [
+            "J",
+            "F"
+          ],
+          [
+            "I",
+            "K"
+          ],
+          [
+            "H",
+            "L"
+          ],
+          [
+            "K",
+            "C"
+          ],
+          [
+            "L",
+            "J"
+          ],
+          [
+            "G",
+            "B"
+          ],
+          [
+            "F",
+            "G"
+          ],
+          [
+            "A",
+            "H"
+          ],
+          [
+            "E",
+            "A"
+          ],
+          [
+            "D",
+            "E"
+          ],
+          [
+            "B",
+            "I"
+          ]
+        ],
+        "start": "I",
+        "target": "E"
+      },
+      {
+        "id": "long-05",
+        "stratum": "long",
+        "split": "validation",
+        "hops": 10,
+        "edges": [
+          [
+            "L",
+            "I"
+          ],
+          [
+            "B",
+            "J"
+          ],
+          [
+            "F",
+            "K"
+          ],
+          [
+            "K",
+            "H"
+          ],
+          [
+            "J",
+            "L"
+          ],
+          [
+            "H",
+            "B"
+          ],
+          [
+            "G",
+            "E"
+          ],
+          [
+            "D",
+            "A"
+          ],
+          [
+            "I",
+            "D"
+          ],
+          [
+            "A",
+            "C"
+          ],
+          [
+            "C",
+            "G"
+          ],
+          [
+            "E",
+            "F"
+          ]
+        ],
+        "start": "F",
+        "target": "G"
+      },
+      {
+        "id": "long-03",
+        "stratum": "long",
+        "split": "train",
+        "hops": 8,
+        "edges": [
+          [
+            "C",
+            "H"
+          ],
+          [
+            "E",
+            "F"
+          ],
+          [
+            "A",
+            "B"
+          ],
+          [
+            "L",
+            "I"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "F",
+            "J"
+          ],
+          [
+            "H",
+            "D"
+          ],
+          [
+            "K",
+            "A"
+          ],
+          [
+            "D",
+            "G"
+          ],
+          [
+            "G",
+            "E"
+          ],
+          [
+            "J",
+            "L"
+          ],
+          [
+            "I",
+            "K"
+          ]
+        ],
+        "start": "B",
+        "target": "L"
+      },
+      {
+        "id": "short-07",
+        "stratum": "short",
+        "split": "test",
+        "hops": 6,
+        "edges": [
+          [
+            "G",
+            "I"
+          ],
+          [
+            "B",
+            "E"
+          ],
+          [
+            "L",
+            "K"
+          ],
+          [
+            "K",
+            "D"
+          ],
+          [
+            "E",
+            "G"
+          ],
+          [
+            "I",
+            "C"
+          ],
+          [
+            "C",
+            "J"
+          ],
+          [
+            "F",
+            "H"
+          ],
+          [
+            "H",
+            "L"
+          ],
+          [
+            "J",
+            "F"
+          ],
+          [
+            "A",
+            "B"
+          ],
+          [
+            "D",
+            "A"
+          ]
+        ],
+        "start": "H",
+        "target": "E"
+      },
+      {
+        "id": "long-06",
+        "stratum": "long",
+        "split": "validation",
+        "hops": 10,
+        "edges": [
+          [
+            "G",
+            "D"
+          ],
+          [
+            "F",
+            "E"
+          ],
+          [
+            "J",
+            "C"
+          ],
+          [
+            "H",
+            "A"
+          ],
+          [
+            "L",
+            "G"
+          ],
+          [
+            "I",
+            "F"
+          ],
+          [
+            "D",
+            "J"
+          ],
+          [
+            "B",
+            "H"
+          ],
+          [
+            "E",
+            "K"
+          ],
+          [
+            "K",
+            "L"
+          ],
+          [
+            "C",
+            "B"
+          ],
+          [
+            "A",
+            "I"
+          ]
+        ],
+        "start": "F",
+        "target": "A"
+      },
+      {
+        "id": "large-03",
+        "stratum": "large",
+        "split": "train",
+        "hops": 17,
+        "edges": [
+          [
+            "S",
+            "A"
+          ],
+          [
+            "K",
+            "J"
+          ],
+          [
+            "I",
+            "F"
+          ],
+          [
+            "F",
+            "R"
+          ],
+          [
+            "A",
+            "O"
+          ],
+          [
+            "M",
+            "B"
+          ],
+          [
+            "G",
+            "M"
+          ],
+          [
+            "B",
+            "S"
+          ],
+          [
+            "O",
+            "H"
+          ],
+          [
+            "N",
+            "D"
+          ],
+          [
+            "J",
+            "C"
+          ],
+          [
+            "D",
+            "K"
+          ],
+          [
+            "L",
+            "G"
+          ],
+          [
+            "E",
+            "Q"
+          ],
+          [
+            "H",
+            "T"
+          ],
+          [
+            "Q",
+            "I"
+          ],
+          [
+            "P",
+            "L"
+          ],
+          [
+            "T",
+            "N"
+          ],
+          [
+            "C",
+            "E"
+          ],
+          [
+            "R",
+            "P"
+          ]
+        ],
+        "start": "M",
+        "target": "P"
+      },
+      {
+        "id": "short-03",
+        "stratum": "short",
+        "split": "train",
+        "hops": 2,
+        "edges": [
+          [
+            "B",
+            "I"
+          ],
+          [
+            "D",
+            "J"
+          ],
+          [
+            "E",
+            "H"
+          ],
+          [
+            "L",
+            "A"
+          ],
+          [
+            "H",
+            "F"
+          ],
+          [
+            "G",
+            "L"
+          ],
+          [
+            "A",
+            "B"
+          ],
+          [
+            "I",
+            "K"
+          ],
+          [
+            "K",
+            "C"
+          ],
+          [
+            "J",
+            "G"
+          ],
+          [
+            "C",
+            "E"
+          ],
+          [
+            "F",
+            "D"
+          ]
+        ],
+        "start": "K",
+        "target": "E"
+      },
+      {
+        "id": "short-08",
+        "stratum": "short",
+        "split": "test",
+        "hops": 3,
+        "edges": [
+          [
+            "F",
+            "B"
+          ],
+          [
+            "G",
+            "C"
+          ],
+          [
+            "K",
+            "E"
+          ],
+          [
+            "A",
+            "L"
+          ],
+          [
+            "B",
+            "D"
+          ],
+          [
+            "L",
+            "I"
+          ],
+          [
+            "J",
+            "A"
+          ],
+          [
+            "E",
+            "F"
+          ],
+          [
+            "C",
+            "H"
+          ],
+          [
+            "I",
+            "G"
+          ],
+          [
+            "H",
+            "K"
+          ],
+          [
+            "D",
+            "J"
+          ]
+        ],
+        "start": "D",
+        "target": "L"
+      },
+      {
+        "id": "large-06",
+        "stratum": "large",
+        "split": "validation",
+        "hops": 16,
+        "edges": [
+          [
+            "H",
+            "O"
+          ],
+          [
+            "L",
+            "A"
+          ],
+          [
+            "O",
+            "T"
+          ],
+          [
+            "B",
+            "L"
+          ],
+          [
+            "M",
+            "S"
+          ],
+          [
+            "D",
+            "J"
+          ],
+          [
+            "K",
+            "P"
+          ],
+          [
+            "P",
+            "F"
+          ],
+          [
+            "R",
+            "N"
+          ],
+          [
+            "A",
+            "E"
+          ],
+          [
+            "T",
+            "Q"
+          ],
+          [
+            "I",
+            "M"
+          ],
+          [
+            "G",
+            "K"
+          ],
+          [
+            "S",
+            "D"
+          ],
+          [
+            "Q",
+            "I"
+          ],
+          [
+            "C",
+            "R"
+          ],
+          [
+            "E",
+            "C"
+          ],
+          [
+            "N",
+            "G"
+          ],
+          [
+            "F",
+            "H"
+          ],
+          [
+            "J",
+            "B"
+          ]
+        ],
+        "start": "S",
+        "target": "T"
+      },
+      {
+        "id": "long-01",
+        "stratum": "long",
+        "split": "train",
+        "hops": 8,
+        "edges": [
+          [
+            "B",
+            "F"
+          ],
+          [
+            "I",
+            "C"
+          ],
+          [
+            "G",
+            "B"
+          ],
+          [
+            "A",
+            "K"
+          ],
+          [
+            "D",
+            "L"
+          ],
+          [
+            "F",
+            "I"
+          ],
+          [
+            "H",
+            "E"
+          ],
+          [
+            "C",
+            "A"
+          ],
+          [
+            "E",
+            "J"
+          ],
+          [
+            "K",
+            "H"
+          ],
+          [
+            "J",
+            "D"
+          ],
+          [
+            "L",
+            "G"
+          ]
+        ],
+        "start": "F",
+        "target": "D"
+      },
+      {
+        "id": "large-02",
+        "stratum": "large",
+        "split": "train",
+        "hops": 14,
+        "edges": [
+          [
+            "B",
+            "G"
+          ],
+          [
+            "P",
+            "E"
+          ],
+          [
+            "T",
+            "K"
+          ],
+          [
+            "K",
+            "L"
+          ],
+          [
+            "Q",
+            "T"
+          ],
+          [
+            "A",
+            "J"
+          ],
+          [
+            "H",
+            "Q"
+          ],
+          [
+            "N",
+            "M"
+          ],
+          [
+            "S",
+            "N"
+          ],
+          [
+            "J",
+            "P"
+          ],
+          [
+            "M",
+            "I"
+          ],
+          [
+            "C",
+            "R"
+          ],
+          [
+            "O",
+            "C"
+          ],
+          [
+            "L",
+            "O"
+          ],
+          [
+            "I",
+            "B"
+          ],
+          [
+            "R",
+            "S"
+          ],
+          [
+            "D",
+            "F"
+          ],
+          [
+            "G",
+            "D"
+          ],
+          [
+            "E",
+            "H"
+          ],
+          [
+            "F",
+            "A"
+          ]
+        ],
+        "start": "L",
+        "target": "P"
+      },
+      {
+        "id": "large-04",
+        "stratum": "large",
+        "split": "train",
+        "hops": 14,
+        "edges": [
+          [
+            "B",
+            "C"
+          ],
+          [
+            "D",
+            "H"
+          ],
+          [
+            "H",
+            "E"
+          ],
+          [
+            "S",
+            "P"
+          ],
+          [
+            "O",
+            "Q"
+          ],
+          [
+            "F",
+            "A"
+          ],
+          [
+            "P",
+            "J"
+          ],
+          [
+            "Q",
+            "F"
+          ],
+          [
+            "G",
+            "I"
+          ],
+          [
+            "C",
+            "M"
+          ],
+          [
+            "R",
+            "N"
+          ],
+          [
+            "A",
+            "L"
+          ],
+          [
+            "E",
+            "G"
+          ],
+          [
+            "I",
+            "O"
+          ],
+          [
+            "M",
+            "D"
+          ],
+          [
+            "T",
+            "S"
+          ],
+          [
+            "L",
+            "K"
+          ],
+          [
+            "K",
+            "R"
+          ],
+          [
+            "J",
+            "B"
+          ],
+          [
+            "N",
+            "T"
+          ]
+        ],
+        "start": "R",
+        "target": "O"
+      },
+      {
+        "id": "large-05",
+        "stratum": "large",
+        "split": "validation",
+        "hops": 13,
+        "edges": [
+          [
+            "C",
+            "J"
+          ],
+          [
+            "I",
+            "A"
+          ],
+          [
+            "J",
+            "H"
+          ],
+          [
+            "K",
+            "C"
+          ],
+          [
+            "G",
+            "E"
+          ],
+          [
+            "L",
+            "Q"
+          ],
+          [
+            "H",
+            "F"
+          ],
+          [
+            "D",
+            "P"
+          ],
+          [
+            "A",
+            "K"
+          ],
+          [
+            "R",
+            "S"
+          ],
+          [
+            "T",
+            "M"
+          ],
+          [
+            "N",
+            "L"
+          ],
+          [
+            "S",
+            "N"
+          ],
+          [
+            "F",
+            "R"
+          ],
+          [
+            "B",
+            "O"
+          ],
+          [
+            "O",
+            "D"
+          ],
+          [
+            "P",
+            "I"
+          ],
+          [
+            "E",
+            "T"
+          ],
+          [
+            "M",
+            "B"
+          ],
+          [
+            "Q",
+            "G"
+          ]
+        ],
+        "start": "M",
+        "target": "S"
+      },
+      {
+        "id": "large-08",
+        "stratum": "large",
+        "split": "test",
+        "hops": 15,
+        "edges": [
+          [
+            "M",
+            "E"
+          ],
+          [
+            "Q",
+            "M"
+          ],
+          [
+            "D",
+            "G"
+          ],
+          [
+            "G",
+            "F"
+          ],
+          [
+            "N",
+            "Q"
+          ],
+          [
+            "K",
+            "C"
+          ],
+          [
+            "H",
+            "D"
+          ],
+          [
+            "E",
+            "O"
+          ],
+          [
+            "F",
+            "K"
+          ],
+          [
+            "S",
+            "B"
+          ],
+          [
+            "L",
+            "J"
+          ],
+          [
+            "T",
+            "S"
+          ],
+          [
+            "I",
+            "R"
+          ],
+          [
+            "A",
+            "L"
+          ],
+          [
+            "C",
+            "T"
+          ],
+          [
+            "P",
+            "H"
+          ],
+          [
+            "O",
+            "A"
+          ],
+          [
+            "J",
+            "P"
+          ],
+          [
+            "R",
+            "N"
+          ],
+          [
+            "B",
+            "I"
+          ]
+        ],
+        "start": "Q",
+        "target": "S"
+      },
+      {
+        "id": "short-01",
+        "stratum": "short",
+        "split": "train",
+        "hops": 3,
+        "edges": [
+          [
+            "C",
+            "J"
+          ],
+          [
+            "I",
+            "C"
+          ],
+          [
+            "K",
+            "B"
+          ],
+          [
+            "H",
+            "K"
+          ],
+          [
+            "J",
+            "E"
+          ],
+          [
+            "G",
+            "A"
+          ],
+          [
+            "D",
+            "I"
+          ],
+          [
+            "L",
+            "G"
+          ],
+          [
+            "A",
+            "D"
+          ],
+          [
+            "E",
+            "H"
+          ],
+          [
+            "B",
+            "F"
+          ],
+          [
+            "F",
+            "L"
+          ]
+        ],
+        "start": "I",
+        "target": "E"
+      },
+      {
+        "id": "short-09",
+        "stratum": "short",
+        "split": "test",
+        "hops": 4,
+        "edges": [
+          [
+            "G",
+            "H"
+          ],
+          [
+            "K",
+            "G"
+          ],
+          [
+            "B",
+            "A"
+          ],
+          [
+            "F",
+            "I"
+          ],
+          [
+            "E",
+            "F"
+          ],
+          [
+            "A",
+            "E"
+          ],
+          [
+            "D",
+            "L"
+          ],
+          [
+            "H",
+            "J"
+          ],
+          [
+            "C",
+            "K"
+          ],
+          [
+            "I",
+            "D"
+          ],
+          [
+            "J",
+            "B"
+          ],
+          [
+            "L",
+            "C"
+          ]
+        ],
+        "start": "K",
+        "target": "B"
+      },
+      {
+        "id": "long-07",
+        "stratum": "long",
+        "split": "test",
+        "hops": 10,
+        "edges": [
+          [
+            "D",
+            "L"
+          ],
+          [
+            "H",
+            "G"
+          ],
+          [
+            "L",
+            "B"
+          ],
+          [
+            "A",
+            "F"
+          ],
+          [
+            "I",
+            "E"
+          ],
+          [
+            "F",
+            "K"
+          ],
+          [
+            "J",
+            "A"
+          ],
+          [
+            "G",
+            "I"
+          ],
+          [
+            "C",
+            "H"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "E",
+            "J"
+          ],
+          [
+            "K",
+            "D"
+          ]
+        ],
+        "start": "G",
+        "target": "C"
+      },
+      {
+        "id": "large-01",
+        "stratum": "large",
+        "split": "train",
+        "hops": 15,
+        "edges": [
+          [
+            "K",
+            "E"
+          ],
+          [
+            "C",
+            "K"
+          ],
+          [
+            "G",
+            "F"
+          ],
+          [
+            "N",
+            "M"
+          ],
+          [
+            "L",
+            "G"
+          ],
+          [
+            "R",
+            "H"
+          ],
+          [
+            "B",
+            "I"
+          ],
+          [
+            "H",
+            "P"
+          ],
+          [
+            "I",
+            "T"
+          ],
+          [
+            "T",
+            "O"
+          ],
+          [
+            "D",
+            "Q"
+          ],
+          [
+            "Q",
+            "R"
+          ],
+          [
+            "E",
+            "B"
+          ],
+          [
+            "P",
+            "S"
+          ],
+          [
+            "O",
+            "J"
+          ],
+          [
+            "M",
+            "A"
+          ],
+          [
+            "J",
+            "D"
+          ],
+          [
+            "F",
+            "C"
+          ],
+          [
+            "A",
+            "L"
+          ],
+          [
+            "S",
+            "N"
+          ]
+        ],
+        "start": "G",
+        "target": "S"
+      },
+      {
+        "id": "long-10",
+        "stratum": "long",
+        "split": "test",
+        "hops": 9,
+        "edges": [
+          [
+            "C",
+            "J"
+          ],
+          [
+            "G",
+            "A"
+          ],
+          [
+            "B",
+            "H"
+          ],
+          [
+            "K",
+            "C"
+          ],
+          [
+            "E",
+            "G"
+          ],
+          [
+            "J",
+            "L"
+          ],
+          [
+            "I",
+            "K"
+          ],
+          [
+            "L",
+            "D"
+          ],
+          [
+            "F",
+            "I"
+          ],
+          [
+            "H",
+            "F"
+          ],
+          [
+            "D",
+            "E"
+          ],
+          [
+            "A",
+            "B"
+          ]
+        ],
+        "start": "E",
+        "target": "J"
+      },
+      {
+        "id": "large-09",
+        "stratum": "large",
+        "split": "test",
+        "hops": 12,
+        "edges": [
+          [
+            "B",
+            "T"
+          ],
+          [
+            "D",
+            "K"
+          ],
+          [
+            "Q",
+            "M"
+          ],
+          [
+            "R",
+            "J"
+          ],
+          [
+            "M",
+            "H"
+          ],
+          [
+            "F",
+            "L"
+          ],
+          [
+            "S",
+            "A"
+          ],
+          [
+            "H",
+            "G"
+          ],
+          [
+            "O",
+            "I"
+          ],
+          [
+            "J",
+            "N"
+          ],
+          [
+            "L",
+            "E"
+          ],
+          [
+            "C",
+            "F"
+          ],
+          [
+            "A",
+            "Q"
+          ],
+          [
+            "E",
+            "R"
+          ],
+          [
+            "P",
+            "B"
+          ],
+          [
+            "G",
+            "D"
+          ],
+          [
+            "K",
+            "C"
+          ],
+          [
+            "N",
+            "O"
+          ],
+          [
+            "T",
+            "S"
+          ],
+          [
+            "I",
+            "P"
+          ]
+        ],
+        "start": "H",
+        "target": "I"
+      },
+      {
+        "id": "large-07",
+        "stratum": "large",
+        "split": "test",
+        "hops": 13,
+        "edges": [
+          [
+            "R",
+            "M"
+          ],
+          [
+            "D",
+            "O"
+          ],
+          [
+            "J",
+            "S"
+          ],
+          [
+            "M",
+            "P"
+          ],
+          [
+            "Q",
+            "L"
+          ],
+          [
+            "H",
+            "T"
+          ],
+          [
+            "K",
+            "R"
+          ],
+          [
+            "N",
+            "E"
+          ],
+          [
+            "G",
+            "C"
+          ],
+          [
+            "A",
+            "B"
+          ],
+          [
+            "E",
+            "Q"
+          ],
+          [
+            "I",
+            "G"
+          ],
+          [
+            "S",
+            "F"
+          ],
+          [
+            "P",
+            "H"
+          ],
+          [
+            "F",
+            "D"
+          ],
+          [
+            "T",
+            "A"
+          ],
+          [
+            "L",
+            "I"
+          ],
+          [
+            "O",
+            "N"
+          ],
+          [
+            "B",
+            "J"
+          ],
+          [
+            "C",
+            "K"
+          ]
+        ],
+        "start": "A",
+        "target": "C"
+      },
+      {
+        "id": "long-08",
+        "stratum": "long",
+        "split": "test",
+        "hops": 8,
+        "edges": [
+          [
+            "J",
+            "C"
+          ],
+          [
+            "K",
+            "B"
+          ],
+          [
+            "E",
+            "F"
+          ],
+          [
+            "I",
+            "H"
+          ],
+          [
+            "L",
+            "A"
+          ],
+          [
+            "D",
+            "I"
+          ],
+          [
+            "H",
+            "G"
+          ],
+          [
+            "B",
+            "L"
+          ],
+          [
+            "G",
+            "K"
+          ],
+          [
+            "A",
+            "J"
+          ],
+          [
+            "F",
+            "D"
+          ],
+          [
+            "C",
+            "E"
+          ]
+        ],
+        "start": "D",
+        "target": "J"
+      },
+      {
+        "id": "long-09",
+        "stratum": "long",
+        "split": "test",
+        "hops": 9,
+        "edges": [
+          [
+            "K",
+            "F"
+          ],
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "G"
+          ],
+          [
+            "F",
+            "E"
+          ],
+          [
+            "J",
+            "H"
+          ],
+          [
+            "E",
+            "D"
+          ],
+          [
+            "L",
+            "I"
+          ],
+          [
+            "H",
+            "L"
+          ],
+          [
+            "D",
+            "J"
+          ],
+          [
+            "C",
+            "A"
+          ],
+          [
+            "I",
+            "C"
+          ],
+          [
+            "G",
+            "K"
+          ]
+        ],
+        "start": "K",
+        "target": "A"
+      },
+      {
+        "id": "large-10",
+        "stratum": "large",
+        "split": "test",
+        "hops": 12,
+        "edges": [
+          [
+            "G",
+            "H"
+          ],
+          [
+            "A",
+            "K"
+          ],
+          [
+            "F",
+            "M"
+          ],
+          [
+            "B",
+            "F"
+          ],
+          [
+            "K",
+            "E"
+          ],
+          [
+            "O",
+            "D"
+          ],
+          [
+            "R",
+            "S"
+          ],
+          [
+            "I",
+            "R"
+          ],
+          [
+            "M",
+            "T"
+          ],
+          [
+            "J",
+            "L"
+          ],
+          [
+            "S",
+            "B"
+          ],
+          [
+            "P",
+            "J"
+          ],
+          [
+            "T",
+            "G"
+          ],
+          [
+            "H",
+            "Q"
+          ],
+          [
+            "D",
+            "P"
+          ],
+          [
+            "E",
+            "O"
+          ],
+          [
+            "Q",
+            "A"
+          ],
+          [
+            "L",
+            "N"
+          ],
+          [
+            "C",
+            "I"
+          ],
+          [
+            "N",
+            "C"
+          ]
+        ],
+        "start": "A",
+        "target": "S"
+      },
+      {
+        "id": "short-06",
+        "stratum": "short",
+        "split": "validation",
+        "hops": 5,
+        "edges": [
+          [
+            "K",
+            "F"
+          ],
+          [
+            "F",
+            "H"
+          ],
+          [
+            "B",
+            "D"
+          ],
+          [
+            "J",
+            "B"
+          ],
+          [
+            "D",
+            "A"
+          ],
+          [
+            "H",
+            "I"
+          ],
+          [
+            "G",
+            "E"
+          ],
+          [
+            "I",
+            "L"
+          ],
+          [
+            "C",
+            "J"
+          ],
+          [
+            "E",
+            "K"
+          ],
+          [
+            "L",
+            "C"
+          ],
+          [
+            "A",
+            "G"
+          ]
+        ],
+        "start": "E",
+        "target": "L"
+      },
+      {
+        "id": "short-05",
+        "stratum": "short",
+        "split": "validation",
+        "hops": 2,
+        "edges": [
+          [
+            "I",
+            "B"
+          ],
+          [
+            "D",
+            "C"
+          ],
+          [
+            "B",
+            "E"
+          ],
+          [
+            "C",
+            "L"
+          ],
+          [
+            "H",
+            "D"
+          ],
+          [
+            "G",
+            "K"
+          ],
+          [
+            "E",
+            "H"
+          ],
+          [
+            "L",
+            "J"
+          ],
+          [
+            "F",
+            "A"
+          ],
+          [
+            "J",
+            "F"
+          ],
+          [
+            "A",
+            "G"
+          ],
+          [
+            "K",
+            "I"
+          ]
+        ],
+        "start": "K",
+        "target": "B"
+      },
+      {
+        "id": "short-02",
+        "stratum": "short",
+        "split": "train",
+        "hops": 5,
+        "edges": [
+          [
+            "K",
+            "L"
+          ],
+          [
+            "F",
+            "D"
+          ],
+          [
+            "H",
+            "K"
+          ],
+          [
+            "D",
+            "J"
+          ],
+          [
+            "E",
+            "F"
+          ],
+          [
+            "I",
+            "G"
+          ],
+          [
+            "L",
+            "I"
+          ],
+          [
+            "A",
+            "C"
+          ],
+          [
+            "G",
+            "B"
+          ],
+          [
+            "B",
+            "E"
+          ],
+          [
+            "C",
+            "H"
+          ],
+          [
+            "J",
+            "A"
+          ]
+        ],
+        "start": "E",
+        "target": "C"
+      },
+      {
+        "id": "long-04",
+        "stratum": "long",
+        "split": "train",
+        "hops": 9,
+        "edges": [
+          [
+            "C",
+            "L"
+          ],
+          [
+            "D",
+            "C"
+          ],
+          [
+            "B",
+            "A"
+          ],
+          [
+            "H",
+            "J"
+          ],
+          [
+            "K",
+            "B"
+          ],
+          [
+            "E",
+            "H"
+          ],
+          [
+            "G",
+            "I"
+          ],
+          [
+            "J",
+            "D"
+          ],
+          [
+            "I",
+            "F"
+          ],
+          [
+            "L",
+            "G"
+          ],
+          [
+            "A",
+            "E"
+          ],
+          [
+            "F",
+            "K"
+          ]
+        ],
+        "start": "F",
+        "target": "L"
+      },
+      {
+        "id": "long-02",
+        "stratum": "long",
+        "split": "train",
+        "hops": 8,
+        "edges": [
+          [
+            "C",
+            "L"
+          ],
+          [
+            "H",
+            "G"
+          ],
+          [
+            "K",
+            "D"
+          ],
+          [
+            "L",
+            "E"
+          ],
+          [
+            "I",
+            "J"
+          ],
+          [
+            "D",
+            "F"
+          ],
+          [
+            "F",
+            "C"
+          ],
+          [
+            "B",
+            "A"
+          ],
+          [
+            "E",
+            "I"
+          ],
+          [
+            "J",
+            "H"
+          ],
+          [
+            "A",
+            "K"
+          ],
+          [
+            "G",
+            "B"
+          ]
+        ],
+        "start": "D",
+        "target": "G"
+      }
+    ],
+    "context": 1024,
+    "cap": 512,
+    "cpu_expert_layers": 3,
+    "model_sha256": "e9f70a167e54794bebce2d456b2118730b74fa7c35e23cb1abd4378f66b17bb2",
+    "binary_sha256": "fae25fec253a70d2469146ee769cc8c783a35f991ae1d7e22e51aa647a501434",
+    "depths": [
+      1,
+      2,
+      3
+    ]
+  },
+  "sessions": [
+    {
+      "status": "ready",
+      "loaded_passes": 3,
+      "loaded_layer_slots": 48,
+      "load_ms": 15699.6,
+      "weight_bytes": 17615963136,
+      "cpu_expert_layers": 3
+    },
+    {
+      "status": "ready",
+      "loaded_passes": 3,
+      "loaded_layer_slots": 48,
+      "load_ms": 5768.82,
+      "weight_bytes": 17615963136,
+      "cpu_expert_layers": 3
+    }
+  ],
+  "answers": [
+    {
+      "id": "short-10",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 121.603,
+      "prefill_ms": 712.155,
+      "decode_ms": 4078,
+      "eos": true,
+      "generated_tokens": 147,
+      "prediction": "A",
+      "visible_status": "parsed",
+      "wall_seconds": 4.9132330000866205,
+      "cap": 512
+    },
+    {
+      "id": "short-10",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 73.5642,
+      "prefill_ms": 725.694,
+      "decode_ms": 6116.45,
+      "eos": true,
+      "generated_tokens": 147,
+      "prediction": "A",
+      "visible_status": "parsed",
+      "wall_seconds": 6.91853866702877,
+      "cap": 512
+    },
+    {
+      "id": "short-10",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 70.7123,
+      "prefill_ms": 891.7,
+      "decode_ms": 10071.8,
+      "eos": true,
+      "generated_tokens": 175,
+      "prediction": "A",
+      "visible_status": "parsed",
+      "wall_seconds": 11.040516667068005,
+      "cap": 512
+    },
+    {
+      "id": "short-04",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 35.3912,
+      "prefill_ms": 550.799,
+      "decode_ms": 3512.4,
+      "eos": true,
+      "generated_tokens": 131,
+      "prediction": "E",
+      "visible_status": "parsed",
+      "wall_seconds": 4.1038949999492615,
+      "cap": 512
+    },
+    {
+      "id": "short-04",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 67.2354,
+      "prefill_ms": 702.713,
+      "decode_ms": 8306.75,
+      "eos": true,
+      "generated_tokens": 175,
+      "prediction": "E",
+      "visible_status": "parsed",
+      "wall_seconds": 9.082064083078876,
+      "cap": 512
+    },
+    {
+      "id": "short-04",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 67.3328,
+      "prefill_ms": 1175.34,
+      "decode_ms": 7167.65,
+      "eos": true,
+      "generated_tokens": 126,
+      "prediction": "E",
+      "visible_status": "parsed",
+      "wall_seconds": 8.419033958110958,
+      "cap": 512
+    },
+    {
+      "id": "long-05",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 40.4536,
+      "prefill_ms": 733.02,
+      "decode_ms": 4952.24,
+      "eos": true,
+      "generated_tokens": 163,
+      "prediction": "G",
+      "visible_status": "parsed",
+      "wall_seconds": 5.730783582897857,
+      "cap": 512
+    },
+    {
+      "id": "long-05",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 67.5595,
+      "prefill_ms": 752.977,
+      "decode_ms": 7309.83,
+      "eos": true,
+      "generated_tokens": 171,
+      "prediction": "G",
+      "visible_status": "parsed",
+      "wall_seconds": 8.133476541843265,
+      "cap": 512
+    },
+    {
+      "id": "long-05",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 112.157,
+      "prefill_ms": 1100.56,
+      "decode_ms": 9741.69,
+      "eos": true,
+      "generated_tokens": 160,
+      "prediction": "G",
+      "visible_status": "parsed",
+      "wall_seconds": 10.956498333020136,
+      "cap": 512
+    },
+    {
+      "id": "long-03",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 36.7998,
+      "prefill_ms": 2263.36,
+      "decode_ms": 6171.47,
+      "eos": true,
+      "generated_tokens": 152,
+      "prediction": "L",
+      "visible_status": "parsed",
+      "wall_seconds": 8.475068958010525,
+      "cap": 512
+    },
+    {
+      "id": "long-03",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 124.105,
+      "prefill_ms": 1316.78,
+      "decode_ms": 7233.61,
+      "eos": true,
+      "generated_tokens": 161,
+      "prediction": "L",
+      "visible_status": "parsed",
+      "wall_seconds": 8.684805041877553,
+      "cap": 512
+    },
+    {
+      "id": "long-03",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 93.2012,
+      "prefill_ms": 1064.11,
+      "decode_ms": 10173.7,
+      "eos": true,
+      "generated_tokens": 161,
+      "prediction": "L",
+      "visible_status": "parsed",
+      "wall_seconds": 11.334543207893148,
+      "cap": 512
+    },
+    {
+      "id": "short-07",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 43.3678,
+      "prefill_ms": 812.949,
+      "decode_ms": 4573.26,
+      "eos": true,
+      "generated_tokens": 144,
+      "prediction": "E",
+      "visible_status": "parsed",
+      "wall_seconds": 5.4335899581201375,
+      "cap": 512
+    },
+    {
+      "id": "short-07",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 62.3757,
+      "prefill_ms": 1041.83,
+      "decode_ms": 6578.75,
+      "eos": true,
+      "generated_tokens": 140,
+      "prediction": "E",
+      "visible_status": "parsed",
+      "wall_seconds": 7.686401457991451,
+      "cap": 512
+    },
+    {
+      "id": "short-07",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 80.8915,
+      "prefill_ms": 1115.47,
+      "decode_ms": 9145.26,
+      "eos": true,
+      "generated_tokens": 146,
+      "prediction": "E",
+      "visible_status": "parsed",
+      "wall_seconds": 10.346208290895447,
+      "cap": 512
+    },
+    {
+      "id": "long-06",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 43.1288,
+      "prefill_ms": 812.165,
+      "decode_ms": 6957.73,
+      "eos": true,
+      "generated_tokens": 237,
+      "prediction": "A",
+      "visible_status": "parsed",
+      "wall_seconds": 7.822320458013564,
+      "cap": 512
+    },
+    {
+      "id": "long-06",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 60.2263,
+      "prefill_ms": 793.337,
+      "decode_ms": 7807.12,
+      "eos": true,
+      "generated_tokens": 183,
+      "prediction": "A",
+      "visible_status": "parsed",
+      "wall_seconds": 8.662029250059277,
+      "cap": 512
+    },
+    {
+      "id": "long-06",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 93.8489,
+      "prefill_ms": 1296.7,
+      "decode_ms": 10769.4,
+      "eos": true,
+      "generated_tokens": 159,
+      "prediction": "A",
+      "visible_status": "parsed",
+      "wall_seconds": 12.18308737501502,
+      "cap": 512
+    },
+    {
+      "id": "large-03",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 134,
+      "cache_bytes": 102580224,
+      "context_ms": 102.414,
+      "prefill_ms": 4325.01,
+      "decode_ms": 11387.5,
+      "eos": true,
+      "generated_tokens": 300,
+      "prediction": "P",
+      "visible_status": "parsed",
+      "wall_seconds": 15.995798208052292,
+      "cap": 512
+    },
+    {
+      "id": "large-03",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 134,
+      "cache_bytes": 153870336,
+      "context_ms": 120.096,
+      "prefill_ms": 1379.49,
+      "decode_ms": 12681.1,
+      "eos": true,
+      "generated_tokens": 274,
+      "prediction": "P",
+      "visible_status": "parsed",
+      "wall_seconds": 14.190908666001633,
+      "cap": 512
+    },
+    {
+      "id": "large-03",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 134,
+      "cache_bytes": 205160448,
+      "context_ms": 133.716,
+      "prefill_ms": 2002.32,
+      "decode_ms": 16467.4,
+      "eos": true,
+      "generated_tokens": 277,
+      "prediction": "P",
+      "visible_status": "parsed",
+      "wall_seconds": 18.60860262508504,
+      "cap": 512
+    },
+    {
+      "id": "short-03",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 38.0408,
+      "prefill_ms": 598.343,
+      "decode_ms": 4060.14,
+      "eos": true,
+      "generated_tokens": 112,
+      "prediction": "E",
+      "visible_status": "parsed",
+      "wall_seconds": 4.7010349170304835,
+      "cap": 512
+    },
+    {
+      "id": "short-03",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 87.1619,
+      "prefill_ms": 914.308,
+      "decode_ms": 8782.28,
+      "eos": true,
+      "generated_tokens": 135,
+      "prediction": "E",
+      "visible_status": "parsed",
+      "wall_seconds": 9.787673624930903,
+      "cap": 512
+    },
+    {
+      "id": "short-03",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 140.736,
+      "prefill_ms": 1905.87,
+      "decode_ms": 9421.63,
+      "eos": true,
+      "generated_tokens": 106,
+      "prediction": "E",
+      "visible_status": "parsed",
+      "wall_seconds": 11.474307582946494,
+      "cap": 512
+    },
+    {
+      "id": "short-08",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 64.9826,
+      "prefill_ms": 1983.03,
+      "decode_ms": 8098.5,
+      "eos": true,
+      "generated_tokens": 165,
+      "prediction": "L",
+      "visible_status": "parsed",
+      "wall_seconds": 10.162198666017503,
+      "cap": 512
+    },
+    {
+      "id": "short-08",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 108.124,
+      "prefill_ms": 1039.84,
+      "decode_ms": 8789.73,
+      "eos": true,
+      "generated_tokens": 151,
+      "prediction": "L",
+      "visible_status": "parsed",
+      "wall_seconds": 9.95252149994485,
+      "cap": 512
+    },
+    {
+      "id": "short-08",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 153.265,
+      "prefill_ms": 1760.69,
+      "decode_ms": 13884.6,
+      "eos": true,
+      "generated_tokens": 113,
+      "prediction": "L",
+      "visible_status": "parsed",
+      "wall_seconds": 15.811160415876657,
+      "cap": 512
+    },
+    {
+      "id": "large-06",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 134,
+      "cache_bytes": 102580224,
+      "context_ms": 158.078,
+      "prefill_ms": 3646.31,
+      "decode_ms": 22816.2,
+      "eos": true,
+      "generated_tokens": 383,
+      "prediction": "T",
+      "visible_status": "parsed",
+      "wall_seconds": 26.676387540996075,
+      "cap": 512
+    },
+    {
+      "id": "large-06",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 134,
+      "cache_bytes": 153870336,
+      "context_ms": 200.065,
+      "prefill_ms": 2072.49,
+      "decode_ms": 17099,
+      "eos": true,
+      "generated_tokens": 265,
+      "prediction": "T",
+      "visible_status": "parsed",
+      "wall_seconds": 19.40654862509109,
+      "cap": 512
+    },
+    {
+      "id": "large-06",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 134,
+      "cache_bytes": 205160448,
+      "context_ms": 183.041,
+      "prefill_ms": 2066.63,
+      "decode_ms": 20556.6,
+      "eos": true,
+      "generated_tokens": 268,
+      "prediction": "T",
+      "visible_status": "parsed",
+      "wall_seconds": 22.814177583903074,
+      "cap": 512
+    },
+    {
+      "id": "long-01",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 85.0012,
+      "prefill_ms": 2332.04,
+      "decode_ms": 6658.84,
+      "eos": true,
+      "generated_tokens": 161,
+      "prediction": "D",
+      "visible_status": "parsed",
+      "wall_seconds": 9.084724457934499,
+      "cap": 512
+    },
+    {
+      "id": "long-01",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 132.523,
+      "prefill_ms": 1213.14,
+      "decode_ms": 9262.19,
+      "eos": true,
+      "generated_tokens": 161,
+      "prediction": "D",
+      "visible_status": "parsed",
+      "wall_seconds": 10.616455083945766,
+      "cap": 512
+    },
+    {
+      "id": "long-01",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 130.238,
+      "prefill_ms": 1343.93,
+      "decode_ms": 11337.1,
+      "eos": true,
+      "generated_tokens": 161,
+      "prediction": "D",
+      "visible_status": "parsed",
+      "wall_seconds": 12.81607662490569,
+      "cap": 512
+    },
+    {
+      "id": "large-02",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 134,
+      "cache_bytes": 102580224,
+      "context_ms": 49.7993,
+      "prefill_ms": 1260.12,
+      "decode_ms": 15279.4,
+      "eos": true,
+      "generated_tokens": 355,
+      "prediction": "P",
+      "visible_status": "parsed",
+      "wall_seconds": 16.59624445810914,
+      "cap": 512
+    },
+    {
+      "id": "large-02",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 134,
+      "cache_bytes": 153870336,
+      "context_ms": 167.412,
+      "prefill_ms": 1910.49,
+      "decode_ms": 16087.7,
+      "eos": true,
+      "generated_tokens": 243,
+      "prediction": "P",
+      "visible_status": "parsed",
+      "wall_seconds": 18.178293583914638,
+      "cap": 512
+    },
+    {
+      "id": "large-02",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 134,
+      "cache_bytes": 205160448,
+      "context_ms": 210.489,
+      "prefill_ms": 2001.94,
+      "decode_ms": 27566.8,
+      "eos": true,
+      "generated_tokens": 313,
+      "prediction": "P",
+      "visible_status": "parsed",
+      "wall_seconds": 29.79338233405724,
+      "cap": 512
+    },
+    {
+      "id": "large-04",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 134,
+      "cache_bytes": 102580224,
+      "context_ms": 87.3209,
+      "prefill_ms": 1146.79,
+      "decode_ms": 16767.5,
+      "eos": true,
+      "generated_tokens": 387,
+      "prediction": "O",
+      "visible_status": "parsed",
+      "wall_seconds": 18.0266752501484,
+      "cap": 512
+    },
+    {
+      "id": "large-04",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 134,
+      "cache_bytes": 153870336,
+      "context_ms": 204.697,
+      "prefill_ms": 1458.6,
+      "decode_ms": 18022.3,
+      "eos": true,
+      "generated_tokens": 261,
+      "prediction": "O",
+      "visible_status": "parsed",
+      "wall_seconds": 19.69213837501593,
+      "cap": 512
+    },
+    {
+      "id": "large-04",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 134,
+      "cache_bytes": 205160448,
+      "context_ms": 152.907,
+      "prefill_ms": 2385.4,
+      "decode_ms": 19500.1,
+      "eos": true,
+      "generated_tokens": 250,
+      "prediction": "O",
+      "visible_status": "parsed",
+      "wall_seconds": 22.046098957769573,
+      "cap": 512
+    },
+    {
+      "id": "large-05",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 134,
+      "cache_bytes": 102580224,
+      "context_ms": 61.8552,
+      "prefill_ms": 916.426,
+      "decode_ms": 13654.7,
+      "eos": true,
+      "generated_tokens": 370,
+      "prediction": "S",
+      "visible_status": "parsed",
+      "wall_seconds": 14.63930470799096,
+      "cap": 512
+    },
+    {
+      "id": "large-05",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 134,
+      "cache_bytes": 153870336,
+      "context_ms": 148.383,
+      "prefill_ms": 1402.52,
+      "decode_ms": 15406.2,
+      "eos": true,
+      "generated_tokens": 247,
+      "prediction": "S",
+      "visible_status": "parsed",
+      "wall_seconds": 16.962646834086627,
+      "cap": 512
+    },
+    {
+      "id": "large-05",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 134,
+      "cache_bytes": 205160448,
+      "context_ms": 119.362,
+      "prefill_ms": 1670.89,
+      "decode_ms": 16893.3,
+      "eos": true,
+      "generated_tokens": 242,
+      "prediction": "S",
+      "visible_status": "parsed",
+      "wall_seconds": 18.69222370814532,
+      "cap": 512
+    },
+    {
+      "id": "large-08",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 134,
+      "cache_bytes": 102580224,
+      "context_ms": 43.8556,
+      "prefill_ms": 862.312,
+      "decode_ms": 11909.2,
+      "eos": true,
+      "generated_tokens": 261,
+      "prediction": "S",
+      "visible_status": "parsed",
+      "wall_seconds": 12.821124916896224,
+      "cap": 512
+    },
+    {
+      "id": "large-08",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 134,
+      "cache_bytes": 153870336,
+      "context_ms": 295.253,
+      "prefill_ms": 4495.86,
+      "decode_ms": 18042.3,
+      "eos": true,
+      "generated_tokens": 258,
+      "prediction": "S",
+      "visible_status": "parsed",
+      "wall_seconds": 22.881766208214685,
+      "cap": 512
+    },
+    {
+      "id": "large-08",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 134,
+      "cache_bytes": 205160448,
+      "context_ms": 199.517,
+      "prefill_ms": 3147.85,
+      "decode_ms": 27230.4,
+      "eos": true,
+      "generated_tokens": 258,
+      "prediction": "S",
+      "visible_status": "parsed",
+      "wall_seconds": 30.60012483294122,
+      "cap": 512
+    },
+    {
+      "id": "short-01",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 67.6254,
+      "prefill_ms": 1279.72,
+      "decode_ms": 10555.8,
+      "eos": true,
+      "generated_tokens": 152,
+      "prediction": "E",
+      "visible_status": "parsed",
+      "wall_seconds": 11.923030041856691,
+      "cap": 512
+    },
+    {
+      "id": "short-01",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 194.746,
+      "prefill_ms": 1928.66,
+      "decode_ms": 9419.67,
+      "eos": true,
+      "generated_tokens": 114,
+      "prediction": "E",
+      "visible_status": "parsed",
+      "wall_seconds": 11.549002666957676,
+      "cap": 512
+    },
+    {
+      "id": "short-01",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 272.954,
+      "prefill_ms": 2527.42,
+      "decode_ms": 14062.4,
+      "eos": true,
+      "generated_tokens": 114,
+      "prediction": "E",
+      "visible_status": "parsed",
+      "wall_seconds": 16.89383712504059,
+      "cap": 512
+    },
+    {
+      "id": "short-09",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 234.11,
+      "prefill_ms": 3248.44,
+      "decode_ms": 10177.4,
+      "eos": true,
+      "generated_tokens": 130,
+      "prediction": "B",
+      "visible_status": "parsed",
+      "wall_seconds": 13.695049667032436,
+      "cap": 512
+    },
+    {
+      "id": "short-09",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 198.241,
+      "prefill_ms": 2151.72,
+      "decode_ms": 12490,
+      "eos": true,
+      "generated_tokens": 144,
+      "prediction": "B",
+      "visible_status": "parsed",
+      "wall_seconds": 14.856305750086904,
+      "cap": 512
+    },
+    {
+      "id": "short-09",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 217.014,
+      "prefill_ms": 2801.93,
+      "decode_ms": 12405.2,
+      "eos": true,
+      "generated_tokens": 121,
+      "prediction": "B",
+      "visible_status": "parsed",
+      "wall_seconds": 15.448342624818906,
+      "cap": 512
+    },
+    {
+      "id": "long-07",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 82.0284,
+      "prefill_ms": 1245.1,
+      "decode_ms": 22376.7,
+      "eos": true,
+      "generated_tokens": 274,
+      "prediction": "C",
+      "visible_status": "parsed",
+      "wall_seconds": 23.722462042002007,
+      "cap": 512
+    },
+    {
+      "id": "long-07",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 302.256,
+      "prefill_ms": 5376.11,
+      "decode_ms": 17391.5,
+      "eos": true,
+      "generated_tokens": 195,
+      "prediction": "C",
+      "visible_status": "parsed",
+      "wall_seconds": 23.095483541022986,
+      "cap": 512
+    },
+    {
+      "id": "long-07",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 325.576,
+      "prefill_ms": 2055.29,
+      "decode_ms": 17105.3,
+      "eos": true,
+      "generated_tokens": 171,
+      "prediction": "C",
+      "visible_status": "parsed",
+      "wall_seconds": 19.50528329098597,
+      "cap": 512
+    },
+    {
+      "id": "large-01",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 134,
+      "cache_bytes": 102580224,
+      "context_ms": 266.532,
+      "prefill_ms": 3055.66,
+      "decode_ms": 16603.4,
+      "eos": true,
+      "generated_tokens": 258,
+      "prediction": "S",
+      "visible_status": "parsed",
+      "wall_seconds": 19.941624792059883,
+      "cap": 512
+    },
+    {
+      "id": "large-01",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 134,
+      "cache_bytes": 153870336,
+      "context_ms": 152.174,
+      "prefill_ms": 1694.74,
+      "decode_ms": 40209.5,
+      "eos": true,
+      "generated_tokens": 259,
+      "prediction": "S",
+      "visible_status": "parsed",
+      "wall_seconds": 42.07283000019379,
+      "cap": 512
+    },
+    {
+      "id": "large-01",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 134,
+      "cache_bytes": 205160448,
+      "context_ms": 216.922,
+      "prefill_ms": 6215.53,
+      "decode_ms": 40154.3,
+      "eos": true,
+      "generated_tokens": 259,
+      "prediction": "S",
+      "visible_status": "parsed",
+      "wall_seconds": 46.69343674997799,
+      "cap": 512
+    },
+    {
+      "id": "long-10",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 170.784,
+      "prefill_ms": 3036.23,
+      "decode_ms": 27099.1,
+      "eos": true,
+      "generated_tokens": 218,
+      "prediction": "J",
+      "visible_status": "parsed",
+      "wall_seconds": 30.409116833936423,
+      "cap": 512
+    },
+    {
+      "id": "long-10",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 417.854,
+      "prefill_ms": 4647.92,
+      "decode_ms": 12401.8,
+      "eos": true,
+      "generated_tokens": 159,
+      "prediction": "J",
+      "visible_status": "parsed",
+      "wall_seconds": 17.499206917127594,
+      "cap": 512
+    },
+    {
+      "id": "long-10",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 296.544,
+      "prefill_ms": 1864.7,
+      "decode_ms": 12633.6,
+      "eos": true,
+      "generated_tokens": 154,
+      "prediction": "J",
+      "visible_status": "parsed",
+      "wall_seconds": 14.80066958302632,
+      "cap": 512
+    },
+    {
+      "id": "large-09",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 134,
+      "cache_bytes": 102580224,
+      "context_ms": 66.767,
+      "prefill_ms": 1079.64,
+      "decode_ms": 13565.6,
+      "eos": true,
+      "generated_tokens": 258,
+      "prediction": "I",
+      "visible_status": "parsed",
+      "wall_seconds": 14.724313624901697,
+      "cap": 512
+    },
+    {
+      "id": "large-09",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 134,
+      "cache_bytes": 153870336,
+      "context_ms": 150.974,
+      "prefill_ms": 1549.7,
+      "decode_ms": 14772.8,
+      "eos": true,
+      "generated_tokens": 198,
+      "prediction": "I",
+      "visible_status": "parsed",
+      "wall_seconds": 16.511870459187776,
+      "cap": 512
+    },
+    {
+      "id": "large-09",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 134,
+      "cache_bytes": 205160448,
+      "context_ms": 166.91,
+      "prefill_ms": 2394.68,
+      "decode_ms": 18995.8,
+      "eos": true,
+      "generated_tokens": 233,
+      "prediction": "I",
+      "visible_status": "parsed",
+      "wall_seconds": 21.64672950003296,
+      "cap": 512
+    },
+    {
+      "id": "large-07",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 134,
+      "cache_bytes": 102580224,
+      "context_ms": 69.2782,
+      "prefill_ms": 1217.48,
+      "decode_ms": 12607.3,
+      "eos": true,
+      "generated_tokens": 201,
+      "prediction": "C",
+      "visible_status": "parsed",
+      "wall_seconds": 13.904066249961033,
+      "cap": 512
+    },
+    {
+      "id": "large-07",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 134,
+      "cache_bytes": 153870336,
+      "context_ms": 145.918,
+      "prefill_ms": 2130.07,
+      "decode_ms": 21552.6,
+      "eos": true,
+      "generated_tokens": 247,
+      "prediction": "C",
+      "visible_status": "parsed",
+      "wall_seconds": 23.834557125112042,
+      "cap": 512
+    },
+    {
+      "id": "large-07",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 134,
+      "cache_bytes": 205160448,
+      "context_ms": 223.691,
+      "prefill_ms": 2374.25,
+      "decode_ms": 20977.8,
+      "eos": true,
+      "generated_tokens": 241,
+      "prediction": "C",
+      "visible_status": "parsed",
+      "wall_seconds": 23.58722500014119,
+      "cap": 512
+    },
+    {
+      "id": "long-08",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 80.747,
+      "prefill_ms": 1066.29,
+      "decode_ms": 7928.64,
+      "eos": true,
+      "generated_tokens": 151,
+      "prediction": "J",
+      "visible_status": "parsed",
+      "wall_seconds": 9.097795084118843,
+      "cap": 512
+    },
+    {
+      "id": "long-08",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 287.568,
+      "prefill_ms": 3683.85,
+      "decode_ms": 13037.4,
+      "eos": true,
+      "generated_tokens": 151,
+      "prediction": "J",
+      "visible_status": "parsed",
+      "wall_seconds": 17.02122737513855,
+      "cap": 512
+    },
+    {
+      "id": "long-08",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 418.398,
+      "prefill_ms": 2705.17,
+      "decode_ms": 17820,
+      "eos": true,
+      "generated_tokens": 161,
+      "prediction": "J",
+      "visible_status": "parsed",
+      "wall_seconds": 20.959321375004947,
+      "cap": 512
+    },
+    {
+      "id": "long-09",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 206.636,
+      "prefill_ms": 790.942,
+      "decode_ms": 13019.3,
+      "eos": true,
+      "generated_tokens": 188,
+      "prediction": "A",
+      "visible_status": "parsed",
+      "wall_seconds": 14.029128040885553,
+      "cap": 512
+    },
+    {
+      "id": "long-09",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 222.114,
+      "prefill_ms": 1227.57,
+      "decode_ms": 14288.6,
+      "eos": true,
+      "generated_tokens": 153,
+      "prediction": "A",
+      "visible_status": "parsed",
+      "wall_seconds": 15.745681290980428,
+      "cap": 512
+    },
+    {
+      "id": "long-09",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 357.49,
+      "prefill_ms": 2948.09,
+      "decode_ms": 23624.7,
+      "eos": true,
+      "generated_tokens": 172,
+      "prediction": "A",
+      "visible_status": "parsed",
+      "wall_seconds": 26.936399874975905,
+      "cap": 512
+    },
+    {
+      "id": "large-10",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 134,
+      "cache_bytes": 102580224,
+      "context_ms": 119.845,
+      "prefill_ms": 2271,
+      "decode_ms": 17971.2,
+      "eos": true,
+      "generated_tokens": 252,
+      "prediction": "S",
+      "visible_status": "parsed",
+      "wall_seconds": 20.37449579196982,
+      "cap": 512
+    },
+    {
+      "id": "large-10",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 134,
+      "cache_bytes": 153870336,
+      "context_ms": 161.232,
+      "prefill_ms": 2150.14,
+      "decode_ms": 21192.7,
+      "eos": true,
+      "generated_tokens": 238,
+      "prediction": "S",
+      "visible_status": "parsed",
+      "wall_seconds": 23.526752750156447,
+      "cap": 512
+    },
+    {
+      "id": "large-10",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 134,
+      "cache_bytes": 205160448,
+      "context_ms": 303.054,
+      "prefill_ms": 2314.15,
+      "decode_ms": 21415.7,
+      "eos": true,
+      "generated_tokens": 234,
+      "prediction": "S",
+      "visible_status": "parsed",
+      "wall_seconds": 24.073220500024036,
+      "cap": 512
+    },
+    {
+      "id": "short-06",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 127.812,
+      "prefill_ms": 953.441,
+      "decode_ms": 9197.94,
+      "eos": true,
+      "generated_tokens": 159,
+      "prediction": "L",
+      "visible_status": "parsed",
+      "wall_seconds": 10.290093749994412,
+      "cap": 512
+    },
+    {
+      "id": "short-06",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 245.745,
+      "prefill_ms": 1127.13,
+      "decode_ms": 15259.6,
+      "eos": true,
+      "generated_tokens": 176,
+      "prediction": "L",
+      "visible_status": "parsed",
+      "wall_seconds": 16.656026624841616,
+      "cap": 512
+    },
+    {
+      "id": "short-06",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 196.249,
+      "prefill_ms": 1878.27,
+      "decode_ms": 16336.5,
+      "eos": true,
+      "generated_tokens": 148,
+      "prediction": "L",
+      "visible_status": "parsed",
+      "wall_seconds": 18.428913708077744,
+      "cap": 512
+    },
+    {
+      "id": "short-05",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 294.793,
+      "prefill_ms": 2334.71,
+      "decode_ms": 9043.77,
+      "eos": true,
+      "generated_tokens": 125,
+      "prediction": "B",
+      "visible_status": "parsed",
+      "wall_seconds": 11.694847082952037,
+      "cap": 512
+    },
+    {
+      "id": "short-05",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 165.001,
+      "prefill_ms": 2048.58,
+      "decode_ms": 12882.7,
+      "eos": true,
+      "generated_tokens": 138,
+      "prediction": "B",
+      "visible_status": "parsed",
+      "wall_seconds": 15.111111207865179,
+      "cap": 512
+    },
+    {
+      "id": "short-05",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 313.067,
+      "prefill_ms": 1800.18,
+      "decode_ms": 8329.64,
+      "eos": true,
+      "generated_tokens": 60,
+      "prediction": "B",
+      "visible_status": "parsed",
+      "wall_seconds": 10.488165874965489,
+      "cap": 512
+    },
+    {
+      "id": "short-02",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 143.022,
+      "prefill_ms": 2378.33,
+      "decode_ms": 9073.56,
+      "eos": true,
+      "generated_tokens": 139,
+      "prediction": "C",
+      "visible_status": "parsed",
+      "wall_seconds": 11.615550291957334,
+      "cap": 512
+    },
+    {
+      "id": "short-02",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 280.517,
+      "prefill_ms": 2045.7,
+      "decode_ms": 20990.3,
+      "eos": true,
+      "generated_tokens": 175,
+      "prediction": "C",
+      "visible_status": "parsed",
+      "wall_seconds": 23.329541167011485,
+      "cap": 512
+    },
+    {
+      "id": "short-02",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 391.207,
+      "prefill_ms": 2226.49,
+      "decode_ms": 20192.6,
+      "eos": true,
+      "generated_tokens": 148,
+      "prediction": "C",
+      "visible_status": "parsed",
+      "wall_seconds": 22.840663000009954,
+      "cap": 512
+    },
+    {
+      "id": "long-04",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 88.7594,
+      "prefill_ms": 1922.61,
+      "decode_ms": 10592.6,
+      "eos": true,
+      "generated_tokens": 172,
+      "prediction": "L",
+      "visible_status": "parsed",
+      "wall_seconds": 12.62285945797339,
+      "cap": 512
+    },
+    {
+      "id": "long-04",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 255.231,
+      "prefill_ms": 1817.55,
+      "decode_ms": 15505.8,
+      "eos": true,
+      "generated_tokens": 176,
+      "prediction": "L",
+      "visible_status": "parsed",
+      "wall_seconds": 17.589230166049674,
+      "cap": 512
+    },
+    {
+      "id": "long-04",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 156.808,
+      "prefill_ms": 2491.63,
+      "decode_ms": 17619.5,
+      "eos": true,
+      "generated_tokens": 172,
+      "prediction": "L",
+      "visible_status": "parsed",
+      "wall_seconds": 20.274608083069324,
+      "cap": 512
+    },
+    {
+      "id": "long-02",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 102,
+      "cache_bytes": 102580224,
+      "context_ms": 89.7497,
+      "prefill_ms": 1540.58,
+      "decode_ms": 9048.29,
+      "eos": true,
+      "generated_tokens": 151,
+      "prediction": "G",
+      "visible_status": "parsed",
+      "wall_seconds": 10.684508083155379,
+      "cap": 512
+    },
+    {
+      "id": "long-02",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 102,
+      "cache_bytes": 153870336,
+      "context_ms": 189.843,
+      "prefill_ms": 1523.7,
+      "decode_ms": 10835.1,
+      "eos": true,
+      "generated_tokens": 147,
+      "prediction": "G",
+      "visible_status": "parsed",
+      "wall_seconds": 12.558579875156283,
+      "cap": 512
+    },
+    {
+      "id": "long-02",
+      "correct": true,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 102,
+      "cache_bytes": 205160448,
+      "context_ms": 198.811,
+      "prefill_ms": 1798.44,
+      "decode_ms": 16981.2,
+      "eos": true,
+      "generated_tokens": 161,
+      "prediction": "G",
+      "visible_status": "parsed",
+      "wall_seconds": 18.986600374802947,
+      "cap": 512
+    }
+  ],
+  "confirmation": {
+    "analysis_sha256": "06ceb4c9370a0dd99c8f39c6806a5607363de58648690ab9a69b59058ea02e50",
+    "witnesses": [
+      {
+        "id": "large-07",
+        "correct": true,
+        "matches_replay": true,
+        "status": "ok",
+        "requested_depth": 1,
+        "prompt_tokens": 134,
+        "cache_bytes": 102580224,
+        "context_ms": 73.4698,
+        "prefill_ms": 1169.41,
+        "decode_ms": 13156.3,
+        "eos": true,
+        "generated_tokens": 201,
+        "prediction": "C",
+        "visible_status": "parsed",
+        "wall_seconds": 14.413117415970191,
+        "cap": 384
+      },
+      {
+        "id": "long-07",
+        "correct": true,
+        "matches_replay": true,
+        "status": "ok",
+        "requested_depth": 1,
+        "prompt_tokens": 102,
+        "cache_bytes": 102580224,
+        "context_ms": 85.7152,
+        "prefill_ms": 1178.43,
+        "decode_ms": 18444.8,
+        "eos": true,
+        "generated_tokens": 274,
+        "prediction": "C",
+        "visible_status": "parsed",
+        "wall_seconds": 19.71962908306159,
+        "cap": 320
+      },
+      {
+        "id": "short-07",
+        "correct": true,
+        "matches_replay": true,
+        "status": "ok",
+        "requested_depth": 1,
+        "prompt_tokens": 102,
+        "cache_bytes": 102580224,
+        "context_ms": 147.42,
+        "prefill_ms": 2206.7,
+        "decode_ms": 17927.5,
+        "eos": true,
+        "generated_tokens": 144,
+        "prediction": "E",
+        "visible_status": "parsed",
+        "wall_seconds": 20.299424832919613,
+        "cap": 192
+      },
+      {
+        "id": "long-07",
+        "correct": true,
+        "matches_replay": true,
+        "status": "ok",
+        "requested_depth": 1,
+        "prompt_tokens": 102,
+        "cache_bytes": 102580224,
+        "context_ms": 81.7542,
+        "prefill_ms": 5254.42,
+        "decode_ms": 24798.8,
+        "eos": true,
+        "generated_tokens": 274,
+        "prediction": "C",
+        "visible_status": "parsed",
+        "wall_seconds": 30.16099387500435,
+        "cap": 384
+      },
+      {
+        "id": "short-07",
+        "correct": true,
+        "matches_replay": true,
+        "status": "ok",
+        "requested_depth": 1,
+        "prompt_tokens": 102,
+        "cache_bytes": 102580224,
+        "context_ms": 66.7447,
+        "prefill_ms": 4237.25,
+        "decode_ms": 14397.7,
+        "eos": true,
+        "generated_tokens": 144,
+        "prediction": "E",
+        "visible_status": "parsed",
+        "wall_seconds": 18.732741167070344,
+        "cap": 384
+      }
+    ],
+    "sessions": [
+      {
+        "status": "ready",
+        "loaded_passes": 3,
+        "loaded_layer_slots": 48,
+        "load_ms": 11680.9,
+        "weight_bytes": 17615963136,
+        "cpu_expert_layers": 3
+      }
+    ]
+  }
+}

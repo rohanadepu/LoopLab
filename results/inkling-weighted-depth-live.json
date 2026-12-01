@@ -1,0 +1,2076 @@
+{
+  "provenance": "measured",
+  "settings": {
+    "seed": 489357,
+    "cases": [
+      {
+        "id": "weighted-09",
+        "stratum": "weighted",
+        "split": "test",
+        "hops": 4,
+        "edges": [
+          [
+            "G",
+            "D",
+            1
+          ],
+          [
+            "E",
+            "N",
+            4
+          ],
+          [
+            "M",
+            "J",
+            5
+          ],
+          [
+            "N",
+            "I",
+            1
+          ],
+          [
+            "N",
+            "O",
+            5
+          ],
+          [
+            "I",
+            "F",
+            5
+          ],
+          [
+            "E",
+            "G",
+            4
+          ],
+          [
+            "O",
+            "F",
+            5
+          ],
+          [
+            "F",
+            "J",
+            2
+          ],
+          [
+            "O",
+            "M",
+            3
+          ],
+          [
+            "N",
+            "D",
+            4
+          ],
+          [
+            "I",
+            "M",
+            3
+          ],
+          [
+            "D",
+            "M",
+            3
+          ],
+          [
+            "D",
+            "F",
+            3
+          ],
+          [
+            "G",
+            "I",
+            4
+          ],
+          [
+            "G",
+            "O",
+            4
+          ]
+        ],
+        "start": "E",
+        "finish": "J",
+        "target": "10,1"
+      },
+      {
+        "id": "weighted-01",
+        "stratum": "weighted",
+        "split": "train",
+        "hops": 4,
+        "edges": [
+          [
+            "J",
+            "I",
+            3
+          ],
+          [
+            "J",
+            "A",
+            3
+          ],
+          [
+            "I",
+            "L",
+            2
+          ],
+          [
+            "G",
+            "R",
+            2
+          ],
+          [
+            "I",
+            "G",
+            4
+          ],
+          [
+            "A",
+            "L",
+            3
+          ],
+          [
+            "D",
+            "M",
+            2
+          ],
+          [
+            "M",
+            "Q",
+            4
+          ],
+          [
+            "L",
+            "M",
+            5
+          ],
+          [
+            "A",
+            "G",
+            1
+          ],
+          [
+            "A",
+            "D",
+            1
+          ],
+          [
+            "G",
+            "M",
+            2
+          ],
+          [
+            "R",
+            "Q",
+            3
+          ],
+          [
+            "D",
+            "R",
+            2
+          ],
+          [
+            "I",
+            "D",
+            4
+          ],
+          [
+            "L",
+            "R",
+            4
+          ]
+        ],
+        "start": "J",
+        "finish": "Q",
+        "target": "9,2"
+      },
+      {
+        "id": "weighted-03",
+        "stratum": "weighted",
+        "split": "train",
+        "hops": 4,
+        "edges": [
+          [
+            "B",
+            "T",
+            4
+          ],
+          [
+            "B",
+            "G",
+            5
+          ],
+          [
+            "E",
+            "D",
+            1
+          ],
+          [
+            "T",
+            "L",
+            3
+          ],
+          [
+            "G",
+            "L",
+            3
+          ],
+          [
+            "L",
+            "M",
+            3
+          ],
+          [
+            "I",
+            "T",
+            5
+          ],
+          [
+            "I",
+            "G",
+            3
+          ],
+          [
+            "E",
+            "L",
+            3
+          ],
+          [
+            "C",
+            "I",
+            2
+          ],
+          [
+            "B",
+            "E",
+            2
+          ],
+          [
+            "C",
+            "B",
+            2
+          ],
+          [
+            "G",
+            "D",
+            4
+          ],
+          [
+            "I",
+            "E",
+            4
+          ],
+          [
+            "T",
+            "D",
+            3
+          ],
+          [
+            "D",
+            "M",
+            1
+          ]
+        ],
+        "start": "C",
+        "finish": "M",
+        "target": "6,1"
+      },
+      {
+        "id": "weighted-10",
+        "stratum": "weighted",
+        "split": "test",
+        "hops": 4,
+        "edges": [
+          [
+            "C",
+            "K",
+            5
+          ],
+          [
+            "N",
+            "E",
+            1
+          ],
+          [
+            "N",
+            "M",
+            3
+          ],
+          [
+            "Q",
+            "T",
+            2
+          ],
+          [
+            "E",
+            "T",
+            2
+          ],
+          [
+            "M",
+            "B",
+            4
+          ],
+          [
+            "Q",
+            "B",
+            1
+          ],
+          [
+            "P",
+            "Q",
+            2
+          ],
+          [
+            "T",
+            "K",
+            2
+          ],
+          [
+            "P",
+            "M",
+            1
+          ],
+          [
+            "Q",
+            "C",
+            5
+          ],
+          [
+            "H",
+            "M",
+            3
+          ],
+          [
+            "O",
+            "H",
+            4
+          ],
+          [
+            "O",
+            "P",
+            1
+          ],
+          [
+            "E",
+            "B",
+            2
+          ],
+          [
+            "E",
+            "C",
+            4
+          ],
+          [
+            "M",
+            "T",
+            2
+          ],
+          [
+            "H",
+            "E",
+            4
+          ],
+          [
+            "P",
+            "E",
+            3
+          ],
+          [
+            "H",
+            "Q",
+            3
+          ],
+          [
+            "B",
+            "K",
+            2
+          ],
+          [
+            "O",
+            "N",
+            4
+          ],
+          [
+            "N",
+            "Q",
+            4
+          ],
+          [
+            "M",
+            "C",
+            5
+          ]
+        ],
+        "start": "O",
+        "finish": "K",
+        "target": "6,2"
+      },
+      {
+        "id": "weighted-04",
+        "stratum": "weighted",
+        "split": "train",
+        "hops": 4,
+        "edges": [
+          [
+            "A",
+            "E",
+            3
+          ],
+          [
+            "C",
+            "H",
+            2
+          ],
+          [
+            "H",
+            "D",
+            1
+          ],
+          [
+            "C",
+            "E",
+            3
+          ],
+          [
+            "R",
+            "D",
+            4
+          ],
+          [
+            "A",
+            "R",
+            2
+          ],
+          [
+            "D",
+            "S",
+            1
+          ],
+          [
+            "I",
+            "H",
+            5
+          ],
+          [
+            "E",
+            "D",
+            1
+          ],
+          [
+            "L",
+            "S",
+            5
+          ],
+          [
+            "G",
+            "A",
+            1
+          ],
+          [
+            "G",
+            "I",
+            4
+          ],
+          [
+            "H",
+            "L",
+            3
+          ],
+          [
+            "G",
+            "C",
+            1
+          ],
+          [
+            "R",
+            "O",
+            4
+          ],
+          [
+            "H",
+            "O",
+            2
+          ],
+          [
+            "E",
+            "O",
+            3
+          ],
+          [
+            "C",
+            "R",
+            4
+          ],
+          [
+            "O",
+            "S",
+            1
+          ],
+          [
+            "R",
+            "L",
+            2
+          ],
+          [
+            "E",
+            "L",
+            4
+          ],
+          [
+            "A",
+            "H",
+            2
+          ],
+          [
+            "I",
+            "R",
+            1
+          ],
+          [
+            "I",
+            "E",
+            3
+          ]
+        ],
+        "start": "G",
+        "finish": "S",
+        "target": "5,2"
+      },
+      {
+        "id": "weighted-05",
+        "stratum": "weighted",
+        "split": "validation",
+        "hops": 4,
+        "edges": [
+          [
+            "O",
+            "S",
+            2
+          ],
+          [
+            "S",
+            "H",
+            3
+          ],
+          [
+            "J",
+            "H",
+            5
+          ],
+          [
+            "K",
+            "S",
+            3
+          ],
+          [
+            "S",
+            "L",
+            4
+          ],
+          [
+            "Q",
+            "H",
+            5
+          ],
+          [
+            "J",
+            "L",
+            4
+          ],
+          [
+            "F",
+            "K",
+            4
+          ],
+          [
+            "L",
+            "P",
+            2
+          ],
+          [
+            "H",
+            "P",
+            4
+          ],
+          [
+            "K",
+            "J",
+            3
+          ],
+          [
+            "K",
+            "Q",
+            1
+          ],
+          [
+            "Q",
+            "L",
+            3
+          ],
+          [
+            "F",
+            "O",
+            2
+          ],
+          [
+            "O",
+            "J",
+            1
+          ],
+          [
+            "O",
+            "Q",
+            3
+          ]
+        ],
+        "start": "F",
+        "finish": "P",
+        "target": "9,1"
+      },
+      {
+        "id": "weighted-07",
+        "stratum": "weighted",
+        "split": "validation",
+        "hops": 4,
+        "edges": [
+          [
+            "M",
+            "I",
+            2
+          ],
+          [
+            "L",
+            "I",
+            5
+          ],
+          [
+            "I",
+            "O",
+            4
+          ],
+          [
+            "N",
+            "J",
+            4
+          ],
+          [
+            "N",
+            "O",
+            3
+          ],
+          [
+            "P",
+            "O",
+            4
+          ],
+          [
+            "L",
+            "N",
+            2
+          ],
+          [
+            "J",
+            "K",
+            5
+          ],
+          [
+            "P",
+            "J",
+            2
+          ],
+          [
+            "M",
+            "N",
+            1
+          ],
+          [
+            "E",
+            "M",
+            2
+          ],
+          [
+            "M",
+            "P",
+            1
+          ],
+          [
+            "L",
+            "P",
+            1
+          ],
+          [
+            "O",
+            "K",
+            3
+          ],
+          [
+            "I",
+            "J",
+            5
+          ],
+          [
+            "E",
+            "L",
+            1
+          ]
+        ],
+        "start": "E",
+        "finish": "K",
+        "target": "9,4"
+      },
+      {
+        "id": "weighted-06",
+        "stratum": "weighted",
+        "split": "validation",
+        "hops": 4,
+        "edges": [
+          [
+            "A",
+            "H",
+            3
+          ],
+          [
+            "C",
+            "D",
+            3
+          ],
+          [
+            "T",
+            "M",
+            2
+          ],
+          [
+            "H",
+            "E",
+            3
+          ],
+          [
+            "C",
+            "M",
+            4
+          ],
+          [
+            "D",
+            "E",
+            4
+          ],
+          [
+            "G",
+            "C",
+            1
+          ],
+          [
+            "G",
+            "T",
+            3
+          ],
+          [
+            "N",
+            "S",
+            5
+          ],
+          [
+            "M",
+            "I",
+            1
+          ],
+          [
+            "I",
+            "S",
+            5
+          ],
+          [
+            "D",
+            "I",
+            5
+          ],
+          [
+            "M",
+            "N",
+            4
+          ],
+          [
+            "H",
+            "N",
+            1
+          ],
+          [
+            "T",
+            "H",
+            1
+          ],
+          [
+            "H",
+            "I",
+            5
+          ],
+          [
+            "A",
+            "D",
+            4
+          ],
+          [
+            "E",
+            "S",
+            2
+          ],
+          [
+            "A",
+            "M",
+            1
+          ],
+          [
+            "D",
+            "N",
+            4
+          ],
+          [
+            "C",
+            "H",
+            4
+          ],
+          [
+            "G",
+            "A",
+            2
+          ],
+          [
+            "M",
+            "E",
+            5
+          ],
+          [
+            "T",
+            "D",
+            5
+          ]
+        ],
+        "start": "G",
+        "finish": "S",
+        "target": "9,2"
+      },
+      {
+        "id": "weighted-02",
+        "stratum": "weighted",
+        "split": "train",
+        "hops": 4,
+        "edges": [
+          [
+            "C",
+            "I",
+            5
+          ],
+          [
+            "R",
+            "D",
+            3
+          ],
+          [
+            "A",
+            "F",
+            1
+          ],
+          [
+            "A",
+            "C",
+            1
+          ],
+          [
+            "H",
+            "L",
+            3
+          ],
+          [
+            "D",
+            "M",
+            5
+          ],
+          [
+            "T",
+            "S",
+            2
+          ],
+          [
+            "L",
+            "S",
+            5
+          ],
+          [
+            "H",
+            "T",
+            5
+          ],
+          [
+            "D",
+            "T",
+            3
+          ],
+          [
+            "C",
+            "H",
+            5
+          ],
+          [
+            "I",
+            "T",
+            3
+          ],
+          [
+            "A",
+            "R",
+            1
+          ],
+          [
+            "I",
+            "L",
+            3
+          ],
+          [
+            "F",
+            "D",
+            3
+          ],
+          [
+            "F",
+            "H",
+            5
+          ],
+          [
+            "R",
+            "H",
+            4
+          ],
+          [
+            "F",
+            "I",
+            3
+          ],
+          [
+            "M",
+            "S",
+            3
+          ],
+          [
+            "R",
+            "I",
+            2
+          ],
+          [
+            "I",
+            "M",
+            4
+          ],
+          [
+            "H",
+            "M",
+            5
+          ],
+          [
+            "D",
+            "L",
+            5
+          ],
+          [
+            "C",
+            "D",
+            3
+          ]
+        ],
+        "start": "A",
+        "finish": "S",
+        "target": "8,1"
+      },
+      {
+        "id": "weighted-08",
+        "stratum": "weighted",
+        "split": "validation",
+        "hops": 4,
+        "edges": [
+          [
+            "J",
+            "S",
+            1
+          ],
+          [
+            "S",
+            "B",
+            4
+          ],
+          [
+            "C",
+            "O",
+            2
+          ],
+          [
+            "F",
+            "D",
+            3
+          ],
+          [
+            "R",
+            "F",
+            4
+          ],
+          [
+            "R",
+            "J",
+            1
+          ],
+          [
+            "F",
+            "S",
+            3
+          ],
+          [
+            "F",
+            "P",
+            5
+          ],
+          [
+            "R",
+            "K",
+            2
+          ],
+          [
+            "J",
+            "P",
+            5
+          ],
+          [
+            "B",
+            "O",
+            4
+          ],
+          [
+            "K",
+            "P",
+            2
+          ],
+          [
+            "K",
+            "D",
+            1
+          ],
+          [
+            "J",
+            "D",
+            1
+          ],
+          [
+            "S",
+            "E",
+            4
+          ],
+          [
+            "S",
+            "C",
+            5
+          ],
+          [
+            "D",
+            "C",
+            2
+          ],
+          [
+            "E",
+            "O",
+            1
+          ],
+          [
+            "P",
+            "B",
+            4
+          ],
+          [
+            "D",
+            "E",
+            1
+          ],
+          [
+            "P",
+            "E",
+            5
+          ],
+          [
+            "K",
+            "S",
+            3
+          ],
+          [
+            "D",
+            "B",
+            4
+          ],
+          [
+            "P",
+            "C",
+            2
+          ]
+        ],
+        "start": "R",
+        "finish": "O",
+        "target": "4,1"
+      },
+      {
+        "id": "weighted-12",
+        "stratum": "weighted",
+        "split": "test",
+        "hops": 4,
+        "edges": [
+          [
+            "A",
+            "S",
+            4
+          ],
+          [
+            "J",
+            "I",
+            1
+          ],
+          [
+            "R",
+            "E",
+            2
+          ],
+          [
+            "E",
+            "J",
+            1
+          ],
+          [
+            "P",
+            "H",
+            2
+          ],
+          [
+            "R",
+            "C",
+            1
+          ],
+          [
+            "J",
+            "P",
+            2
+          ],
+          [
+            "L",
+            "Q",
+            1
+          ],
+          [
+            "J",
+            "S",
+            5
+          ],
+          [
+            "C",
+            "J",
+            3
+          ],
+          [
+            "C",
+            "Q",
+            2
+          ],
+          [
+            "A",
+            "P",
+            2
+          ],
+          [
+            "Q",
+            "I",
+            3
+          ],
+          [
+            "E",
+            "Q",
+            5
+          ],
+          [
+            "C",
+            "A",
+            2
+          ],
+          [
+            "Q",
+            "P",
+            1
+          ],
+          [
+            "Q",
+            "S",
+            3
+          ],
+          [
+            "S",
+            "H",
+            2
+          ],
+          [
+            "E",
+            "A",
+            2
+          ],
+          [
+            "R",
+            "L",
+            3
+          ],
+          [
+            "L",
+            "A",
+            3
+          ],
+          [
+            "A",
+            "I",
+            3
+          ],
+          [
+            "I",
+            "H",
+            4
+          ],
+          [
+            "L",
+            "J",
+            5
+          ]
+        ],
+        "start": "R",
+        "finish": "H",
+        "target": "6,1"
+      },
+      {
+        "id": "weighted-11",
+        "stratum": "weighted",
+        "split": "test",
+        "hops": 4,
+        "edges": [
+          [
+            "P",
+            "M",
+            5
+          ],
+          [
+            "D",
+            "P",
+            4
+          ],
+          [
+            "E",
+            "P",
+            1
+          ],
+          [
+            "M",
+            "J",
+            5
+          ],
+          [
+            "E",
+            "G",
+            3
+          ],
+          [
+            "G",
+            "M",
+            3
+          ],
+          [
+            "N",
+            "Q",
+            2
+          ],
+          [
+            "L",
+            "E",
+            4
+          ],
+          [
+            "D",
+            "G",
+            4
+          ],
+          [
+            "L",
+            "D",
+            5
+          ],
+          [
+            "D",
+            "N",
+            2
+          ],
+          [
+            "G",
+            "Q",
+            3
+          ],
+          [
+            "N",
+            "M",
+            4
+          ],
+          [
+            "P",
+            "Q",
+            4
+          ],
+          [
+            "Q",
+            "J",
+            2
+          ],
+          [
+            "E",
+            "N",
+            5
+          ]
+        ],
+        "start": "L",
+        "finish": "J",
+        "target": "11,2"
+      }
+    ],
+    "context": 1024,
+    "cap": 512,
+    "cpu_expert_layers": 3,
+    "model_sha256": "e9f70a167e54794bebce2d456b2118730b74fa7c35e23cb1abd4378f66b17bb2",
+    "binary_sha256": "fae25fec253a70d2469146ee769cc8c783a35f991ae1d7e22e51aa647a501434",
+    "depths": [
+      1,
+      2,
+      3
+    ]
+  },
+  "sessions": [
+    {
+      "status": "ready",
+      "loaded_passes": 3,
+      "loaded_layer_slots": 48,
+      "load_ms": 23884.6,
+      "weight_bytes": 17615963136,
+      "cpu_expert_layers": 3
+    }
+  ],
+  "answers": [
+    {
+      "id": "weighted-09",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 176,
+      "cache_bytes": 102580224,
+      "context_ms": 75.304,
+      "prefill_ms": 4378.34,
+      "decode_ms": 80097.8,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 84.61916200001724,
+      "cap": 512
+    },
+    {
+      "id": "weighted-09",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 176,
+      "cache_bytes": 153870336,
+      "context_ms": 377.252,
+      "prefill_ms": 8970.68,
+      "decode_ms": 88458.5,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 97.9024201661814,
+      "cap": 512
+    },
+    {
+      "id": "weighted-09",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 176,
+      "cache_bytes": 205160448,
+      "context_ms": 564.282,
+      "prefill_ms": 10860.5,
+      "decode_ms": 78955.6,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 90.44067866681144,
+      "cap": 512
+    },
+    {
+      "id": "weighted-01",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 176,
+      "cache_bytes": 102580224,
+      "context_ms": 105.816,
+      "prefill_ms": 2699.65,
+      "decode_ms": 29477.7,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 32.32869654195383,
+      "cap": 512
+    },
+    {
+      "id": "weighted-01",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 176,
+      "cache_bytes": 153870336,
+      "context_ms": 226.671,
+      "prefill_ms": 2487.91,
+      "decode_ms": 35778.1,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 38.5195264169015,
+      "cap": 512
+    },
+    {
+      "id": "weighted-01",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 176,
+      "cache_bytes": 205160448,
+      "context_ms": 115.957,
+      "prefill_ms": 3146.64,
+      "decode_ms": 51507.7,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 54.77849662490189,
+      "cap": 512
+    },
+    {
+      "id": "weighted-03",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 176,
+      "cache_bytes": 102580224,
+      "context_ms": 62.4645,
+      "prefill_ms": 2394.15,
+      "decode_ms": 26949,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 29.416720957960933,
+      "cap": 512
+    },
+    {
+      "id": "weighted-03",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 176,
+      "cache_bytes": 153870336,
+      "context_ms": 132.021,
+      "prefill_ms": 2103.28,
+      "decode_ms": 34902.8,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 37.14994933293201,
+      "cap": 512
+    },
+    {
+      "id": "weighted-03",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 176,
+      "cache_bytes": 205160448,
+      "context_ms": 130.324,
+      "prefill_ms": 2591.5,
+      "decode_ms": 42153.2,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 44.88782591698691,
+      "cap": 512
+    },
+    {
+      "id": "weighted-10",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 224,
+      "cache_bytes": 102580224,
+      "context_ms": 49.6092,
+      "prefill_ms": 1733.79,
+      "decode_ms": 25083.3,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 26.88147550006397,
+      "cap": 512
+    },
+    {
+      "id": "weighted-10",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 224,
+      "cache_bytes": 153870336,
+      "context_ms": 129.033,
+      "prefill_ms": 2247.14,
+      "decode_ms": 29366.5,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 31.757147833006456,
+      "cap": 512
+    },
+    {
+      "id": "weighted-10",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 224,
+      "cache_bytes": 205160448,
+      "context_ms": 87.4507,
+      "prefill_ms": 2990.32,
+      "decode_ms": 40431.6,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 43.51377679198049,
+      "cap": 512
+    },
+    {
+      "id": "weighted-04",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 224,
+      "cache_bytes": 102580224,
+      "context_ms": 43.546,
+      "prefill_ms": 1468.99,
+      "decode_ms": 20047.6,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 21.569474833086133,
+      "cap": 512
+    },
+    {
+      "id": "weighted-04",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 224,
+      "cache_bytes": 153870336,
+      "context_ms": 91.5503,
+      "prefill_ms": 2172.57,
+      "decode_ms": 29901.6,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 32.17325225006789,
+      "cap": 512
+    },
+    {
+      "id": "weighted-04",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 224,
+      "cache_bytes": 205160448,
+      "context_ms": 88.1879,
+      "prefill_ms": 3010.82,
+      "decode_ms": 39506.9,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 42.61394687509164,
+      "cap": 512
+    },
+    {
+      "id": "weighted-05",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 176,
+      "cache_bytes": 102580224,
+      "context_ms": 36.8649,
+      "prefill_ms": 1143.57,
+      "decode_ms": 19671,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 20.85569537500851,
+      "cap": 512
+    },
+    {
+      "id": "weighted-05",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 176,
+      "cache_bytes": 153870336,
+      "context_ms": 160.132,
+      "prefill_ms": 2043.83,
+      "decode_ms": 29491.4,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 31.703340583946556,
+      "cap": 512
+    },
+    {
+      "id": "weighted-05",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 176,
+      "cache_bytes": 205160448,
+      "context_ms": 119.878,
+      "prefill_ms": 2389.22,
+      "decode_ms": 38741.8,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 41.25459804199636,
+      "cap": 512
+    },
+    {
+      "id": "weighted-07",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 176,
+      "cache_bytes": 102580224,
+      "context_ms": 35.1108,
+      "prefill_ms": 1249.29,
+      "decode_ms": 20771.9,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 22.059330916963518,
+      "cap": 512
+    },
+    {
+      "id": "weighted-07",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 176,
+      "cache_bytes": 153870336,
+      "context_ms": 113.484,
+      "prefill_ms": 1689.06,
+      "decode_ms": 33854.1,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 35.66284975013696,
+      "cap": 512
+    },
+    {
+      "id": "weighted-07",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 176,
+      "cache_bytes": 205160448,
+      "context_ms": 193.635,
+      "prefill_ms": 2881.95,
+      "decode_ms": 48702.3,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 51.79081266699359,
+      "cap": 512
+    },
+    {
+      "id": "weighted-06",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 224,
+      "cache_bytes": 102580224,
+      "context_ms": 86.1334,
+      "prefill_ms": 1987.98,
+      "decode_ms": 29182.6,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 31.26933995797299,
+      "cap": 512
+    },
+    {
+      "id": "weighted-06",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 224,
+      "cache_bytes": 153870336,
+      "context_ms": 207.697,
+      "prefill_ms": 3802.22,
+      "decode_ms": 35726.2,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 39.75002708402462,
+      "cap": 512
+    },
+    {
+      "id": "weighted-06",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 224,
+      "cache_bytes": 205160448,
+      "context_ms": 269.447,
+      "prefill_ms": 3393.58,
+      "decode_ms": 45075.8,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 48.7503562499769,
+      "cap": 512
+    },
+    {
+      "id": "weighted-02",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 224,
+      "cache_bytes": 102580224,
+      "context_ms": 51.2752,
+      "prefill_ms": 1664.51,
+      "decode_ms": 21857.6,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 23.578917999984697,
+      "cap": 512
+    },
+    {
+      "id": "weighted-02",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 224,
+      "cache_bytes": 153870336,
+      "context_ms": 78.8394,
+      "prefill_ms": 2703.78,
+      "decode_ms": 38130.6,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 40.9214082499966,
+      "cap": 512
+    },
+    {
+      "id": "weighted-02",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 224,
+      "cache_bytes": 205160448,
+      "context_ms": 238.851,
+      "prefill_ms": 3691.46,
+      "decode_ms": 45050.1,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 48.99588283407502,
+      "cap": 512
+    },
+    {
+      "id": "weighted-08",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 224,
+      "cache_bytes": 102580224,
+      "context_ms": 62.3525,
+      "prefill_ms": 1567.69,
+      "decode_ms": 26401.6,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 28.042930041207,
+      "cap": 512
+    },
+    {
+      "id": "weighted-08",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 224,
+      "cache_bytes": 153870336,
+      "context_ms": 144.59,
+      "prefill_ms": 2411.37,
+      "decode_ms": 48043.2,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 50.626576458103955,
+      "cap": 512
+    },
+    {
+      "id": "weighted-08",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 224,
+      "cache_bytes": 205160448,
+      "context_ms": 152.203,
+      "prefill_ms": 3792.67,
+      "decode_ms": 57952.6,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 61.92462450009771,
+      "cap": 512
+    },
+    {
+      "id": "weighted-12",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 224,
+      "cache_bytes": 102580224,
+      "context_ms": 105.709,
+      "prefill_ms": 3321.77,
+      "decode_ms": 34925.4,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 38.378235291922465,
+      "cap": 512
+    },
+    {
+      "id": "weighted-12",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 224,
+      "cache_bytes": 153870336,
+      "context_ms": 178.014,
+      "prefill_ms": 3026.7,
+      "decode_ms": 649626,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 49.08517433400266,
+      "cap": 512
+    },
+    {
+      "id": "weighted-12",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 224,
+      "cache_bytes": 205160448,
+      "context_ms": 407.705,
+      "prefill_ms": 7960.47,
+      "decode_ms": 6632290.0,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 102.54414891707711,
+      "cap": 512
+    },
+    {
+      "id": "weighted-11",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 176,
+      "cache_bytes": 102580224,
+      "context_ms": 94.7227,
+      "prefill_ms": 1061900.0,
+      "decode_ms": 6264160.0,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 55.97129441588186,
+      "cap": 512
+    },
+    {
+      "id": "weighted-11",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 2,
+      "prompt_tokens": 176,
+      "cache_bytes": 153870336,
+      "context_ms": 900076,
+      "prefill_ms": 3221.68,
+      "decode_ms": 8374820.0,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 63.21352866687812,
+      "cap": 512
+    },
+    {
+      "id": "weighted-11",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 3,
+      "prompt_tokens": 176,
+      "cache_bytes": 205160448,
+      "context_ms": 335.981,
+      "prefill_ms": 2448.24,
+      "decode_ms": 9939740.0,
+      "eos": false,
+      "generated_tokens": 512,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 80.80577129195444,
+      "cap": 512
+    }
+  ],
+  "confirmation": {
+    "analysis_sha256": "48f1baabeffa08209eca8df980e9d8288f224179c2aa55e53f25660731c262bc",
+    "witnesses": [
+      {
+        "id": "weighted-09",
+        "correct": false,
+        "matches_replay": true,
+        "status": "ok",
+        "requested_depth": 1,
+        "prompt_tokens": 176,
+        "cache_bytes": 102580224,
+        "context_ms": 59.7459,
+        "prefill_ms": 1203.41,
+        "decode_ms": 12175.7,
+        "eos": false,
+        "generated_tokens": 384,
+        "prediction": null,
+        "visible_status": "empty",
+        "wall_seconds": 13.446993791963905,
+        "cap": 384
+      }
+    ],
+    "sessions": [
+      {
+        "status": "ready",
+        "loaded_passes": 3,
+        "loaded_layer_slots": 48,
+        "load_ms": 12146.8,
+        "weight_bytes": 17615963136,
+        "cpu_expert_layers": 3
+      },
+      {
+        "status": "ready",
+        "loaded_passes": 3,
+        "loaded_layer_slots": 48,
+        "load_ms": 13200.2,
+        "weight_bytes": 17615963136,
+        "cpu_expert_layers": 3
+      },
+      {
+        "status": "ready",
+        "loaded_passes": 3,
+        "loaded_layer_slots": 48,
+        "load_ms": 7711.33,
+        "weight_bytes": 17615963136,
+        "cpu_expert_layers": 3
+      }
+    ],
+    "extended_cap": {
+      "id": "weighted-09",
+      "correct": false,
+      "status": "ok",
+      "requested_depth": 1,
+      "prompt_tokens": 176,
+      "cache_bytes": 102580224,
+      "context_ms": 39.5528,
+      "prefill_ms": 823.383,
+      "decode_ms": 27304.2,
+      "eos": false,
+      "generated_tokens": 848,
+      "prediction": null,
+      "visible_status": "empty",
+      "wall_seconds": 28.17373604187742,
+      "cap": 848
+    },
+    "extended_cap_deeper": [
+      {
+        "id": "weighted-09",
+        "correct": false,
+        "status": "ok",
+        "requested_depth": 2,
+        "prompt_tokens": 176,
+        "cache_bytes": 153870336,
+        "context_ms": 67.4052,
+        "prefill_ms": 1535.27,
+        "decode_ms": 35964.7,
+        "eos": false,
+        "generated_tokens": 848,
+        "prediction": null,
+        "visible_status": "empty",
+        "wall_seconds": 37.58562295790762,
+        "cap": 848
+      },
+      {
+        "id": "weighted-09",
+        "correct": false,
+        "status": "ok",
+        "requested_depth": 3,
+        "prompt_tokens": 176,
+        "cache_bytes": 205160448,
+        "context_ms": 166.484,
+        "prefill_ms": 1559.83,
+        "decode_ms": 46011.8,
+        "eos": false,
+        "generated_tokens": 848,
+        "prediction": null,
+        "visible_status": "empty",
+        "wall_seconds": 47.75653458409943,
+        "cap": 848
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+--- a/include/llama.h
++++ b/include/llama.h
+@@ -380,6 +380,7 @@
+         uint32_t n_ubatch;              // physical maximum batch size
+         uint32_t n_seq_max;             // max number of sequences (i.e. distinct states for recurrent models)
+         uint32_t n_rs_seq;              // number of recurrent-state snapshots per seq for rollback (0 = no rollback) [EXPERIMENTAL]
++        uint32_t inkling2_loop_passes;  // context-local depth for variable-loop Inkling (0 = loaded depth) [EXPERIMENTAL]
+         uint32_t n_outputs_max;         // max outputs in a ubatch (0 = n_batch)
+         uint32_t n_outputs_max_per_seq; // max outputs per sequence (0 = n_outputs_max)
+         int32_t  n_threads;             // number of threads to use for generation
+--- a/src/llama-cparams.h
++++ b/src/llama-cparams.h
+@@ -13,6 +13,7 @@
+     uint32_t n_batch;
+     uint32_t n_ubatch;
+     uint32_t n_seq_max;
++    uint32_t inkling2_loop_passes;
+     uint32_t n_rs_seq;        // number of recurrent-state snapshots per seq for rollback
+     uint32_t n_outputs_max;   // max outputs supported by the context
+     uint32_t n_outputs_max_per_seq;
+--- a/src/llama-context.cpp
++++ b/src/llama-context.cpp
+@@ -13,6 +13,7 @@
+ #include "llama-ext.h"
+ #include "llama-sampler.h"
+ #include "llama.h"
++#include "models/models.h"
+ 
+ #include <algorithm>
+ #include <cinttypes>
+@@ -183,6 +184,7 @@
+         throw std::runtime_error("n_seq_max must be <= " + std::to_string(LLAMA_MAX_SEQ));
+     }
+ 
++    cparams.inkling2_loop_passes = params.inkling2_loop_passes;
+     cparams.n_rs_seq = params.n_rs_seq;
+     if (cparams.n_rs_seq > 0 && (!llm_arch_supports_rs_rollback(model.arch) || !hparams.causal_attn)) {
+         LLAMA_LOG_DEBUG("%s: n_rs_seq=%u requested but model does not support recurrent partial rollback; clamping to 0\n",
+@@ -4395,6 +4397,7 @@
+         /*.n_ubatch                    =*/ 512,
+         /*.n_seq_max                   =*/ 1,
+         /*.n_rs_seq                    =*/ 0,
++        /*.inkling2_loop_passes        =*/ 0,
+         /*.n_outputs_max               =*/ 0,
+         /*.n_outputs_max_per_seq       =*/ 1,
+         /*.n_threads                   =*/ GGML_DEFAULT_N_THREADS, // TODO: better default
+@@ -4441,6 +4444,19 @@
+         return nullptr;
+     }
+ 
++    if (params.inkling2_loop_passes != 0) {
++        if (model->arch != LLM_ARCH_INKLING2_LOOP || params.ctx_type != LLAMA_CONTEXT_TYPE_DEFAULT) {
++            LLAMA_LOG_ERROR("%s: context depth requires a variable-loop Inkling text context\n", __func__);
++            return nullptr;
++        }
++
++        const auto & inkling = static_cast<const llama_model_inkling2_loop &>(*model);
++        if (!inkling.varying || params.inkling2_loop_passes > inkling.n_passes) {
++            LLAMA_LOG_ERROR("%s: context depth exceeds the loaded variable-loop capacity or the model has fixed depth\n", __func__);
++            return nullptr;
++        }
++    }
++
+     if (params.n_batch == 0 && params.n_ubatch == 0) {
+         LLAMA_LOG_ERROR("%s: n_batch and n_ubatch cannot both be zero\n", __func__);
+         return nullptr;
+--- a/src/llama-model.cpp
++++ b/src/llama-model.cpp
+@@ -3433,7 +3433,13 @@
+                         filter_idx = [&](uint32_t il) {
+                             return il < hparams.n_layer() && !hparams.is_recr(il) && hparams.is_indexer_full(il);
+                         };
+-                    } else if (arch == LLM_ARCH_FALCON_H1 || arch == LLM_ARCH_INKLING2 || arch == LLM_ARCH_INKLING2_LOOP || arch == LLM_ARCH_ZAYA1) {
++                    } else if (arch == LLM_ARCH_INKLING2_LOOP) {
++                        const auto & inkling = static_cast<const llama_model_inkling2_loop &>(*this);
++                        const uint32_t slots = inkling.n_phys +
++                            (inkling.context_passes(cparams.inkling2_loop_passes) - 1) * (inkling.core_end - inkling.core_start);
++                        filter_attn = [slots](uint32_t il) { return il < slots; };
++                        filter_recr = filter_attn;
++                    } else if (arch == LLM_ARCH_FALCON_H1 || arch == LLM_ARCH_INKLING2 || arch == LLM_ARCH_ZAYA1) {
+                         filter_attn = [&](uint32_t) { return true; };
+                         filter_recr = [&](uint32_t) { return true; };
+                     } else if (arch == LLM_ARCH_NEMOTRON_H || arch == LLM_ARCH_NEMOTRON_H_MOE) {
+--- a/src/models/models.h
++++ b/src/models/models.h
+@@ -2563,6 +2563,7 @@
+ 
+     int n_layer_phys() const override { return n_phys; }
+     int layer_phys(int il) const;
++    uint32_t context_passes(uint32_t override_passes) const { return override_passes ? override_passes : n_passes; }
+ 
+     int      n_phys     = 0;
+     uint32_t core_start = 0;
+--- a/src/models/inkling2-loop.cpp
++++ b/src/models/inkling2-loop.cpp
+@@ -87,7 +87,8 @@
+     // every pass starts from the prelude output
+     auto * prelude = cur;
+     const auto prelude_blocks = blocks;
+-    for (uint32_t pass = 0; pass < m.n_passes; ++pass) {
++    const uint32_t passes = m.context_passes(cparams.inkling2_loop_passes);
++    for (uint32_t pass = 0; pass < passes; ++pass) {
+         // the bank of the previous pass: its blocks after the first core block, and its output
+         std::vector<ggml_tensor *> bank;
+         ggml_tensor * bank_out = nullptr;

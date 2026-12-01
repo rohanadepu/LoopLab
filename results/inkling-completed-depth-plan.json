@@ -1,0 +1,262 @@
+{
+  "families": [
+    "fold",
+    "short_circuit"
+  ],
+  "qualified_stress_families": [
+    "short_circuit"
+  ],
+  "counts_per_family": {
+    "train": 4,
+    "validation": 4,
+    "test": 8
+  },
+  "protocol": {
+    "cap": 2048,
+    "context": 2560,
+    "cpu_expert_layers": 3,
+    "seed": 632879,
+    "template": "<|message_system|><|content_text|>Thinking effort level: 0.2<|end_message|><|message_user|><|content_text|>{prompt}<|end_message|>",
+    "model_sha256": "e9f70a167e54794bebce2d456b2118730b74fa7c35e23cb1abd4378f66b17bb2",
+    "binary_sha256": "fae25fec253a70d2469146ee769cc8c783a35f991ae1d7e22e51aa647a501434",
+    "depths": [
+      1,
+      2,
+      3
+    ]
+  },
+  "pilot_sha256": "3dadb12e36a6f95722c21ec0e0ad57a2ba5fcf734803b98950bb9c5295a26520",
+  "pilot_summary": {
+    "alias": {
+      "1": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 43.33341402106453
+      },
+      "2": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 46.76908897946123
+      },
+      "3": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 57.79797516646795
+      }
+    },
+    "bitwise": {
+      "1": {
+        "correct": 1,
+        "wrong_integer": 1,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 78.5138961870689
+      },
+      "2": {
+        "correct": 1,
+        "wrong_integer": 0,
+        "capped": 1,
+        "malformed": 0,
+        "median_seconds": 108.29711995855905
+      },
+      "3": {
+        "correct": 1,
+        "wrong_integer": 0,
+        "capped": 1,
+        "malformed": 0,
+        "median_seconds": 148.23418872908223
+      }
+    },
+    "floor": {
+      "1": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 17.00958547904156
+      },
+      "2": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 24.297041353886016
+      },
+      "3": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 32.44614868750796
+      }
+    },
+    "fold": {
+      "1": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 5.771303437417373
+      },
+      "2": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 8.232829499989748
+      },
+      "3": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 11.464887146023102
+      }
+    },
+    "registers": {
+      "1": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 37.850771875004284
+      },
+      "2": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 47.09863847901579
+      },
+      "3": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 56.05328312551137
+      }
+    },
+    "route_ties": {
+      "1": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 40.97740664554294
+      },
+      "2": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 37.23573718755506
+      },
+      "3": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 42.639308354002424
+      }
+    },
+    "routes": {
+      "1": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 7.988952082931064
+      },
+      "2": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 14.845149874454364
+      },
+      "3": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 14.659799604560249
+      }
+    },
+    "short_circuit": {
+      "1": {
+        "correct": 0,
+        "wrong_integer": 2,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 45.44498581229709
+      },
+      "2": {
+        "correct": 1,
+        "wrong_integer": 1,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 54.57994931307621
+      },
+      "3": {
+        "correct": 2,
+        "wrong_integer": 0,
+        "capped": 0,
+        "malformed": 0,
+        "median_seconds": 86.48042270855512
+      }
+    }
+  },
+  "pilot_rescues": [
+    {
+      "id": "pilot-short_circuit-02",
+      "family": "short_circuit",
+      "target": -26,
+      "shallow_status": "wrong_integer",
+      "shallow_prediction": -32,
+      "shallow_generated_tokens": 1346,
+      "successful_deeper": {
+        "2": 1082,
+        "3": 1111
+      }
+    },
+    {
+      "id": "pilot-short_circuit-01",
+      "family": "short_circuit",
+      "target": -15,
+      "shallow_status": "wrong_integer",
+      "shallow_prediction": -3,
+      "shallow_generated_tokens": 751,
+      "successful_deeper": {
+        "3": 942
+      }
+    }
+  ],
+  "pilot_prompts": [
+    "What integer does this Python 3 program print? Give only that integer in your final answer.\n```python\na, b, total = -8, 7, 0\nfor i, x in enumerate([2, 5, -4, 9]):\n    if (a + b + x) % 3 == 0:\n        a, b = b - x, a + 2 * x\n    else:\n        a = a + x - b\n        b = (b + a) % 11\n    total += a - b if i % 2 else a + b\nprint(total + a - 2 * b)\n```",
+    "What integer does this Python 3 program print? Give only that integer in your final answer.\n```python\na = [2, 8, 3]\nb = a\nc = a[:]\nfor i, x in enumerate([8, 1, 3, -9, -4, 0]):\n    a[i % 3] += x\n    if i == 2:\n        a = b[:]\n    b[(i + 1) % 3] -= a[i % 3]\nprint(a[0] + 2 * b[1] + 3 * c[2])\n```",
+    "What integer does this Python 3 program print? Give only that integer in your final answer.\n```python\na = -6\nfor x in [-7, 0, -3, 3, 4, 9]:\n    a = (a + x) // 3 - (a - x) % 5\nprint(a)\n```",
+    "What integer does this Python 3 program print? Give only that integer in your final answer.\n```python\ntotal = -4\nfor x in [-8, -6, -9]:\n    if x > 0:\n        total += 2 * x\n    else:\n        total -= x\nprint(total)\n```",
+    "Find the minimum total cost of a directed route from S to T. The lines list the edges between successive layers. Give only the minimum cost as an integer in your final answer.\nS->A costs 6, S->B costs 3\nA->C costs 1, A->D costs 4, B->C costs 2, B->D costs 4\nC->T costs 5, D->T costs 6",
+    "Find the minimum total cost of a directed route from S to T. The lines list the edges between successive layers. Give only the minimum cost as an integer in your final answer.\nS->A costs 1, S->B costs 2\nA->C costs 3, A->D costs 7, B->C costs 6, B->D costs 7\nC->E costs 1, C->F costs 7, D->E costs 9, D->F costs 2\nE->T costs 7, F->T costs 5",
+    "What integer does this Python 3 program print? Give only that integer in your final answer.\n```python\na, b, total = -3, 4, 0\nfor i, x in enumerate([-5, 5, 6, 9, 2, -2]):\n    if (a + b + x) % 3 == 0:\n        a, b = b - x, a + 2 * x\n    else:\n        a = a + x - b\n        b = (b + a) % 11\n    total += a - b if i % 2 else a + b\nprint(total + a - 2 * b)\n```",
+    "What integer does this Python 3 program print? Give only that integer in your final answer.\n```python\ntotal = -6\nfor x in [-1, 5, 8, 9, -9]:\n    if x > 0:\n        total += 2 * x\n    else:\n        total -= x\nprint(total)\n```",
+    "What integer does this Python 3 program print? Give only that integer in your final answer.\n```python\na = [4, 1, 2]\nb = a\nc = a[:]\nfor i, x in enumerate([-3, 4, 8, 0]):\n    a[i % 3] += x\n    if i == 2:\n        a = b[:]\n    b[(i + 1) % 3] -= a[i % 3]\nprint(a[0] + 2 * b[1] + 3 * c[2])\n```",
+    "What integer does this Python 3 program print? Give only that integer in your final answer.\n```python\na = -3\nfor x in [-2, 9, 5, 2]:\n    a = (a + x) // 3 - (a - x) % 5\nprint(a)\n```",
+    "How many distinct directed routes from S to T attain the minimum total cost? The lines list the edges between successive layers. Give only the number of minimum-cost routes as an integer in your final answer.\nS->A costs 3, S->B costs 1\nA->C costs 3, A->D costs 4, B->C costs 3, B->D costs 4\nC->E costs 1, C->F costs 3, D->E costs 3, D->F costs 1\nE->T costs 1, F->T costs 4",
+    "How many distinct directed routes from S to T attain the minimum total cost? The lines list the edges between successive layers. Give only the number of minimum-cost routes as an integer in your final answer.\nS->A costs 2, S->B costs 1\nA->C costs 1, A->D costs 1, B->C costs 4, B->D costs 1\nC->E costs 1, C->F costs 4, D->E costs 1, D->F costs 4\nE->G costs 2, E->H costs 4, F->G costs 3, F->H costs 2\nG->T costs 3, H->T costs 4",
+    "What integer does this Python 3 program print? Give only that integer in your final answer.\n```python\nseen = []\ndef mark(x):\n    seen.append(x)\n    return x % 3 == 0\ntotal = 0\nfor i, x in enumerate([2, 5, -7, 6, -3, -8]):\n    if (i % 2 == 0 and mark(x)) or mark(x - 2):\n        total += x\nprint(total + sum(seen[::2]) - 2 * len(seen))\n```",
+    "What integer does this Python 3 program print? Give only that integer in your final answer.\n```python\na = -2\nfor x in [-6, -4, -7, 6]:\n    a = ((a ^ x) + (a >> 1)) % 13 - 6\nprint(a)\n```",
+    "What integer does this Python 3 program print? Give only that integer in your final answer.\n```python\nseen = []\ndef mark(x):\n    seen.append(x)\n    return x % 3 == 0\ntotal = 0\nfor i, x in enumerate([4, -3, -5, 5]):\n    if (i % 2 == 0 and mark(x)) or mark(x - 2):\n        total += x\nprint(total + sum(seen[::2]) - 2 * len(seen))\n```",
+    "What integer does this Python 3 program print? Give only that integer in your final answer.\n```python\na = -3\nfor x in [-2, 8, 7, -8, -9, -4]:\n    a = ((a ^ x) + (a >> 1)) % 13 - 6\nprint(a)\n```"
+  ],
+  "pilot_sources": {
+    "inkling-completed-depth-pilot.json": "853572ba12692b81a7f2e41270d92a0696c824b5bf65e73b9e2ac8dbe84d4720",
+    "inkling-completed-depth-pilot-extension.json": "22b798b0a1248347c4aa26d66d5726d38dadf87735844c38ccee0af7026f6bd6"
+  }
+}

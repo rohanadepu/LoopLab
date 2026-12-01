@@ -1,0 +1,400 @@
+{
+  "router_training": {
+    "seed": 53781,
+    "train_cases": 120,
+    "calibration_cases": 60,
+    "maximum_calibration_loss_in_cases": 1,
+    "fixed_three_calibration_correct": 59,
+    "training_accuracy_gain_for_three": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0.1,
+      "6": 0.25
+    },
+    "selected": {
+      "margin": 0.0,
+      "depth_by_hops": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 3,
+        "6": 3
+      },
+      "calibration": {
+        "cases": 60,
+        "correct": 59,
+        "accuracy": 0.9833333333333333,
+        "mean_depth_sum": 1.6666666666666667,
+        "mean_calls": 1,
+        "mean_completion_tokens": 134.06666666666666,
+        "mean_layer_tokens": 7714,
+        "mean_spent_generation_seconds": 26.823684284017265
+      }
+    },
+    "candidates": [
+      {
+        "margin": -1.01,
+        "depth_by_hops": {
+          "1": 3,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 3
+        },
+        "calibration": {
+          "cases": 60,
+          "correct": 59,
+          "accuracy": 0.9833333333333333,
+          "mean_depth_sum": 3,
+          "mean_calls": 1,
+          "mean_completion_tokens": 117.85,
+          "mean_layer_tokens": 10552.8,
+          "mean_spent_generation_seconds": 37.22727980281537
+        }
+      },
+      {
+        "margin": 0.0,
+        "depth_by_hops": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 3,
+          "6": 3
+        },
+        "calibration": {
+          "cases": 60,
+          "correct": 59,
+          "accuracy": 0.9833333333333333,
+          "mean_depth_sum": 1.6666666666666667,
+          "mean_calls": 1,
+          "mean_completion_tokens": 134.06666666666666,
+          "mean_layer_tokens": 7714,
+          "mean_spent_generation_seconds": 26.823684284017265
+        }
+      },
+      {
+        "margin": 0.05,
+        "depth_by_hops": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 3,
+          "6": 3
+        },
+        "calibration": {
+          "cases": 60,
+          "correct": 59,
+          "accuracy": 0.9833333333333333,
+          "mean_depth_sum": 1.6666666666666667,
+          "mean_calls": 1,
+          "mean_completion_tokens": 134.06666666666666,
+          "mean_layer_tokens": 7714,
+          "mean_spent_generation_seconds": 26.823684284017265
+        }
+      },
+      {
+        "margin": 0.1,
+        "depth_by_hops": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 3
+        },
+        "calibration": {
+          "cases": 60,
+          "correct": 57,
+          "accuracy": 0.95,
+          "mean_depth_sum": 1.3333333333333333,
+          "mean_calls": 1,
+          "mean_completion_tokens": 134.23333333333332,
+          "mean_layer_tokens": 6723.2,
+          "mean_spent_generation_seconds": 22.40668411871884
+        }
+      },
+      {
+        "margin": 0.15,
+        "depth_by_hops": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 3
+        },
+        "calibration": {
+          "cases": 60,
+          "correct": 57,
+          "accuracy": 0.95,
+          "mean_depth_sum": 1.3333333333333333,
+          "mean_calls": 1,
+          "mean_completion_tokens": 134.23333333333332,
+          "mean_layer_tokens": 6723.2,
+          "mean_spent_generation_seconds": 22.40668411871884
+        }
+      },
+      {
+        "margin": 0.25,
+        "depth_by_hops": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1
+        },
+        "calibration": {
+          "cases": 60,
+          "correct": 55,
+          "accuracy": 0.9166666666666666,
+          "mean_depth_sum": 1,
+          "mean_calls": 1,
+          "mean_completion_tokens": 134.78333333333333,
+          "mean_layer_tokens": 5682.8,
+          "mean_spent_generation_seconds": 17.72364691105128
+        }
+      },
+      {
+        "margin": 1.0,
+        "depth_by_hops": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1
+        },
+        "calibration": {
+          "cases": 60,
+          "correct": 55,
+          "accuracy": 0.9166666666666666,
+          "mean_depth_sum": 1,
+          "mean_calls": 1,
+          "mean_completion_tokens": 134.78333333333333,
+          "mean_layer_tokens": 5682.8,
+          "mean_spent_generation_seconds": 17.72364691105128
+        }
+      }
+    ]
+  },
+  "heldout_fixed": {
+    "1": {
+      "graph": {
+        "cases": 12,
+        "correct": 12,
+        "cap_hits": 0,
+        "median_completion_tokens": 138.5,
+        "median_seconds": 3.661480228882283
+      },
+      "arithmetic": {
+        "cases": 3,
+        "correct": 3,
+        "cap_hits": 0,
+        "median_completion_tokens": 147,
+        "median_seconds": 3.8488090420141816
+      },
+      "coding": {
+        "cases": 4,
+        "correct": 4,
+        "cap_hits": 0,
+        "median_completion_tokens": 548.0,
+        "median_seconds": 14.476840750081465
+      }
+    },
+    "3": {
+      "graph": {
+        "cases": 12,
+        "correct": 12,
+        "cap_hits": 0,
+        "median_completion_tokens": 122.0,
+        "median_seconds": 8.393863020464778
+      },
+      "arithmetic": {
+        "cases": 3,
+        "correct": 3,
+        "cap_hits": 0,
+        "median_completion_tokens": 136,
+        "median_seconds": 8.958491625031456
+      },
+      "coding": {
+        "cases": 4,
+        "correct": 4,
+        "cap_hits": 0,
+        "median_completion_tokens": 367.0,
+        "median_seconds": 21.14655241696164
+      }
+    }
+  },
+  "heldout_graph_policies": {
+    "fixed_one": {
+      "cases": 12,
+      "correct": 12,
+      "accuracy": 1,
+      "mean_depth_sum": 1,
+      "mean_calls": 1,
+      "mean_completion_tokens": 143.41666666666666,
+      "mean_layer_tokens": 5890,
+      "mean_spent_generation_seconds": 3.949781836825423
+    },
+    "fixed_three": {
+      "cases": 12,
+      "correct": 12,
+      "accuracy": 1,
+      "mean_depth_sum": 3,
+      "mean_calls": 1,
+      "mean_completion_tokens": 123.5,
+      "mean_layer_tokens": 10824,
+      "mean_spent_generation_seconds": 8.571078551971974
+    },
+    "hop_router": {
+      "cases": 12,
+      "correct": 12,
+      "accuracy": 1,
+      "mean_depth_sum": 1.6666666666666667,
+      "mean_calls": 1,
+      "mean_completion_tokens": 138.66666666666666,
+      "mean_layer_tokens": 7916,
+      "mean_spent_generation_seconds": 6.071855437553798
+    },
+    "retry_if_incomplete_or_malformed": {
+      "cases": 12,
+      "correct": 12,
+      "accuracy": 1,
+      "mean_depth_sum": 1,
+      "mean_calls": 1,
+      "mean_completion_tokens": 143.41666666666666,
+      "mean_layer_tokens": 5890,
+      "mean_spent_generation_seconds": 3.949781836825423
+    },
+    "oracle_cheapest_correct": {
+      "cases": 12,
+      "correct": 12,
+      "accuracy": 1,
+      "mean_depth_sum": 1,
+      "mean_calls": 1,
+      "mean_completion_tokens": 143.41666666666666,
+      "mean_layer_tokens": 5890,
+      "mean_spent_generation_seconds": 3.949781836825423
+    },
+    "random_work_matched_to_hop_router": {
+      "cases": 12,
+      "probability_of_three": 0.410620186461289,
+      "correct": 12.0,
+      "accuracy": 1.0,
+      "mean_depth_sum": 1.821240372922578,
+      "mean_calls": 1.0,
+      "mean_completion_tokens": 135.23848128631266,
+      "mean_layer_tokens": 7916.0,
+      "mean_spent_generation_seconds": 5.847379555691842
+    },
+    "random_work_matched_to_retry": {
+      "cases": 12,
+      "probability_of_three": 0.0,
+      "correct": 12.0,
+      "accuracy": 1.0,
+      "mean_depth_sum": 1.0,
+      "mean_calls": 1.0,
+      "mean_completion_tokens": 143.41666666666666,
+      "mean_layer_tokens": 5890.0,
+      "mean_spent_generation_seconds": 3.949781836825423
+    }
+  },
+  "paired_edge_order": {
+    "1": {
+      "pairs": 6,
+      "original_correct": 6,
+      "reshuffled_correct": 6,
+      "prediction_changed": 0,
+      "correctness_changed": 0,
+      "mean_reshuffle_token_change": 6.833333333333333
+    },
+    "3": {
+      "pairs": 6,
+      "original_correct": 6,
+      "reshuffled_correct": 6,
+      "prediction_changed": 0,
+      "correctness_changed": 0,
+      "mean_reshuffle_token_change": -5.666666666666667
+    }
+  },
+  "historical_cap_rescue": {
+    "cases": 7,
+    "correct": 7,
+    "cap_hits": 0,
+    "median_completion_tokens": 194,
+    "median_seconds": 10.340635291999206
+  },
+  "coding": [
+    {
+      "task": "merge-intervals",
+      "passes": 1,
+      "status": "passed",
+      "tests_passed": 23,
+      "tests_total": 23,
+      "completion_tokens": 482
+    },
+    {
+      "task": "longest-budget-window",
+      "passes": 1,
+      "status": "passed",
+      "tests_passed": 25,
+      "tests_total": 25,
+      "completion_tokens": 462
+    },
+    {
+      "task": "stable-top-frequency",
+      "passes": 1,
+      "status": "passed",
+      "tests_passed": 24,
+      "tests_total": 24,
+      "completion_tokens": 614
+    },
+    {
+      "task": "minimum-coins",
+      "passes": 1,
+      "status": "passed",
+      "tests_passed": 26,
+      "tests_total": 26,
+      "completion_tokens": 760
+    },
+    {
+      "task": "merge-intervals",
+      "passes": 3,
+      "status": "passed",
+      "tests_passed": 23,
+      "tests_total": 23,
+      "completion_tokens": 330
+    },
+    {
+      "task": "longest-budget-window",
+      "passes": 3,
+      "status": "passed",
+      "tests_passed": 25,
+      "tests_total": 25,
+      "completion_tokens": 243
+    },
+    {
+      "task": "stable-top-frequency",
+      "passes": 3,
+      "status": "passed",
+      "tests_passed": 24,
+      "tests_total": 24,
+      "completion_tokens": 404
+    },
+    {
+      "task": "minimum-coins",
+      "passes": 3,
+      "status": "passed",
+      "tests_passed": 26,
+      "tests_total": 26,
+      "completion_tokens": 623
+    }
+  ]
+}

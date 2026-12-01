@@ -1,0 +1,219 @@
+{
+  "provenance": "measured",
+  "gguf_sha256": "e9f70a167e54794bebce2d456b2118730b74fa7c35e23cb1abd4378f66b17bb2",
+  "context": 4096,
+  "cpu_moe_layers": 3,
+  "request_attempts": [
+    {
+      "fields": {},
+      "verified_startup_depth": 1,
+      "visible_answer": "26",
+      "completion_tokens": 50,
+      "finish_reason": "stop",
+      "token_id_trace_sha256": "07ffd551060801e74933760a15cd7fdb78658b1792993491f83c0ec415e53568"
+    },
+    {
+      "fields": {
+        "loop_num_passes": 3
+      },
+      "verified_startup_depth": 1,
+      "visible_answer": "26",
+      "completion_tokens": 50,
+      "finish_reason": "stop",
+      "token_id_trace_sha256": "07ffd551060801e74933760a15cd7fdb78658b1792993491f83c0ec415e53568"
+    },
+    {
+      "fields": {
+        "loop_count": 3
+      },
+      "verified_startup_depth": 1,
+      "visible_answer": "26",
+      "completion_tokens": 50,
+      "finish_reason": "stop",
+      "token_id_trace_sha256": "07ffd551060801e74933760a15cd7fdb78658b1792993491f83c0ec415e53568"
+    },
+    {
+      "fields": {
+        "inkling2_loop.loop.count": 3
+      },
+      "verified_startup_depth": 1,
+      "visible_answer": "26",
+      "completion_tokens": 50,
+      "finish_reason": "stop",
+      "token_id_trace_sha256": "07ffd551060801e74933760a15cd7fdb78658b1792993491f83c0ec415e53568"
+    }
+  ],
+  "constrained_forecasts": [
+    {
+      "id": "maximum-overlap",
+      "mode": "constrained_forecast",
+      "passes": 1,
+      "selected_passes": 1,
+      "prompt_tokens": 153,
+      "completion_tokens": 1,
+      "seconds": 1.4481054169591516,
+      "layer_tokens": 3696
+    },
+    {
+      "id": "signed-shortest-window",
+      "mode": "constrained_forecast",
+      "passes": 1,
+      "selected_passes": 1,
+      "prompt_tokens": 163,
+      "completion_tokens": 1,
+      "seconds": 1.5573370000347495,
+      "layer_tokens": 3936
+    },
+    {
+      "id": "weighted-schedule",
+      "mode": "constrained_forecast",
+      "passes": 1,
+      "selected_passes": 1,
+      "prompt_tokens": 176,
+      "completion_tokens": 1,
+      "seconds": 1.5509088328108191,
+      "layer_tokens": 4248
+    },
+    {
+      "id": "lexicographic-supersequence",
+      "mode": "constrained_forecast",
+      "passes": 1,
+      "selected_passes": 1,
+      "prompt_tokens": 149,
+      "completion_tokens": 1,
+      "seconds": 1.2022357499226928,
+      "layer_tokens": 3600
+    },
+    {
+      "id": "obstacle-grid-routing",
+      "mode": "constrained_forecast",
+      "passes": 1,
+      "selected_passes": 1,
+      "prompt_tokens": 210,
+      "completion_tokens": 1,
+      "seconds": 1.724549625068903,
+      "layer_tokens": 5064
+    },
+    {
+      "id": "count-best-nonadjacent",
+      "mode": "constrained_forecast",
+      "passes": 1,
+      "selected_passes": 1,
+      "prompt_tokens": 186,
+      "completion_tokens": 1,
+      "seconds": 1.608623665990308,
+      "layer_tokens": 4488
+    },
+    {
+      "id": "lexicographic-directed-trail",
+      "mode": "constrained_forecast",
+      "passes": 1,
+      "selected_passes": 1,
+      "prompt_tokens": 181,
+      "completion_tokens": 1,
+      "seconds": 2.3072605000343174,
+      "layer_tokens": 4368
+    },
+    {
+      "id": "count-shortest-routes",
+      "mode": "constrained_forecast",
+      "passes": 1,
+      "selected_passes": 1,
+      "prompt_tokens": 213,
+      "completion_tokens": 1,
+      "seconds": 3.5322001660242677,
+      "layer_tokens": 5136
+    }
+  ],
+  "coding_cap_retry": {
+    "id": "count-best-nonadjacent",
+    "split": "test",
+    "passes": 1,
+    "baseline_max_tokens": 2048,
+    "baseline_completion_tokens": 2048,
+    "larger_budget": {
+      "visible_answer": "",
+      "finish_reason": "length",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 199,
+        "prompt_ms": 2467.478,
+        "prompt_per_token_ms": 12.399386934673368,
+        "prompt_per_second": 80.64914864489167,
+        "predicted_n": 3881,
+        "predicted_ms": 204493.063,
+        "predicted_per_token_ms": 52.70439768041237,
+        "predicted_per_second": 18.973748757433402
+      },
+      "prompt_tokens": 199,
+      "completion_tokens": 3881,
+      "max_tokens": 3881,
+      "seconds": 207.22459683404304,
+      "status": "truncated",
+      "tests_passed": 0,
+      "tests_total": 24,
+      "correct": false,
+      "public_failed": [
+        0,
+        1
+      ],
+      "public_seconds": 0.0
+    }
+  },
+  "startup_control": {
+    "verified_startup_depth": 3,
+    "visible_answer": "26",
+    "completion_tokens": 50,
+    "finish_reason": "stop",
+    "token_id_trace_sha256": "07ffd551060801e74933760a15cd7fdb78658b1792993491f83c0ec415e53568"
+  },
+  "graph_control": {
+    "request_attempts": [
+      {
+        "fields": {},
+        "verified_startup_depth": 1,
+        "visible_answer": "B",
+        "completion_tokens": 148,
+        "finish_reason": "stop",
+        "token_id_trace_sha256": "94baf9acb7f3e48efa3c0bcc8406a781c488fb2d5435a9f40f0ed65bb4e9dc64"
+      },
+      {
+        "fields": {
+          "loop_num_passes": 3
+        },
+        "verified_startup_depth": 1,
+        "visible_answer": "B",
+        "completion_tokens": 148,
+        "finish_reason": "stop",
+        "token_id_trace_sha256": "94baf9acb7f3e48efa3c0bcc8406a781c488fb2d5435a9f40f0ed65bb4e9dc64"
+      },
+      {
+        "fields": {
+          "loop_count": 3
+        },
+        "verified_startup_depth": 1,
+        "visible_answer": "B",
+        "completion_tokens": 148,
+        "finish_reason": "stop",
+        "token_id_trace_sha256": "94baf9acb7f3e48efa3c0bcc8406a781c488fb2d5435a9f40f0ed65bb4e9dc64"
+      },
+      {
+        "fields": {
+          "inkling2_loop.loop.count": 3
+        },
+        "verified_startup_depth": 1,
+        "visible_answer": "B",
+        "completion_tokens": 148,
+        "finish_reason": "stop",
+        "token_id_trace_sha256": "94baf9acb7f3e48efa3c0bcc8406a781c488fb2d5435a9f40f0ed65bb4e9dc64"
+      }
+    ],
+    "startup_control": {
+      "verified_startup_depth": 3,
+      "visible_answer": "B",
+      "completion_tokens": 171,
+      "finish_reason": "stop",
+      "token_id_trace_sha256": "86ebed5e380b6219eb0786d5bb5fe95db1d007d5c359d822976cf397178be23b"
+    }
+  }
+}

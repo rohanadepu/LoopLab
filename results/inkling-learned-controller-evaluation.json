@@ -1,0 +1,884 @@
+{
+  "learned": {
+    "solved": 30,
+    "n": 30,
+    "mean_work": 6702.8
+  },
+  "hop_rule": {
+    "solved": 30,
+    "n": 30,
+    "mean_work": 7658.4
+  },
+  "hindsight_oracle": {
+    "solved": 30,
+    "n": 30,
+    "mean_work": 5732.0
+  },
+  "fixed": [
+    {
+      "action": [
+        1,
+        96
+      ],
+      "solved": 1,
+      "n": 30,
+      "mean_work": 4718.4
+    },
+    {
+      "action": [
+        1,
+        128
+      ],
+      "solved": 11,
+      "n": 30,
+      "mean_work": 5380.8
+    },
+    {
+      "action": [
+        1,
+        160
+      ],
+      "solved": 25,
+      "n": 30,
+      "mean_work": 5649.6
+    },
+    {
+      "action": [
+        1,
+        192
+      ],
+      "solved": 29,
+      "n": 30,
+      "mean_work": 5712.8
+    },
+    {
+      "action": [
+        2,
+        96
+      ],
+      "solved": 5,
+      "n": 30,
+      "mean_work": 6885.6
+    },
+    {
+      "action": [
+        2,
+        128
+      ],
+      "solved": 12,
+      "n": 30,
+      "mean_work": 7776.0
+    },
+    {
+      "action": [
+        2,
+        160
+      ],
+      "solved": 26,
+      "n": 30,
+      "mean_work": 8115.6
+    },
+    {
+      "action": [
+        2,
+        192
+      ],
+      "solved": 29,
+      "n": 30,
+      "mean_work": 8216.4
+    },
+    {
+      "action": [
+        3,
+        96
+      ],
+      "solved": 5,
+      "n": 30,
+      "mean_work": 9187.2
+    },
+    {
+      "action": [
+        3,
+        128
+      ],
+      "solved": 20,
+      "n": 30,
+      "mean_work": 10120.0
+    },
+    {
+      "action": [
+        3,
+        160
+      ],
+      "solved": 29,
+      "n": 30,
+      "mean_work": 10428.8
+    },
+    {
+      "action": [
+        3,
+        192
+      ],
+      "solved": 30,
+      "n": 30,
+      "mean_work": 10446.4
+    },
+    {
+      "action": [
+        1,
+        320
+      ],
+      "solved": 30,
+      "n": 30,
+      "mean_work": 5732.0
+    },
+    {
+      "action": [
+        2,
+        320
+      ],
+      "solved": 30,
+      "n": 30,
+      "mean_work": 8238.0
+    },
+    {
+      "action": [
+        3,
+        320
+      ],
+      "solved": 30,
+      "n": 30,
+      "mean_work": 10446.4
+    }
+  ],
+  "selection_counts": [
+    {
+      "action": [
+        1,
+        160
+      ],
+      "count": 9
+    },
+    {
+      "action": [
+        1,
+        192
+      ],
+      "count": 14
+    },
+    {
+      "action": [
+        2,
+        192
+      ],
+      "count": 4
+    },
+    {
+      "action": [
+        3,
+        192
+      ],
+      "count": 3
+    }
+  ],
+  "against_fixed_three_192": {
+    "accuracy_difference": 0.0,
+    "accuracy_difference_ci": [
+      0.0,
+      0.0
+    ],
+    "work_savings": 0.35836268953898,
+    "work_savings_ci": [
+      0.32142189143477207,
+      0.39325671614397123
+    ],
+    "controller_only": 0,
+    "baseline_only": 0
+  },
+  "selections": [
+    {
+      "id": "fresh-h3-04",
+      "hops": 3,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        128
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 119
+      }
+    },
+    {
+      "id": "fresh-h6-01",
+      "hops": 6,
+      "action": [
+        2,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        192
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": false,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 145
+      }
+    },
+    {
+      "id": "fresh-h1-02",
+      "hops": 1,
+      "action": [
+        1,
+        160
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        96
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 54
+      }
+    },
+    {
+      "id": "fresh-h1-01",
+      "hops": 1,
+      "action": [
+        1,
+        160
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        128
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 127
+      }
+    },
+    {
+      "id": "fresh-h2-01",
+      "hops": 2,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 136
+      }
+    },
+    {
+      "id": "fresh-h2-05",
+      "hops": 2,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 134
+      }
+    },
+    {
+      "id": "fresh-h5-02",
+      "hops": 5,
+      "action": [
+        2,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        192
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": false,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 177
+      }
+    },
+    {
+      "id": "fresh-h4-03",
+      "hops": 4,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 147
+      }
+    },
+    {
+      "id": "fresh-h5-01",
+      "hops": 5,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 139
+      }
+    },
+    {
+      "id": "fresh-h3-03",
+      "hops": 3,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        128
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 122
+      }
+    },
+    {
+      "id": "fresh-h6-04",
+      "hops": 6,
+      "action": [
+        2,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        192
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": false,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 187
+      }
+    },
+    {
+      "id": "fresh-h3-05",
+      "hops": 3,
+      "action": [
+        1,
+        160
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 149
+      }
+    },
+    {
+      "id": "fresh-h3-02",
+      "hops": 3,
+      "action": [
+        1,
+        160
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        128
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 117
+      }
+    },
+    {
+      "id": "fresh-h4-02",
+      "hops": 4,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 135
+      }
+    },
+    {
+      "id": "fresh-h6-03",
+      "hops": 6,
+      "action": [
+        3,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": false,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 145
+      }
+    },
+    {
+      "id": "fresh-h2-04",
+      "hops": 2,
+      "action": [
+        1,
+        160
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        128
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 112
+      }
+    },
+    {
+      "id": "fresh-h5-03",
+      "hops": 5,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 159
+      }
+    },
+    {
+      "id": "fresh-h4-01",
+      "hops": 4,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        192
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 163
+      }
+    },
+    {
+      "id": "fresh-h1-03",
+      "hops": 1,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        128
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 110
+      }
+    },
+    {
+      "id": "fresh-h6-05",
+      "hops": 6,
+      "action": [
+        3,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        320
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": false,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 149
+      }
+    },
+    {
+      "id": "fresh-h4-04",
+      "hops": 4,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 130
+      }
+    },
+    {
+      "id": "fresh-h5-05",
+      "hops": 5,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 133
+      }
+    },
+    {
+      "id": "fresh-h4-05",
+      "hops": 4,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 131
+      }
+    },
+    {
+      "id": "fresh-h1-04",
+      "hops": 1,
+      "action": [
+        1,
+        160
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        128
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 108
+      }
+    },
+    {
+      "id": "fresh-h6-02",
+      "hops": 6,
+      "action": [
+        3,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": false,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 150
+      }
+    },
+    {
+      "id": "fresh-h1-05",
+      "hops": 1,
+      "action": [
+        1,
+        160
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        128
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 111
+      }
+    },
+    {
+      "id": "fresh-h5-04",
+      "hops": 5,
+      "action": [
+        2,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        128
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": false,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 134
+      }
+    },
+    {
+      "id": "fresh-h3-01",
+      "hops": 3,
+      "action": [
+        1,
+        160
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 152
+      }
+    },
+    {
+      "id": "fresh-h2-02",
+      "hops": 2,
+      "action": [
+        1,
+        160
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        160
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 142
+      }
+    },
+    {
+      "id": "fresh-h2-03",
+      "hops": 2,
+      "action": [
+        1,
+        192
+      ],
+      "correct": true,
+      "oracle_action": [
+        1,
+        128
+      ],
+      "oracle_correct": true,
+      "matched_cheapest_correct_work": true,
+      "outcome": {
+        "correct": true,
+        "prompt_tokens": 102,
+        "generated_tokens": 126
+      }
+    }
+  ],
+  "observed_cheapest_fixed_matching_learned_accuracy": {
+    "action": [
+      1,
+      320
+    ],
+    "solved": 30,
+    "n": 30,
+    "mean_work": 5732.0
+  },
+  "against_fixed_one_320": {
+    "accuracy_difference": 0.0,
+    "accuracy_difference_ci": [
+      0.0,
+      0.0
+    ],
+    "work_savings": -0.16936496859734818,
+    "work_savings_ci": [
+      -0.2262787764498433,
+      -0.114088558613374
+    ],
+    "controller_only": 0,
+    "baseline_only": 0
+  },
+  "ablations": {
+    "depth_only_at_192": {
+      "threshold": 0.87,
+      "solved": 30,
+      "n": 30,
+      "mean_work": 6702.8,
+      "selection_counts": [
+        {
+          "action": [
+            1,
+            192
+          ],
+          "count": 23
+        },
+        {
+          "action": [
+            2,
+            192
+          ],
+          "count": 4
+        },
+        {
+          "action": [
+            3,
+            192
+          ],
+          "count": 3
+        }
+      ]
+    },
+    "budget_only_at_three": {
+      "threshold": 0.87,
+      "solved": 30,
+      "n": 30,
+      "mean_work": 10446.4,
+      "selection_counts": [
+        {
+          "action": [
+            3,
+            128
+          ],
+          "count": 3
+        },
+        {
+          "action": [
+            3,
+            160
+          ],
+          "count": 14
+        },
+        {
+          "action": [
+            3,
+            192
+          ],
+          "count": 13
+        }
+      ]
+    }
+  },
+  "frozen_sha256": "cd6dfa00b38b3b9bc0c63ff086778c6950404866ca128298344950077fdb6cc5"
+}

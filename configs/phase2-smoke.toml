@@ -1,0 +1,19 @@
+[phase2]
+benchmarks = ["cycle_traversal", "graph_reachability", "arithmetic_chain", "sequence_selection"]
+seeds = [7, 11]
+data_seed = 982451
+train_per_difficulty = 8
+eval_per_difficulty = 4
+width = 16
+heads = 2
+ff_width = 32
+train_depths = [1, 2]
+eval_depths = [1, 2, 3]
+steps = 4
+batch_size = 8
+learning_rate = 0.001
+profile_batch_sizes = [1, 4]
+profile_warmup = 1
+profile_repeats = 2
+bootstrap_draws = 32
+activation_cases = 3

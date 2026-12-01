@@ -1,0 +1,167 @@
+{
+  "provenance": "measured",
+  "gguf_sha256": "e9f70a167e54794bebce2d456b2118730b74fa7c35e23cb1abd4378f66b17bb2",
+  "passes": 3,
+  "parallel": 1,
+  "seed": 20261123,
+  "probes": [
+    {
+      "context": 8192,
+      "visible_answer": "H",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 27,
+        "prompt_ms": 620.765,
+        "prompt_per_token_ms": 22.991296296296294,
+        "prompt_per_second": 43.494720224239444,
+        "predicted_n": 63,
+        "predicted_ms": 3940.298,
+        "predicted_per_token_ms": 63.55319354838709,
+        "predicted_per_second": 15.734850511306506
+      },
+      "prompt_tokens": 27,
+      "completion_tokens": 63,
+      "max_tokens": 8149,
+      "seconds": 4.564693083055317,
+      "status": "passed",
+      "startup_seconds": 6.4338128748349845,
+      "swap_growth_mib": 436.81,
+      "test_seconds": 11.265289125032723
+    },
+    {
+      "context": 16384,
+      "visible_answer": "H",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 27,
+        "prompt_ms": 489.459,
+        "prompt_per_token_ms": 18.12811111111111,
+        "prompt_per_second": 55.16294521093697,
+        "predicted_n": 63,
+        "predicted_ms": 3820.998,
+        "predicted_per_token_ms": 61.629,
+        "predicted_per_second": 16.226127310194876
+      },
+      "prompt_tokens": 27,
+      "completion_tokens": 63,
+      "max_tokens": 16341,
+      "seconds": 4.312333832960576,
+      "status": "passed",
+      "startup_seconds": 1.8186396670062095,
+      "swap_growth_mib": 463.93,
+      "test_seconds": 6.344096624990925
+    },
+    {
+      "context": 32768,
+      "status": "failed",
+      "description": "HTTP Error 500: Internal Server Error",
+      "test_seconds": 2.1396947090979666,
+      "metal_out_of_memory": true
+    }
+  ],
+  "budget_controls": {
+    "context": 16384,
+    "cases": [
+      {
+        "id": "merge-intervals",
+        "group": "coding",
+        "visible_answer": "```python\ndef solve(intervals):\n   ",
+        "finish_reason": "length",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 122,
+          "prompt_ms": 851.387,
+          "prompt_per_token_ms": 6.978581967213114,
+          "prompt_per_second": 143.29558708319482,
+          "predicted_n": 192,
+          "predicted_ms": 11964.015,
+          "predicted_per_token_ms": 62.63882198952879,
+          "predicted_per_second": 15.964540331987212
+        },
+        "prompt_tokens": 122,
+        "completion_tokens": 192,
+        "max_tokens": 192,
+        "seconds": 12.821424374822527,
+        "correct": false,
+        "status": "truncated",
+        "tests_passed": 0,
+        "tests_total": 23
+      },
+      {
+        "id": "merge-intervals",
+        "group": "coding",
+        "visible_answer": "```python\ndef solve(intervals):\n    if not intervals:\n        return []\n    iv = sorted([list(map(int, x)) for x in intervals], key=lambda x: (x[0], x[1]))\n    merged = [iv[0]]\n    for left, right in iv[1:]:\n        cur = merged[-1]\n        if left <= cur[1]:\n            if right > cur[1]:\n                cur[1] = right\n        else:\n            merged.append([left, right])\n    return merged\n```",
+        "finish_reason": "stop",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 122,
+          "prompt_ms": 1192.727,
+          "prompt_per_token_ms": 9.776450819672132,
+          "prompt_per_second": 102.28660875455992,
+          "predicted_n": 330,
+          "predicted_ms": 21203.866,
+          "predicted_per_token_ms": 64.44944072948329,
+          "predicted_per_second": 15.516038443178237
+        },
+        "prompt_tokens": 122,
+        "completion_tokens": 330,
+        "max_tokens": 16246,
+        "seconds": 22.415701125049964,
+        "correct": true,
+        "status": "passed",
+        "tests_passed": 23,
+        "tests_total": 23
+      },
+      {
+        "id": "test-h6-13",
+        "group": "budget",
+        "visible_answer": "I",
+        "finish_reason": "stop",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 102,
+          "prompt_ms": 1026.51,
+          "prompt_per_token_ms": 10.063823529411765,
+          "prompt_per_second": 99.36581231551568,
+          "predicted_n": 163,
+          "predicted_ms": 10189.681,
+          "predicted_per_token_ms": 62.899265432098765,
+          "predicted_per_second": 15.898436859799634
+        },
+        "prompt_tokens": 102,
+        "completion_tokens": 163,
+        "max_tokens": 192,
+        "seconds": 11.219419792061672,
+        "prediction": "I",
+        "status": "valid",
+        "correct": true
+      },
+      {
+        "id": "test-h6-13",
+        "group": "budget",
+        "visible_answer": "I",
+        "finish_reason": "stop",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 102,
+          "prompt_ms": 1139.205,
+          "prompt_per_token_ms": 11.168676470588235,
+          "prompt_per_second": 89.53612387586081,
+          "predicted_n": 163,
+          "predicted_ms": 10390.187,
+          "predicted_per_token_ms": 64.13695679012346,
+          "predicted_per_second": 15.591634683764596
+        },
+        "prompt_tokens": 102,
+        "completion_tokens": 163,
+        "max_tokens": 16266,
+        "seconds": 11.532217000145465,
+        "prediction": "I",
+        "status": "valid",
+        "correct": true
+      }
+    ]
+  }
+}

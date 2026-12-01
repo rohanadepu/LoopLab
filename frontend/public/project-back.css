@@ -1,0 +1,18 @@
+.portfolio-project-nav {
+  width: fit-content;
+  margin-inline-start: clamp(1rem, 4vw, 4rem);
+  color: inherit;
+  line-height: 1;
+}
+.portfolio-project-nav a {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: .35rem;
+  color: inherit;
+  font: 500 1.25rem/1 system-ui, sans-serif;
+  text-decoration: none;
+}
+.portfolio-project-nav a:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+.portfolio-project-nav a:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }

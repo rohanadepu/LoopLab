@@ -1,0 +1,2047 @@
+{
+  "provenance": "measured",
+  "settings": {
+    "gguf_sha256": "e9f70a167e54794bebce2d456b2118730b74fa7c35e23cb1abd4378f66b17bb2",
+    "llama_cpp_revision": "f5e6915c28f10330885fcb9243a93ae98d3115ab",
+    "binary_sha256": "6a9b4acb9fef966e2469b9f4588acf54926b2f9b1d1b1c1b8e7c5d6d191d504a",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "context": 512,
+    "cpu_expert_layers": 3,
+    "max_generated_tokens": 24,
+    "prompts": {
+      "graph": "Follow the directed edges for exactly five hops from E. Reply with the final node. Edges: K->G, A->F, B->C, C->K, J->I, I->H, D->B, F->E, G->L, E->J, H->D, L->A",
+      "coding": "Write a Python function solve(nums) that returns the first index where the sum of elements to its left equals the sum of elements to its right. Return -1 for an empty list or if no index works. The list can include negative numbers."
+    }
+  },
+  "fixed": {
+    "1": {
+      "model": {
+        "status": "ready",
+        "loaded_passes": 1,
+        "loaded_layer_slots": 24,
+        "load_ms": 3813.34,
+        "weight_bytes": 17615963136,
+        "cpu_expert_layers": 3
+      },
+      "tensor_loads": 1,
+      "swap_growth_mib": 746.25,
+      "wall_seconds": 6.695689624873921,
+      "responses": [
+        {
+          "case": "graph",
+          "request_depth": 0,
+          "status": "ok",
+          "requested_depth": 0,
+          "prompt_tokens": 68,
+          "cache_bytes": 52248576,
+          "context_ms": 25.9747,
+          "prefill_ms": 667.434,
+          "decode_ms": 733.767,
+          "eos": false,
+          "trace": [
+            {
+              "token": 11,
+              "logits_hash": "f5d6dcbf9f9a5319",
+              "top_logit": 28.9309883
+            },
+            {
+              "token": 149904,
+              "logits_hash": "6c1f00fa4142a349",
+              "top_logit": 26.7155666
+            },
+            {
+              "token": 145026,
+              "logits_hash": "2c8cb1c5b55e5fe2",
+              "top_logit": 28.3412666
+            },
+            {
+              "token": 38,
+              "logits_hash": "73a002adf0d4b82e",
+              "top_logit": 27.6418056
+            },
+            {
+              "token": 11,
+              "logits_hash": "48b94de50da9558d",
+              "top_logit": 29.3472919
+            },
+            {
+              "token": 149995,
+              "logits_hash": "45ed21d911af2130",
+              "top_logit": 27.5157681
+            },
+            {
+              "token": 145026,
+              "logits_hash": "1d4585b180accc52",
+              "top_logit": 28.2064342
+            },
+            {
+              "token": 39,
+              "logits_hash": "56e72d7ebfe5eb3a",
+              "top_logit": 28.267992
+            },
+            {
+              "token": 11,
+              "logits_hash": "975daac99963e7d3",
+              "top_logit": 29.3500481
+            },
+            {
+              "token": 149958,
+              "logits_hash": "e62e19f60c773182",
+              "top_logit": 27.5830555
+            },
+            {
+              "token": 145026,
+              "logits_hash": "1c5735d25bc57d88",
+              "top_logit": 28.4501801
+            },
+            {
+              "token": 40,
+              "logits_hash": "cd0f805293a73886",
+              "top_logit": 28.0786705
+            },
+            {
+              "token": 11,
+              "logits_hash": "3bbcc18762c7e419",
+              "top_logit": 29.28792
+            },
+            {
+              "token": 149985,
+              "logits_hash": "7bfa9eeb5ae75875",
+              "top_logit": 26.0700207
+            },
+            {
+              "token": 145026,
+              "logits_hash": "84993f672e204c54",
+              "top_logit": 28.3923054
+            },
+            {
+              "token": 33,
+              "logits_hash": "cd24ed48a7624daf",
+              "top_logit": 28.3505936
+            },
+            {
+              "token": 11,
+              "logits_hash": "5f723dd66cd57db0",
+              "top_logit": 29.4687767
+            },
+            {
+              "token": 150001,
+              "logits_hash": "9ccd4aefcd0edef7",
+              "top_logit": 28.290123
+            },
+            {
+              "token": 145026,
+              "logits_hash": "621192bf87d965e6",
+              "top_logit": 28.6112232
+            },
+            {
+              "token": 36,
+              "logits_hash": "8e8abea6ccc99c35",
+              "top_logit": 28.583847
+            },
+            {
+              "token": 11,
+              "logits_hash": "197826ba15ea5505",
+              "top_logit": 29.5812092
+            },
+            {
+              "token": 149978,
+              "logits_hash": "4b42dd66ddc6ba9f",
+              "top_logit": 28.515583
+            },
+            {
+              "token": 145026,
+              "logits_hash": "9b153e58c29de662",
+              "top_logit": 28.6896172
+            },
+            {
+              "token": 34,
+              "logits_hash": "69d5ae81ed3597ef",
+              "top_logit": 28.0509796
+            }
+          ]
+        },
+        {
+          "case": "coding",
+          "request_depth": 0,
+          "status": "ok",
+          "requested_depth": 0,
+          "prompt_tokens": 50,
+          "cache_bytes": 52248576,
+          "context_ms": 32.31425,
+          "prefill_ms": 384.748417,
+          "decode_ms": 661.550042,
+          "eos": false,
+          "trace": [
+            {
+              "token": 68014,
+              "logits_hash": "4b41816cbe2596f4",
+              "top_logit": 27.5198326
+            },
+            {
+              "token": 371,
+              "logits_hash": "dc05eeb213ef0c42",
+              "top_logit": 20.8893394
+            },
+            {
+              "token": 150131,
+              "logits_hash": "08d44702c317d7ec",
+              "top_logit": 24.9949722
+            },
+            {
+              "token": 150201,
+              "logits_hash": "ab97737f360fcd3c",
+              "top_logit": 27.1777649
+            },
+            {
+              "token": 150583,
+              "logits_hash": "82d5de70cb06309d",
+              "top_logit": 28.2790546
+            },
+            {
+              "token": 149876,
+              "logits_hash": "f71e05636bbd387c",
+              "top_logit": 29.2126846
+            },
+            {
+              "token": 150716,
+              "logits_hash": "0649a37b4bcf9747",
+              "top_logit": 28.2438717
+            },
+            {
+              "token": 149879,
+              "logits_hash": "75fde522e6d69100",
+              "top_logit": 28.2916794
+            },
+            {
+              "token": 149876,
+              "logits_hash": "528c42d14b3871cf",
+              "top_logit": 29.2919521
+            },
+            {
+              "token": 150135,
+              "logits_hash": "1a57783bde71a89c",
+              "top_logit": 28.5840492
+            },
+            {
+              "token": 150689,
+              "logits_hash": "2998eea3b959a0a4",
+              "top_logit": 28.3345413
+            },
+            {
+              "token": 153612,
+              "logits_hash": "2e9a2ddd37947736",
+              "top_logit": 27.5987015
+            },
+            {
+              "token": 150706,
+              "logits_hash": "6c93dee15bfeb8e0",
+              "top_logit": 28.1903
+            },
+            {
+              "token": 12,
+              "logits_hash": "c521f57551e8ecb5",
+              "top_logit": 27.9792252
+            },
+            {
+              "token": 1519,
+              "logits_hash": "2b94f840877e1fa7",
+              "top_logit": 27.0918503
+            },
+            {
+              "token": 150811,
+              "logits_hash": "557b56da691c4aee",
+              "top_logit": 28.4039555
+            },
+            {
+              "token": 156723,
+              "logits_hash": "9b48db2aee7a91ed",
+              "top_logit": 28.3028316
+            },
+            {
+              "token": 150114,
+              "logits_hash": "0b9aa131ddbfa7e5",
+              "top_logit": 27.7966976
+            },
+            {
+              "token": 150349,
+              "logits_hash": "6db8de1aa3aa7fca",
+              "top_logit": 28.2331581
+            },
+            {
+              "token": 12,
+              "logits_hash": "d9db109678c31864",
+              "top_logit": 29.5202713
+            },
+            {
+              "token": 1519,
+              "logits_hash": "a4fe17e56a2c0a51",
+              "top_logit": 26.3301716
+            },
+            {
+              "token": 150811,
+              "logits_hash": "3c333a03bd0f03f5",
+              "top_logit": 27.5545979
+            },
+            {
+              "token": 13,
+              "logits_hash": "74811b319bc4a7af",
+              "top_logit": 29.5773582
+            },
+            {
+              "token": 150271,
+              "logits_hash": "460efe0a5ed245a5",
+              "top_logit": 28.7178059
+            }
+          ]
+        }
+      ]
+    },
+    "2": {
+      "model": {
+        "status": "ready",
+        "loaded_passes": 2,
+        "loaded_layer_slots": 36,
+        "load_ms": 3315.4,
+        "weight_bytes": 17615963136,
+        "cpu_expert_layers": 3
+      },
+      "tensor_loads": 1,
+      "swap_growth_mib": 22.25,
+      "wall_seconds": 7.654641957953572,
+      "responses": [
+        {
+          "case": "graph",
+          "request_depth": 0,
+          "status": "ok",
+          "requested_depth": 0,
+          "prompt_tokens": 68,
+          "cache_bytes": 78372864,
+          "context_ms": 41.9685,
+          "prefill_ms": 904.867,
+          "decode_ms": 1121.97,
+          "eos": false,
+          "trace": [
+            {
+              "token": 13,
+              "logits_hash": "4f1ea808a389d1d8",
+              "top_logit": 29.1052551
+            },
+            {
+              "token": 68014,
+              "logits_hash": "5aa6a8264a1ec149",
+              "top_logit": 27.5051041
+            },
+            {
+              "token": 1874,
+              "logits_hash": "cde906541d4d189f",
+              "top_logit": 20.8478241
+            },
+            {
+              "token": 1545,
+              "logits_hash": "2c3cbf73e307e6f8",
+              "top_logit": 18.0030403
+            },
+            {
+              "token": 149887,
+              "logits_hash": "49aa718b9adbaec3",
+              "top_logit": 13.8665571
+            },
+            {
+              "token": 149876,
+              "logits_hash": "c3f8eb2f94fa3bc4",
+              "top_logit": 27.4592094
+            },
+            {
+              "token": 162687,
+              "logits_hash": "df79f25d79934cf1",
+              "top_logit": 18.1607418
+            },
+            {
+              "token": 71624,
+              "logits_hash": "cee671fe6b925163",
+              "top_logit": 20.7571297
+            },
+            {
+              "token": 175456,
+              "logits_hash": "66fc68b36e8bae4f",
+              "top_logit": -0.402735233
+            },
+            {
+              "token": 151041,
+              "logits_hash": "f97ccf02835f0054",
+              "top_logit": 22.2243385
+            },
+            {
+              "token": 13,
+              "logits_hash": "4606167db5b33e10",
+              "top_logit": 27.4990101
+            },
+            {
+              "token": 151860,
+              "logits_hash": "ce45f9ff832f33c6",
+              "top_logit": 21.7186451
+            },
+            {
+              "token": 193136,
+              "logits_hash": "97acde8d7a4c9978",
+              "top_logit": 26.3335857
+            },
+            {
+              "token": 149880,
+              "logits_hash": "51d4fc5b4624a092",
+              "top_logit": 29.4424286
+            },
+            {
+              "token": 151389,
+              "logits_hash": "56969fee6663b9f8",
+              "top_logit": 27.7640305
+            },
+            {
+              "token": 152223,
+              "logits_hash": "1e8b715724adf39c",
+              "top_logit": 29.1274738
+            },
+            {
+              "token": 151030,
+              "logits_hash": "36affeeff2a29457",
+              "top_logit": 28.2348213
+            },
+            {
+              "token": 149899,
+              "logits_hash": "34a08c2c063df243",
+              "top_logit": 29.1260929
+            },
+            {
+              "token": 167623,
+              "logits_hash": "c45b11849ec815c6",
+              "top_logit": 28.0598106
+            },
+            {
+              "token": 82,
+              "logits_hash": "40e950641d2982cb",
+              "top_logit": 23.756443
+            },
+            {
+              "token": 149880,
+              "logits_hash": "9e52ce7fa76408f4",
+              "top_logit": 29.4428692
+            },
+            {
+              "token": 166915,
+              "logits_hash": "9890e85169f7263e",
+              "top_logit": 27.4804077
+            },
+            {
+              "token": 13,
+              "logits_hash": "20f6a46287a9745c",
+              "top_logit": 29.2184582
+            },
+            {
+              "token": 160496,
+              "logits_hash": "7bb7c6d6df87a08c",
+              "top_logit": 27.8478432
+            }
+          ]
+        },
+        {
+          "case": "coding",
+          "request_depth": 0,
+          "status": "ok",
+          "requested_depth": 0,
+          "prompt_tokens": 50,
+          "cache_bytes": 78372864,
+          "context_ms": 36.046625,
+          "prefill_ms": 415.451916,
+          "decode_ms": 1418.96917,
+          "eos": false,
+          "trace": [
+            {
+              "token": 68014,
+              "logits_hash": "faf38ab2c9d04204",
+              "top_logit": 28.4510899
+            },
+            {
+              "token": 371,
+              "logits_hash": "4848a42356276c51",
+              "top_logit": 21.0941048
+            },
+            {
+              "token": 150131,
+              "logits_hash": "262810569c2b325e",
+              "top_logit": 26.4481678
+            },
+            {
+              "token": 150201,
+              "logits_hash": "57f02a0519dcc17a",
+              "top_logit": 27.8443584
+            },
+            {
+              "token": 150583,
+              "logits_hash": "2dabe0dd18a2e0a7",
+              "top_logit": 28.015522
+            },
+            {
+              "token": 149876,
+              "logits_hash": "52c97143ef12b9cb",
+              "top_logit": 29.3294716
+            },
+            {
+              "token": 150716,
+              "logits_hash": "7fee683eb7101df3",
+              "top_logit": 28.5604725
+            },
+            {
+              "token": 149879,
+              "logits_hash": "805e26b4c0e83791",
+              "top_logit": 28.3817825
+            },
+            {
+              "token": 149876,
+              "logits_hash": "55c4cfc084acf65e",
+              "top_logit": 29.5262775
+            },
+            {
+              "token": 150135,
+              "logits_hash": "6855a454ca8cbee1",
+              "top_logit": 28.8463306
+            },
+            {
+              "token": 150689,
+              "logits_hash": "01b4b138dd74f2ce",
+              "top_logit": 27.8075676
+            },
+            {
+              "token": 153612,
+              "logits_hash": "8302a8f3a1428edb",
+              "top_logit": 27.7686691
+            },
+            {
+              "token": 150706,
+              "logits_hash": "2110842ecf3cbd32",
+              "top_logit": 28.149929
+            },
+            {
+              "token": 12,
+              "logits_hash": "0ba354fa15daf5e4",
+              "top_logit": 27.8926105
+            },
+            {
+              "token": 1519,
+              "logits_hash": "e9d28e41d74ead49",
+              "top_logit": 26.7061863
+            },
+            {
+              "token": 150811,
+              "logits_hash": "930eedb072accb50",
+              "top_logit": 28.1033897
+            },
+            {
+              "token": 156723,
+              "logits_hash": "7785907e52392084",
+              "top_logit": 27.7603741
+            },
+            {
+              "token": 149876,
+              "logits_hash": "f33eff21e6788dce",
+              "top_logit": 28.0734425
+            },
+            {
+              "token": 150349,
+              "logits_hash": "39a30752dc7ac9b3",
+              "top_logit": 28.6895218
+            },
+            {
+              "token": 12,
+              "logits_hash": "8d214fecf59334ff",
+              "top_logit": 29.3910122
+            },
+            {
+              "token": 1519,
+              "logits_hash": "1149529ace4f6f6e",
+              "top_logit": 26.008934
+            },
+            {
+              "token": 150811,
+              "logits_hash": "d6321d2d45160b76",
+              "top_logit": 26.4761333
+            },
+            {
+              "token": 13,
+              "logits_hash": "e824f243e8c09a68",
+              "top_logit": 29.6014709
+            },
+            {
+              "token": 150271,
+              "logits_hash": "03a0781557141722",
+              "top_logit": 29.0320854
+            }
+          ]
+        }
+      ]
+    },
+    "3": {
+      "model": {
+        "status": "ready",
+        "loaded_passes": 3,
+        "loaded_layer_slots": 48,
+        "load_ms": 6234.4,
+        "weight_bytes": 17615963136,
+        "cpu_expert_layers": 3
+      },
+      "tensor_loads": 1,
+      "swap_growth_mib": 450.38,
+      "wall_seconds": 10.6346452080179,
+      "responses": [
+        {
+          "case": "graph",
+          "request_depth": 0,
+          "status": "ok",
+          "requested_depth": 0,
+          "prompt_tokens": 68,
+          "cache_bytes": 104497152,
+          "context_ms": 62.5032,
+          "prefill_ms": 888.496,
+          "decode_ms": 1361.94,
+          "eos": false,
+          "trace": [
+            {
+              "token": 13,
+              "logits_hash": "70fb094c5e8a6df6",
+              "top_logit": 28.7571411
+            },
+            {
+              "token": 68014,
+              "logits_hash": "8163ee901c5eafed",
+              "top_logit": 27.3034134
+            },
+            {
+              "token": 34391,
+              "logits_hash": "b88d833951fccf6e",
+              "top_logit": 20.2798634
+            },
+            {
+              "token": 134693,
+              "logits_hash": "76721fdebe0a1bed",
+              "top_logit": 20.1925106
+            },
+            {
+              "token": 25,
+              "logits_hash": "709e615be35670ce",
+              "top_logit": 26.3336086
+            },
+            {
+              "token": 175925,
+              "logits_hash": "59f8fdea0bfb9a56",
+              "top_logit": 24.9065113
+            },
+            {
+              "token": 68014,
+              "logits_hash": "39ec9e3fd0febfcb",
+              "top_logit": 20.4307518
+            },
+            {
+              "token": 36557,
+              "logits_hash": "738f51863a32ee8e",
+              "top_logit": 15.6408205
+            },
+            {
+              "token": 154710,
+              "logits_hash": "32712d5c4f6e42f8",
+              "top_logit": 13.4585743
+            },
+            {
+              "token": 25,
+              "logits_hash": "755f55c78941daa5",
+              "top_logit": 27.4645233
+            },
+            {
+              "token": 149939,
+              "logits_hash": "fe8a1820e858dbbb",
+              "top_logit": 29.2247601
+            },
+            {
+              "token": 68014,
+              "logits_hash": "fa0f0b5ef8c09ce9",
+              "top_logit": 28.7952766
+            },
+            {
+              "token": 90048,
+              "logits_hash": "0656810157597cc6",
+              "top_logit": 21.8946476
+            },
+            {
+              "token": 25,
+              "logits_hash": "b8a0aa832f2ab6c5",
+              "top_logit": 19.9884739
+            },
+            {
+              "token": 68019,
+              "logits_hash": "0c7953c4649b90e7",
+              "top_logit": 29.1379604
+            },
+            {
+              "token": 78290,
+              "logits_hash": "6a72eea1b6f00116",
+              "top_logit": 25.9087372
+            },
+            {
+              "token": 196990,
+              "logits_hash": "660cc687c2f00f20",
+              "top_logit": 29.1972961
+            },
+            {
+              "token": 161692,
+              "logits_hash": "5786be25bb24382d",
+              "top_logit": 10.5738592
+            },
+            {
+              "token": 25,
+              "logits_hash": "78b5ad004d39206a",
+              "top_logit": 19.9996853
+            },
+            {
+              "token": 198,
+              "logits_hash": "0177e314300a8597",
+              "top_logit": 29.0545197
+            },
+            {
+              "token": 1072,
+              "logits_hash": "41e4aa5a1e5b1220",
+              "top_logit": 29.1555176
+            },
+            {
+              "token": 149884,
+              "logits_hash": "503fca3b49da7714",
+              "top_logit": 28.1080551
+            },
+            {
+              "token": 149878,
+              "logits_hash": "03af08c0b6a1fd44",
+              "top_logit": 29.7753811
+            },
+            {
+              "token": 165647,
+              "logits_hash": "27c0642f234f481c",
+              "top_logit": 28.2886925
+            }
+          ]
+        },
+        {
+          "case": "coding",
+          "request_depth": 0,
+          "status": "ok",
+          "requested_depth": 0,
+          "prompt_tokens": 50,
+          "cache_bytes": 104497152,
+          "context_ms": 44.302291,
+          "prefill_ms": 544.2985,
+          "decode_ms": 1173.24204,
+          "eos": false,
+          "trace": [
+            {
+              "token": 68014,
+              "logits_hash": "57c60594d6b2b6a2",
+              "top_logit": 27.922369
+            },
+            {
+              "token": 371,
+              "logits_hash": "39b48b9218b77bb3",
+              "top_logit": 21.2384834
+            },
+            {
+              "token": 150131,
+              "logits_hash": "fef9d32c870fe312",
+              "top_logit": 26.3030586
+            },
+            {
+              "token": 150201,
+              "logits_hash": "8bbdff3070ded26d",
+              "top_logit": 28.1248112
+            },
+            {
+              "token": 150583,
+              "logits_hash": "5613563dc4b94765",
+              "top_logit": 27.8922539
+            },
+            {
+              "token": 149876,
+              "logits_hash": "ff560d8995ff3a9b",
+              "top_logit": 29.4077358
+            },
+            {
+              "token": 150716,
+              "logits_hash": "c2aa9f7125c5e6a9",
+              "top_logit": 28.6699295
+            },
+            {
+              "token": 149879,
+              "logits_hash": "5cb2c6a6fe3a4fb2",
+              "top_logit": 28.7326679
+            },
+            {
+              "token": 149876,
+              "logits_hash": "d7cfe3a2eb2ca5ab",
+              "top_logit": 29.4846954
+            },
+            {
+              "token": 150135,
+              "logits_hash": "d896d9458df77828",
+              "top_logit": 27.5163136
+            },
+            {
+              "token": 150689,
+              "logits_hash": "b66e1a7d205195f5",
+              "top_logit": 26.2333393
+            },
+            {
+              "token": 149890,
+              "logits_hash": "739451cd4a264a62",
+              "top_logit": 28.0144024
+            },
+            {
+              "token": 157356,
+              "logits_hash": "f4e8b1d78501632a",
+              "top_logit": 27.7806721
+            },
+            {
+              "token": 149876,
+              "logits_hash": "49346b5341817b62",
+              "top_logit": 29.7079449
+            },
+            {
+              "token": 151375,
+              "logits_hash": "5f2793cde98ebffa",
+              "top_logit": 28.8132973
+            },
+            {
+              "token": 25,
+              "logits_hash": "829166daf0f45567",
+              "top_logit": 29.0069218
+            },
+            {
+              "token": 149876,
+              "logits_hash": "3c6f1109c8e816cd",
+              "top_logit": 28.9890327
+            },
+            {
+              "token": 150811,
+              "logits_hash": "1d16c73f28a04983",
+              "top_logit": 28.8865509
+            },
+            {
+              "token": 149879,
+              "logits_hash": "69205581cf6844ca",
+              "top_logit": 29.5561275
+            },
+            {
+              "token": 149971,
+              "logits_hash": "244b32337d28a858",
+              "top_logit": 29.5618172
+            },
+            {
+              "token": 151669,
+              "logits_hash": "efe5fc177fd4b0f5",
+              "top_logit": 28.576601
+            },
+            {
+              "token": 150463,
+              "logits_hash": "871b41896171898d",
+              "top_logit": 28.1268768
+            },
+            {
+              "token": 149876,
+              "logits_hash": "f1f7e63e219fc4ee",
+              "top_logit": 27.9659729
+            },
+            {
+              "token": 150716,
+              "logits_hash": "0fbf86fa32bdc348",
+              "top_logit": 28.4913368
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "shared": {
+    "model": {
+      "status": "ready",
+      "loaded_passes": 3,
+      "loaded_layer_slots": 48,
+      "load_ms": 14878.6,
+      "weight_bytes": 17615963136,
+      "cpu_expert_layers": 3
+    },
+    "tensor_loads": 1,
+    "swap_growth_mib": 2464.19,
+    "wall_seconds": 27.95906704198569,
+    "responses": [
+      {
+        "case": "graph",
+        "request_depth": 3,
+        "status": "ok",
+        "requested_depth": 3,
+        "prompt_tokens": 68,
+        "cache_bytes": 104497152,
+        "context_ms": 149.567,
+        "prefill_ms": 1015.15,
+        "decode_ms": 1481.36,
+        "eos": false,
+        "trace": [
+          {
+            "token": 13,
+            "logits_hash": "70fb094c5e8a6df6",
+            "top_logit": 28.7571411
+          },
+          {
+            "token": 68014,
+            "logits_hash": "8163ee901c5eafed",
+            "top_logit": 27.3034134
+          },
+          {
+            "token": 34391,
+            "logits_hash": "b88d833951fccf6e",
+            "top_logit": 20.2798634
+          },
+          {
+            "token": 134693,
+            "logits_hash": "76721fdebe0a1bed",
+            "top_logit": 20.1925106
+          },
+          {
+            "token": 25,
+            "logits_hash": "709e615be35670ce",
+            "top_logit": 26.3336086
+          },
+          {
+            "token": 175925,
+            "logits_hash": "59f8fdea0bfb9a56",
+            "top_logit": 24.9065113
+          },
+          {
+            "token": 68014,
+            "logits_hash": "39ec9e3fd0febfcb",
+            "top_logit": 20.4307518
+          },
+          {
+            "token": 36557,
+            "logits_hash": "738f51863a32ee8e",
+            "top_logit": 15.6408205
+          },
+          {
+            "token": 154710,
+            "logits_hash": "32712d5c4f6e42f8",
+            "top_logit": 13.4585743
+          },
+          {
+            "token": 25,
+            "logits_hash": "755f55c78941daa5",
+            "top_logit": 27.4645233
+          },
+          {
+            "token": 149939,
+            "logits_hash": "fe8a1820e858dbbb",
+            "top_logit": 29.2247601
+          },
+          {
+            "token": 68014,
+            "logits_hash": "fa0f0b5ef8c09ce9",
+            "top_logit": 28.7952766
+          },
+          {
+            "token": 90048,
+            "logits_hash": "0656810157597cc6",
+            "top_logit": 21.8946476
+          },
+          {
+            "token": 25,
+            "logits_hash": "b8a0aa832f2ab6c5",
+            "top_logit": 19.9884739
+          },
+          {
+            "token": 68019,
+            "logits_hash": "0c7953c4649b90e7",
+            "top_logit": 29.1379604
+          },
+          {
+            "token": 78290,
+            "logits_hash": "6a72eea1b6f00116",
+            "top_logit": 25.9087372
+          },
+          {
+            "token": 196990,
+            "logits_hash": "660cc687c2f00f20",
+            "top_logit": 29.1972961
+          },
+          {
+            "token": 161692,
+            "logits_hash": "5786be25bb24382d",
+            "top_logit": 10.5738592
+          },
+          {
+            "token": 25,
+            "logits_hash": "78b5ad004d39206a",
+            "top_logit": 19.9996853
+          },
+          {
+            "token": 198,
+            "logits_hash": "0177e314300a8597",
+            "top_logit": 29.0545197
+          },
+          {
+            "token": 1072,
+            "logits_hash": "41e4aa5a1e5b1220",
+            "top_logit": 29.1555176
+          },
+          {
+            "token": 149884,
+            "logits_hash": "503fca3b49da7714",
+            "top_logit": 28.1080551
+          },
+          {
+            "token": 149878,
+            "logits_hash": "03af08c0b6a1fd44",
+            "top_logit": 29.7753811
+          },
+          {
+            "token": 165647,
+            "logits_hash": "27c0642f234f481c",
+            "top_logit": 28.2886925
+          }
+        ]
+      },
+      {
+        "case": "graph",
+        "request_depth": 1,
+        "status": "ok",
+        "requested_depth": 1,
+        "prompt_tokens": 68,
+        "cache_bytes": 52248576,
+        "context_ms": 32.989542,
+        "prefill_ms": 400.388584,
+        "decode_ms": 635.404917,
+        "eos": false,
+        "trace": [
+          {
+            "token": 11,
+            "logits_hash": "f5d6dcbf9f9a5319",
+            "top_logit": 28.9309883
+          },
+          {
+            "token": 149904,
+            "logits_hash": "6c1f00fa4142a349",
+            "top_logit": 26.7155666
+          },
+          {
+            "token": 145026,
+            "logits_hash": "2c8cb1c5b55e5fe2",
+            "top_logit": 28.3412666
+          },
+          {
+            "token": 38,
+            "logits_hash": "73a002adf0d4b82e",
+            "top_logit": 27.6418056
+          },
+          {
+            "token": 11,
+            "logits_hash": "48b94de50da9558d",
+            "top_logit": 29.3472919
+          },
+          {
+            "token": 149995,
+            "logits_hash": "45ed21d911af2130",
+            "top_logit": 27.5157681
+          },
+          {
+            "token": 145026,
+            "logits_hash": "1d4585b180accc52",
+            "top_logit": 28.2064342
+          },
+          {
+            "token": 39,
+            "logits_hash": "56e72d7ebfe5eb3a",
+            "top_logit": 28.267992
+          },
+          {
+            "token": 11,
+            "logits_hash": "975daac99963e7d3",
+            "top_logit": 29.3500481
+          },
+          {
+            "token": 149958,
+            "logits_hash": "e62e19f60c773182",
+            "top_logit": 27.5830555
+          },
+          {
+            "token": 145026,
+            "logits_hash": "1c5735d25bc57d88",
+            "top_logit": 28.4501801
+          },
+          {
+            "token": 40,
+            "logits_hash": "cd0f805293a73886",
+            "top_logit": 28.0786705
+          },
+          {
+            "token": 11,
+            "logits_hash": "3bbcc18762c7e419",
+            "top_logit": 29.28792
+          },
+          {
+            "token": 149985,
+            "logits_hash": "7bfa9eeb5ae75875",
+            "top_logit": 26.0700207
+          },
+          {
+            "token": 145026,
+            "logits_hash": "84993f672e204c54",
+            "top_logit": 28.3923054
+          },
+          {
+            "token": 33,
+            "logits_hash": "cd24ed48a7624daf",
+            "top_logit": 28.3505936
+          },
+          {
+            "token": 11,
+            "logits_hash": "5f723dd66cd57db0",
+            "top_logit": 29.4687767
+          },
+          {
+            "token": 150001,
+            "logits_hash": "9ccd4aefcd0edef7",
+            "top_logit": 28.290123
+          },
+          {
+            "token": 145026,
+            "logits_hash": "621192bf87d965e6",
+            "top_logit": 28.6112232
+          },
+          {
+            "token": 36,
+            "logits_hash": "8e8abea6ccc99c35",
+            "top_logit": 28.583847
+          },
+          {
+            "token": 11,
+            "logits_hash": "197826ba15ea5505",
+            "top_logit": 29.5812092
+          },
+          {
+            "token": 149978,
+            "logits_hash": "4b42dd66ddc6ba9f",
+            "top_logit": 28.515583
+          },
+          {
+            "token": 145026,
+            "logits_hash": "9b153e58c29de662",
+            "top_logit": 28.6896172
+          },
+          {
+            "token": 34,
+            "logits_hash": "69d5ae81ed3597ef",
+            "top_logit": 28.0509796
+          }
+        ]
+      },
+      {
+        "case": "graph",
+        "request_depth": 2,
+        "status": "ok",
+        "requested_depth": 2,
+        "prompt_tokens": 68,
+        "cache_bytes": 78372864,
+        "context_ms": 60.851417,
+        "prefill_ms": 503.426792,
+        "decode_ms": 1050.14237,
+        "eos": false,
+        "trace": [
+          {
+            "token": 13,
+            "logits_hash": "4f1ea808a389d1d8",
+            "top_logit": 29.1052551
+          },
+          {
+            "token": 68014,
+            "logits_hash": "5aa6a8264a1ec149",
+            "top_logit": 27.5051041
+          },
+          {
+            "token": 1874,
+            "logits_hash": "cde906541d4d189f",
+            "top_logit": 20.8478241
+          },
+          {
+            "token": 1545,
+            "logits_hash": "2c3cbf73e307e6f8",
+            "top_logit": 18.0030403
+          },
+          {
+            "token": 149887,
+            "logits_hash": "49aa718b9adbaec3",
+            "top_logit": 13.8665571
+          },
+          {
+            "token": 149876,
+            "logits_hash": "c3f8eb2f94fa3bc4",
+            "top_logit": 27.4592094
+          },
+          {
+            "token": 162687,
+            "logits_hash": "df79f25d79934cf1",
+            "top_logit": 18.1607418
+          },
+          {
+            "token": 71624,
+            "logits_hash": "cee671fe6b925163",
+            "top_logit": 20.7571297
+          },
+          {
+            "token": 175456,
+            "logits_hash": "66fc68b36e8bae4f",
+            "top_logit": -0.402735233
+          },
+          {
+            "token": 151041,
+            "logits_hash": "f97ccf02835f0054",
+            "top_logit": 22.2243385
+          },
+          {
+            "token": 13,
+            "logits_hash": "4606167db5b33e10",
+            "top_logit": 27.4990101
+          },
+          {
+            "token": 151860,
+            "logits_hash": "ce45f9ff832f33c6",
+            "top_logit": 21.7186451
+          },
+          {
+            "token": 193136,
+            "logits_hash": "97acde8d7a4c9978",
+            "top_logit": 26.3335857
+          },
+          {
+            "token": 149880,
+            "logits_hash": "51d4fc5b4624a092",
+            "top_logit": 29.4424286
+          },
+          {
+            "token": 151389,
+            "logits_hash": "56969fee6663b9f8",
+            "top_logit": 27.7640305
+          },
+          {
+            "token": 152223,
+            "logits_hash": "1e8b715724adf39c",
+            "top_logit": 29.1274738
+          },
+          {
+            "token": 151030,
+            "logits_hash": "36affeeff2a29457",
+            "top_logit": 28.2348213
+          },
+          {
+            "token": 149899,
+            "logits_hash": "34a08c2c063df243",
+            "top_logit": 29.1260929
+          },
+          {
+            "token": 167623,
+            "logits_hash": "c45b11849ec815c6",
+            "top_logit": 28.0598106
+          },
+          {
+            "token": 82,
+            "logits_hash": "40e950641d2982cb",
+            "top_logit": 23.756443
+          },
+          {
+            "token": 149880,
+            "logits_hash": "9e52ce7fa76408f4",
+            "top_logit": 29.4428692
+          },
+          {
+            "token": 166915,
+            "logits_hash": "9890e85169f7263e",
+            "top_logit": 27.4804077
+          },
+          {
+            "token": 13,
+            "logits_hash": "20f6a46287a9745c",
+            "top_logit": 29.2184582
+          },
+          {
+            "token": 160496,
+            "logits_hash": "7bb7c6d6df87a08c",
+            "top_logit": 27.8478432
+          }
+        ]
+      },
+      {
+        "case": "graph",
+        "request_depth": 3,
+        "status": "ok",
+        "requested_depth": 3,
+        "prompt_tokens": 68,
+        "cache_bytes": 104497152,
+        "context_ms": 62.919459,
+        "prefill_ms": 709.730334,
+        "decode_ms": 1268.93275,
+        "eos": false,
+        "trace": [
+          {
+            "token": 13,
+            "logits_hash": "70fb094c5e8a6df6",
+            "top_logit": 28.7571411
+          },
+          {
+            "token": 68014,
+            "logits_hash": "8163ee901c5eafed",
+            "top_logit": 27.3034134
+          },
+          {
+            "token": 34391,
+            "logits_hash": "b88d833951fccf6e",
+            "top_logit": 20.2798634
+          },
+          {
+            "token": 134693,
+            "logits_hash": "76721fdebe0a1bed",
+            "top_logit": 20.1925106
+          },
+          {
+            "token": 25,
+            "logits_hash": "709e615be35670ce",
+            "top_logit": 26.3336086
+          },
+          {
+            "token": 175925,
+            "logits_hash": "59f8fdea0bfb9a56",
+            "top_logit": 24.9065113
+          },
+          {
+            "token": 68014,
+            "logits_hash": "39ec9e3fd0febfcb",
+            "top_logit": 20.4307518
+          },
+          {
+            "token": 36557,
+            "logits_hash": "738f51863a32ee8e",
+            "top_logit": 15.6408205
+          },
+          {
+            "token": 154710,
+            "logits_hash": "32712d5c4f6e42f8",
+            "top_logit": 13.4585743
+          },
+          {
+            "token": 25,
+            "logits_hash": "755f55c78941daa5",
+            "top_logit": 27.4645233
+          },
+          {
+            "token": 149939,
+            "logits_hash": "fe8a1820e858dbbb",
+            "top_logit": 29.2247601
+          },
+          {
+            "token": 68014,
+            "logits_hash": "fa0f0b5ef8c09ce9",
+            "top_logit": 28.7952766
+          },
+          {
+            "token": 90048,
+            "logits_hash": "0656810157597cc6",
+            "top_logit": 21.8946476
+          },
+          {
+            "token": 25,
+            "logits_hash": "b8a0aa832f2ab6c5",
+            "top_logit": 19.9884739
+          },
+          {
+            "token": 68019,
+            "logits_hash": "0c7953c4649b90e7",
+            "top_logit": 29.1379604
+          },
+          {
+            "token": 78290,
+            "logits_hash": "6a72eea1b6f00116",
+            "top_logit": 25.9087372
+          },
+          {
+            "token": 196990,
+            "logits_hash": "660cc687c2f00f20",
+            "top_logit": 29.1972961
+          },
+          {
+            "token": 161692,
+            "logits_hash": "5786be25bb24382d",
+            "top_logit": 10.5738592
+          },
+          {
+            "token": 25,
+            "logits_hash": "78b5ad004d39206a",
+            "top_logit": 19.9996853
+          },
+          {
+            "token": 198,
+            "logits_hash": "0177e314300a8597",
+            "top_logit": 29.0545197
+          },
+          {
+            "token": 1072,
+            "logits_hash": "41e4aa5a1e5b1220",
+            "top_logit": 29.1555176
+          },
+          {
+            "token": 149884,
+            "logits_hash": "503fca3b49da7714",
+            "top_logit": 28.1080551
+          },
+          {
+            "token": 149878,
+            "logits_hash": "03af08c0b6a1fd44",
+            "top_logit": 29.7753811
+          },
+          {
+            "token": 165647,
+            "logits_hash": "27c0642f234f481c",
+            "top_logit": 28.2886925
+          }
+        ]
+      },
+      {
+        "case": "graph",
+        "request_depth": 4,
+        "status": "error",
+        "reason": "context_rejected"
+      },
+      {
+        "case": "coding",
+        "request_depth": 1,
+        "status": "ok",
+        "requested_depth": 1,
+        "prompt_tokens": 50,
+        "cache_bytes": 52248576,
+        "context_ms": 20.739416,
+        "prefill_ms": 310.918958,
+        "decode_ms": 630.7365,
+        "eos": false,
+        "trace": [
+          {
+            "token": 68014,
+            "logits_hash": "4b41816cbe2596f4",
+            "top_logit": 27.5198326
+          },
+          {
+            "token": 371,
+            "logits_hash": "dc05eeb213ef0c42",
+            "top_logit": 20.8893394
+          },
+          {
+            "token": 150131,
+            "logits_hash": "08d44702c317d7ec",
+            "top_logit": 24.9949722
+          },
+          {
+            "token": 150201,
+            "logits_hash": "ab97737f360fcd3c",
+            "top_logit": 27.1777649
+          },
+          {
+            "token": 150583,
+            "logits_hash": "82d5de70cb06309d",
+            "top_logit": 28.2790546
+          },
+          {
+            "token": 149876,
+            "logits_hash": "f71e05636bbd387c",
+            "top_logit": 29.2126846
+          },
+          {
+            "token": 150716,
+            "logits_hash": "0649a37b4bcf9747",
+            "top_logit": 28.2438717
+          },
+          {
+            "token": 149879,
+            "logits_hash": "75fde522e6d69100",
+            "top_logit": 28.2916794
+          },
+          {
+            "token": 149876,
+            "logits_hash": "528c42d14b3871cf",
+            "top_logit": 29.2919521
+          },
+          {
+            "token": 150135,
+            "logits_hash": "1a57783bde71a89c",
+            "top_logit": 28.5840492
+          },
+          {
+            "token": 150689,
+            "logits_hash": "2998eea3b959a0a4",
+            "top_logit": 28.3345413
+          },
+          {
+            "token": 153612,
+            "logits_hash": "2e9a2ddd37947736",
+            "top_logit": 27.5987015
+          },
+          {
+            "token": 150706,
+            "logits_hash": "6c93dee15bfeb8e0",
+            "top_logit": 28.1903
+          },
+          {
+            "token": 12,
+            "logits_hash": "c521f57551e8ecb5",
+            "top_logit": 27.9792252
+          },
+          {
+            "token": 1519,
+            "logits_hash": "2b94f840877e1fa7",
+            "top_logit": 27.0918503
+          },
+          {
+            "token": 150811,
+            "logits_hash": "557b56da691c4aee",
+            "top_logit": 28.4039555
+          },
+          {
+            "token": 156723,
+            "logits_hash": "9b48db2aee7a91ed",
+            "top_logit": 28.3028316
+          },
+          {
+            "token": 150114,
+            "logits_hash": "0b9aa131ddbfa7e5",
+            "top_logit": 27.7966976
+          },
+          {
+            "token": 150349,
+            "logits_hash": "6db8de1aa3aa7fca",
+            "top_logit": 28.2331581
+          },
+          {
+            "token": 12,
+            "logits_hash": "d9db109678c31864",
+            "top_logit": 29.5202713
+          },
+          {
+            "token": 1519,
+            "logits_hash": "a4fe17e56a2c0a51",
+            "top_logit": 26.3301716
+          },
+          {
+            "token": 150811,
+            "logits_hash": "3c333a03bd0f03f5",
+            "top_logit": 27.5545979
+          },
+          {
+            "token": 13,
+            "logits_hash": "74811b319bc4a7af",
+            "top_logit": 29.5773582
+          },
+          {
+            "token": 150271,
+            "logits_hash": "460efe0a5ed245a5",
+            "top_logit": 28.7178059
+          }
+        ]
+      },
+      {
+        "case": "coding",
+        "request_depth": 2,
+        "status": "ok",
+        "requested_depth": 2,
+        "prompt_tokens": 50,
+        "cache_bytes": 78372864,
+        "context_ms": 32.370791,
+        "prefill_ms": 358.292667,
+        "decode_ms": 996.060667,
+        "eos": false,
+        "trace": [
+          {
+            "token": 68014,
+            "logits_hash": "faf38ab2c9d04204",
+            "top_logit": 28.4510899
+          },
+          {
+            "token": 371,
+            "logits_hash": "4848a42356276c51",
+            "top_logit": 21.0941048
+          },
+          {
+            "token": 150131,
+            "logits_hash": "262810569c2b325e",
+            "top_logit": 26.4481678
+          },
+          {
+            "token": 150201,
+            "logits_hash": "57f02a0519dcc17a",
+            "top_logit": 27.8443584
+          },
+          {
+            "token": 150583,
+            "logits_hash": "2dabe0dd18a2e0a7",
+            "top_logit": 28.015522
+          },
+          {
+            "token": 149876,
+            "logits_hash": "52c97143ef12b9cb",
+            "top_logit": 29.3294716
+          },
+          {
+            "token": 150716,
+            "logits_hash": "7fee683eb7101df3",
+            "top_logit": 28.5604725
+          },
+          {
+            "token": 149879,
+            "logits_hash": "805e26b4c0e83791",
+            "top_logit": 28.3817825
+          },
+          {
+            "token": 149876,
+            "logits_hash": "55c4cfc084acf65e",
+            "top_logit": 29.5262775
+          },
+          {
+            "token": 150135,
+            "logits_hash": "6855a454ca8cbee1",
+            "top_logit": 28.8463306
+          },
+          {
+            "token": 150689,
+            "logits_hash": "01b4b138dd74f2ce",
+            "top_logit": 27.8075676
+          },
+          {
+            "token": 153612,
+            "logits_hash": "8302a8f3a1428edb",
+            "top_logit": 27.7686691
+          },
+          {
+            "token": 150706,
+            "logits_hash": "2110842ecf3cbd32",
+            "top_logit": 28.149929
+          },
+          {
+            "token": 12,
+            "logits_hash": "0ba354fa15daf5e4",
+            "top_logit": 27.8926105
+          },
+          {
+            "token": 1519,
+            "logits_hash": "e9d28e41d74ead49",
+            "top_logit": 26.7061863
+          },
+          {
+            "token": 150811,
+            "logits_hash": "930eedb072accb50",
+            "top_logit": 28.1033897
+          },
+          {
+            "token": 156723,
+            "logits_hash": "7785907e52392084",
+            "top_logit": 27.7603741
+          },
+          {
+            "token": 149876,
+            "logits_hash": "f33eff21e6788dce",
+            "top_logit": 28.0734425
+          },
+          {
+            "token": 150349,
+            "logits_hash": "39a30752dc7ac9b3",
+            "top_logit": 28.6895218
+          },
+          {
+            "token": 12,
+            "logits_hash": "8d214fecf59334ff",
+            "top_logit": 29.3910122
+          },
+          {
+            "token": 1519,
+            "logits_hash": "1149529ace4f6f6e",
+            "top_logit": 26.008934
+          },
+          {
+            "token": 150811,
+            "logits_hash": "d6321d2d45160b76",
+            "top_logit": 26.4761333
+          },
+          {
+            "token": 13,
+            "logits_hash": "e824f243e8c09a68",
+            "top_logit": 29.6014709
+          },
+          {
+            "token": 150271,
+            "logits_hash": "03a0781557141722",
+            "top_logit": 29.0320854
+          }
+        ]
+      },
+      {
+        "case": "coding",
+        "request_depth": 3,
+        "status": "ok",
+        "requested_depth": 3,
+        "prompt_tokens": 50,
+        "cache_bytes": 104497152,
+        "context_ms": 62.358875,
+        "prefill_ms": 492.063084,
+        "decode_ms": 1334.36188,
+        "eos": false,
+        "trace": [
+          {
+            "token": 68014,
+            "logits_hash": "57c60594d6b2b6a2",
+            "top_logit": 27.922369
+          },
+          {
+            "token": 371,
+            "logits_hash": "39b48b9218b77bb3",
+            "top_logit": 21.2384834
+          },
+          {
+            "token": 150131,
+            "logits_hash": "fef9d32c870fe312",
+            "top_logit": 26.3030586
+          },
+          {
+            "token": 150201,
+            "logits_hash": "8bbdff3070ded26d",
+            "top_logit": 28.1248112
+          },
+          {
+            "token": 150583,
+            "logits_hash": "5613563dc4b94765",
+            "top_logit": 27.8922539
+          },
+          {
+            "token": 149876,
+            "logits_hash": "ff560d8995ff3a9b",
+            "top_logit": 29.4077358
+          },
+          {
+            "token": 150716,
+            "logits_hash": "c2aa9f7125c5e6a9",
+            "top_logit": 28.6699295
+          },
+          {
+            "token": 149879,
+            "logits_hash": "5cb2c6a6fe3a4fb2",
+            "top_logit": 28.7326679
+          },
+          {
+            "token": 149876,
+            "logits_hash": "d7cfe3a2eb2ca5ab",
+            "top_logit": 29.4846954
+          },
+          {
+            "token": 150135,
+            "logits_hash": "d896d9458df77828",
+            "top_logit": 27.5163136
+          },
+          {
+            "token": 150689,
+            "logits_hash": "b66e1a7d205195f5",
+            "top_logit": 26.2333393
+          },
+          {
+            "token": 149890,
+            "logits_hash": "739451cd4a264a62",
+            "top_logit": 28.0144024
+          },
+          {
+            "token": 157356,
+            "logits_hash": "f4e8b1d78501632a",
+            "top_logit": 27.7806721
+          },
+          {
+            "token": 149876,
+            "logits_hash": "49346b5341817b62",
+            "top_logit": 29.7079449
+          },
+          {
+            "token": 151375,
+            "logits_hash": "5f2793cde98ebffa",
+            "top_logit": 28.8132973
+          },
+          {
+            "token": 25,
+            "logits_hash": "829166daf0f45567",
+            "top_logit": 29.0069218
+          },
+          {
+            "token": 149876,
+            "logits_hash": "3c6f1109c8e816cd",
+            "top_logit": 28.9890327
+          },
+          {
+            "token": 150811,
+            "logits_hash": "1d16c73f28a04983",
+            "top_logit": 28.8865509
+          },
+          {
+            "token": 149879,
+            "logits_hash": "69205581cf6844ca",
+            "top_logit": 29.5561275
+          },
+          {
+            "token": 149971,
+            "logits_hash": "244b32337d28a858",
+            "top_logit": 29.5618172
+          },
+          {
+            "token": 151669,
+            "logits_hash": "efe5fc177fd4b0f5",
+            "top_logit": 28.576601
+          },
+          {
+            "token": 150463,
+            "logits_hash": "871b41896171898d",
+            "top_logit": 28.1268768
+          },
+          {
+            "token": 149876,
+            "logits_hash": "f1f7e63e219fc4ee",
+            "top_logit": 27.9659729
+          },
+          {
+            "token": 150716,
+            "logits_hash": "0fbf86fa32bdc348",
+            "top_logit": 28.4913368
+          }
+        ]
+      },
+      {
+        "case": "graph",
+        "request_depth": 1,
+        "status": "ok",
+        "requested_depth": 1,
+        "prompt_tokens": 68,
+        "cache_bytes": 52248576,
+        "context_ms": 25.972709,
+        "prefill_ms": 368.144333,
+        "decode_ms": 636.111708,
+        "eos": false,
+        "trace": [
+          {
+            "token": 11,
+            "logits_hash": "f5d6dcbf9f9a5319",
+            "top_logit": 28.9309883
+          },
+          {
+            "token": 149904,
+            "logits_hash": "6c1f00fa4142a349",
+            "top_logit": 26.7155666
+          },
+          {
+            "token": 145026,
+            "logits_hash": "2c8cb1c5b55e5fe2",
+            "top_logit": 28.3412666
+          },
+          {
+            "token": 38,
+            "logits_hash": "73a002adf0d4b82e",
+            "top_logit": 27.6418056
+          },
+          {
+            "token": 11,
+            "logits_hash": "48b94de50da9558d",
+            "top_logit": 29.3472919
+          },
+          {
+            "token": 149995,
+            "logits_hash": "45ed21d911af2130",
+            "top_logit": 27.5157681
+          },
+          {
+            "token": 145026,
+            "logits_hash": "1d4585b180accc52",
+            "top_logit": 28.2064342
+          },
+          {
+            "token": 39,
+            "logits_hash": "56e72d7ebfe5eb3a",
+            "top_logit": 28.267992
+          },
+          {
+            "token": 11,
+            "logits_hash": "975daac99963e7d3",
+            "top_logit": 29.3500481
+          },
+          {
+            "token": 149958,
+            "logits_hash": "e62e19f60c773182",
+            "top_logit": 27.5830555
+          },
+          {
+            "token": 145026,
+            "logits_hash": "1c5735d25bc57d88",
+            "top_logit": 28.4501801
+          },
+          {
+            "token": 40,
+            "logits_hash": "cd0f805293a73886",
+            "top_logit": 28.0786705
+          },
+          {
+            "token": 11,
+            "logits_hash": "3bbcc18762c7e419",
+            "top_logit": 29.28792
+          },
+          {
+            "token": 149985,
+            "logits_hash": "7bfa9eeb5ae75875",
+            "top_logit": 26.0700207
+          },
+          {
+            "token": 145026,
+            "logits_hash": "84993f672e204c54",
+            "top_logit": 28.3923054
+          },
+          {
+            "token": 33,
+            "logits_hash": "cd24ed48a7624daf",
+            "top_logit": 28.3505936
+          },
+          {
+            "token": 11,
+            "logits_hash": "5f723dd66cd57db0",
+            "top_logit": 29.4687767
+          },
+          {
+            "token": 150001,
+            "logits_hash": "9ccd4aefcd0edef7",
+            "top_logit": 28.290123
+          },
+          {
+            "token": 145026,
+            "logits_hash": "621192bf87d965e6",
+            "top_logit": 28.6112232
+          },
+          {
+            "token": 36,
+            "logits_hash": "8e8abea6ccc99c35",
+            "top_logit": 28.583847
+          },
+          {
+            "token": 11,
+            "logits_hash": "197826ba15ea5505",
+            "top_logit": 29.5812092
+          },
+          {
+            "token": 149978,
+            "logits_hash": "4b42dd66ddc6ba9f",
+            "top_logit": 28.515583
+          },
+          {
+            "token": 145026,
+            "logits_hash": "9b153e58c29de662",
+            "top_logit": 28.6896172
+          },
+          {
+            "token": 34,
+            "logits_hash": "69d5ae81ed3597ef",
+            "top_logit": 28.0509796
+          }
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "depth": 3,
+      "case": "graph",
+      "generated_tokens": 24,
+      "identical_token_ids": true,
+      "identical_full_logit_fingerprints": true,
+      "largest_top_logit_delta": 0.0,
+      "identical_cache_bytes": true,
+      "cache_bytes": 104497152
+    },
+    {
+      "depth": 1,
+      "case": "graph",
+      "generated_tokens": 24,
+      "identical_token_ids": true,
+      "identical_full_logit_fingerprints": true,
+      "largest_top_logit_delta": 0.0,
+      "identical_cache_bytes": true,
+      "cache_bytes": 52248576
+    },
+    {
+      "depth": 2,
+      "case": "graph",
+      "generated_tokens": 24,
+      "identical_token_ids": true,
+      "identical_full_logit_fingerprints": true,
+      "largest_top_logit_delta": 0.0,
+      "identical_cache_bytes": true,
+      "cache_bytes": 78372864
+    },
+    {
+      "depth": 3,
+      "case": "graph",
+      "generated_tokens": 24,
+      "identical_token_ids": true,
+      "identical_full_logit_fingerprints": true,
+      "largest_top_logit_delta": 0.0,
+      "identical_cache_bytes": true,
+      "cache_bytes": 104497152
+    },
+    {
+      "depth": 4,
+      "case": "graph",
+      "rejected": true
+    },
+    {
+      "depth": 1,
+      "case": "coding",
+      "generated_tokens": 24,
+      "identical_token_ids": true,
+      "identical_full_logit_fingerprints": true,
+      "largest_top_logit_delta": 0.0,
+      "identical_cache_bytes": true,
+      "cache_bytes": 52248576
+    },
+    {
+      "depth": 2,
+      "case": "coding",
+      "generated_tokens": 24,
+      "identical_token_ids": true,
+      "identical_full_logit_fingerprints": true,
+      "largest_top_logit_delta": 0.0,
+      "identical_cache_bytes": true,
+      "cache_bytes": 78372864
+    },
+    {
+      "depth": 3,
+      "case": "coding",
+      "generated_tokens": 24,
+      "identical_token_ids": true,
+      "identical_full_logit_fingerprints": true,
+      "largest_top_logit_delta": 0.0,
+      "identical_cache_bytes": true,
+      "cache_bytes": 104497152
+    },
+    {
+      "depth": 1,
+      "case": "graph",
+      "generated_tokens": 24,
+      "identical_token_ids": true,
+      "identical_full_logit_fingerprints": true,
+      "largest_top_logit_delta": 0.0,
+      "identical_cache_bytes": true,
+      "cache_bytes": 52248576
+    }
+  ]
+}

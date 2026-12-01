@@ -1,0 +1,3251 @@
+{
+  "provenance": "measured",
+  "settings": {
+    "schema_version": 1,
+    "model": "ggml-org/TML-d24-varloop-research-GGUF",
+    "model_revision": "7af7f5e17b57395455bd8a37d8cfefa98824ca6e",
+    "quantization": "IQ4_NL",
+    "gguf_sha256": "e9f70a167e54794bebce2d456b2118730b74fa7c35e23cb1abd4378f66b17bb2",
+    "llama_cpp": "version: 1.0.0-dev (build 12651, commit f5e6915c2)\nbuilt with AppleClang 21.0.0.21000101 for Darwin arm64",
+    "seed": 20261123,
+    "fresh_graph_seed": 720401,
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "context_per_slot": 4096,
+    "parallel": 1,
+    "temperature": 0,
+    "reasoning_effort": "low",
+    "max_tokens_rule": "context minus rendered prompt tokens minus 16",
+    "historical_selection": "Up to two old cap hits per pass count, sorted by historical case ID.",
+    "cases": [
+      {
+        "id": "merge-intervals",
+        "group": "coding",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ],
+        "prompt": "Write a Python 3 function for the task below. Use no imports or classes. Return the result from solve; do not use input() or print(). Your final response must contain only code, optionally in one Python code fence.\n\nImplement solve(intervals). Each item is a list [left, right] with integer endpoints and left <= right. The input can be unsorted or empty. Merge overlapping closed intervals, including shared endpoints, and return the sorted merged intervals as a list of lists."
+      },
+      {
+        "id": "longest-budget-window",
+        "group": "coding",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ],
+        "prompt": "Write a Python 3 function for the task below. Use no imports or classes. Return the result from solve; do not use input() or print(). Your final response must contain only code, optionally in one Python code fence.\n\nImplement solve(nums, k). nums is a list of nonnegative integers, and k is a nonnegative integer. Return the largest length of a contiguous subarray whose sum is at most k, or 0 if none exists. Use linear time in the length of nums."
+      },
+      {
+        "id": "stable-top-frequency",
+        "group": "coding",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ],
+        "prompt": "Write a Python 3 function for the task below. Use no imports or classes. Return the result from solve; do not use input() or print(). Your final response must contain only code, optionally in one Python code fence.\n\nImplement solve(nums, k). Return a list of up to k distinct integers from nums in decreasing order of frequency. Break ties by first appearance in nums. The input can be empty and k is nonnegative."
+      },
+      {
+        "id": "minimum-coins",
+        "group": "coding",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ],
+        "prompt": "Write a Python 3 function for the task below. Use no imports or classes. Return the result from solve; do not use input() or print(). Your final response must contain only code, optionally in one Python code fence.\n\nImplement solve(coins, amount). coins is a list of distinct positive denominations, possibly empty. With unlimited copies of each denomination, return the minimum number of coins that total exactly the nonnegative amount, or -1 if impossible. Return 0 for amount 0."
+      },
+      {
+        "id": "arithmetic-chain-1",
+        "group": "arithmetic",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ],
+        "steps": 4,
+        "expected": "29",
+        "prompt": "Apply each integer operation to the current value in order. Floor division rounds down. Remainder uses a positive modulus. In your final answer, reply with just the final integer.\nStart: 13\n1. add 8\n2. multiply by 3\n3. subtract 5\n4. floor-divide by 2"
+      },
+      {
+        "id": "arithmetic-chain-2",
+        "group": "arithmetic",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ],
+        "steps": 6,
+        "expected": "53",
+        "prompt": "Apply each integer operation to the current value in order. Floor division rounds down. Remainder uses a positive modulus. In your final answer, reply with just the final integer.\nStart: -9\n1. multiply by 7\n2. add 4\n3. floor-divide by 5\n4. subtract 6\n5. multiply by -2\n6. add 17"
+      },
+      {
+        "id": "arithmetic-chain-3",
+        "group": "arithmetic",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ],
+        "steps": 9,
+        "expected": "3",
+        "prompt": "Apply each integer operation to the current value in order. Floor division rounds down. Remainder uses a positive modulus. In your final answer, reply with just the final integer.\nStart: 23\n1. multiply by 7\n2. subtract 5\n3. take the remainder modulo 19\n4. multiply by -4\n5. add 13\n6. floor-divide by 3\n7. subtract 8\n8. multiply by 7\n9. take the remainder modulo 11"
+      },
+      {
+        "id": "heldout-h1-1",
+        "hops": 1,
+        "expected": "H",
+        "edges": [
+          [
+            "K",
+            "D"
+          ],
+          [
+            "D",
+            "F"
+          ],
+          [
+            "J",
+            "G"
+          ],
+          [
+            "A",
+            "I"
+          ],
+          [
+            "L",
+            "B"
+          ],
+          [
+            "G",
+            "E"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "H",
+            "K"
+          ],
+          [
+            "F",
+            "L"
+          ],
+          [
+            "C",
+            "A"
+          ],
+          [
+            "E",
+            "H"
+          ],
+          [
+            "I",
+            "J"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: K->D, D->F, J->G, A->I, L->B, G->E, B->C, H->K, F->L, C->A, E->H, I->J\nStart: E\nHops: 1",
+        "group": "graph",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h1-1",
+        "hops": 1,
+        "expected": "H",
+        "edges": [
+          [
+            "L",
+            "B"
+          ],
+          [
+            "H",
+            "K"
+          ],
+          [
+            "E",
+            "H"
+          ],
+          [
+            "D",
+            "F"
+          ],
+          [
+            "F",
+            "L"
+          ],
+          [
+            "K",
+            "D"
+          ],
+          [
+            "J",
+            "G"
+          ],
+          [
+            "G",
+            "E"
+          ],
+          [
+            "A",
+            "I"
+          ],
+          [
+            "I",
+            "J"
+          ],
+          [
+            "C",
+            "A"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: L->B, H->K, E->H, D->F, F->L, K->D, J->G, G->E, A->I, I->J, C->A, B->C\nStart: E\nHops: 1",
+        "group": "graph",
+        "variant": "reshuffled",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h2-1",
+        "hops": 2,
+        "expected": "F",
+        "edges": [
+          [
+            "L",
+            "K"
+          ],
+          [
+            "A",
+            "L"
+          ],
+          [
+            "C",
+            "J"
+          ],
+          [
+            "E",
+            "D"
+          ],
+          [
+            "K",
+            "B"
+          ],
+          [
+            "I",
+            "C"
+          ],
+          [
+            "F",
+            "A"
+          ],
+          [
+            "J",
+            "E"
+          ],
+          [
+            "H",
+            "G"
+          ],
+          [
+            "D",
+            "H"
+          ],
+          [
+            "B",
+            "I"
+          ],
+          [
+            "G",
+            "F"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: L->K, A->L, C->J, E->D, K->B, I->C, F->A, J->E, H->G, D->H, B->I, G->F\nStart: H\nHops: 2",
+        "group": "graph",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h2-1",
+        "hops": 2,
+        "expected": "F",
+        "edges": [
+          [
+            "D",
+            "H"
+          ],
+          [
+            "I",
+            "C"
+          ],
+          [
+            "B",
+            "I"
+          ],
+          [
+            "H",
+            "G"
+          ],
+          [
+            "F",
+            "A"
+          ],
+          [
+            "A",
+            "L"
+          ],
+          [
+            "C",
+            "J"
+          ],
+          [
+            "K",
+            "B"
+          ],
+          [
+            "L",
+            "K"
+          ],
+          [
+            "G",
+            "F"
+          ],
+          [
+            "J",
+            "E"
+          ],
+          [
+            "E",
+            "D"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: D->H, I->C, B->I, H->G, F->A, A->L, C->J, K->B, L->K, G->F, J->E, E->D\nStart: H\nHops: 2",
+        "group": "graph",
+        "variant": "reshuffled",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h3-1",
+        "hops": 3,
+        "expected": "B",
+        "edges": [
+          [
+            "H",
+            "I"
+          ],
+          [
+            "B",
+            "E"
+          ],
+          [
+            "C",
+            "L"
+          ],
+          [
+            "K",
+            "C"
+          ],
+          [
+            "D",
+            "H"
+          ],
+          [
+            "G",
+            "A"
+          ],
+          [
+            "F",
+            "D"
+          ],
+          [
+            "J",
+            "F"
+          ],
+          [
+            "E",
+            "G"
+          ],
+          [
+            "A",
+            "J"
+          ],
+          [
+            "I",
+            "K"
+          ],
+          [
+            "L",
+            "B"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: H->I, B->E, C->L, K->C, D->H, G->A, F->D, J->F, E->G, A->J, I->K, L->B\nStart: K\nHops: 3",
+        "group": "graph",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h3-1",
+        "hops": 3,
+        "expected": "B",
+        "edges": [
+          [
+            "B",
+            "E"
+          ],
+          [
+            "J",
+            "F"
+          ],
+          [
+            "F",
+            "D"
+          ],
+          [
+            "H",
+            "I"
+          ],
+          [
+            "A",
+            "J"
+          ],
+          [
+            "K",
+            "C"
+          ],
+          [
+            "G",
+            "A"
+          ],
+          [
+            "C",
+            "L"
+          ],
+          [
+            "E",
+            "G"
+          ],
+          [
+            "L",
+            "B"
+          ],
+          [
+            "D",
+            "H"
+          ],
+          [
+            "I",
+            "K"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: B->E, J->F, F->D, H->I, A->J, K->C, G->A, C->L, E->G, L->B, D->H, I->K\nStart: K\nHops: 3",
+        "group": "graph",
+        "variant": "reshuffled",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h4-1",
+        "hops": 4,
+        "expected": "L",
+        "edges": [
+          [
+            "A",
+            "F"
+          ],
+          [
+            "D",
+            "J"
+          ],
+          [
+            "J",
+            "H"
+          ],
+          [
+            "G",
+            "I"
+          ],
+          [
+            "F",
+            "B"
+          ],
+          [
+            "H",
+            "G"
+          ],
+          [
+            "E",
+            "D"
+          ],
+          [
+            "B",
+            "L"
+          ],
+          [
+            "L",
+            "E"
+          ],
+          [
+            "K",
+            "A"
+          ],
+          [
+            "C",
+            "K"
+          ],
+          [
+            "I",
+            "C"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: A->F, D->J, J->H, G->I, F->B, H->G, E->D, B->L, L->E, K->A, C->K, I->C\nStart: K\nHops: 4",
+        "group": "graph",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h4-1",
+        "hops": 4,
+        "expected": "L",
+        "edges": [
+          [
+            "I",
+            "C"
+          ],
+          [
+            "G",
+            "I"
+          ],
+          [
+            "C",
+            "K"
+          ],
+          [
+            "B",
+            "L"
+          ],
+          [
+            "F",
+            "B"
+          ],
+          [
+            "D",
+            "J"
+          ],
+          [
+            "H",
+            "G"
+          ],
+          [
+            "E",
+            "D"
+          ],
+          [
+            "J",
+            "H"
+          ],
+          [
+            "A",
+            "F"
+          ],
+          [
+            "K",
+            "A"
+          ],
+          [
+            "L",
+            "E"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: I->C, G->I, C->K, B->L, F->B, D->J, H->G, E->D, J->H, A->F, K->A, L->E\nStart: K\nHops: 4",
+        "group": "graph",
+        "variant": "reshuffled",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h5-1",
+        "hops": 5,
+        "expected": "B",
+        "edges": [
+          [
+            "K",
+            "G"
+          ],
+          [
+            "A",
+            "F"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "C",
+            "K"
+          ],
+          [
+            "J",
+            "I"
+          ],
+          [
+            "I",
+            "H"
+          ],
+          [
+            "D",
+            "B"
+          ],
+          [
+            "F",
+            "E"
+          ],
+          [
+            "G",
+            "L"
+          ],
+          [
+            "E",
+            "J"
+          ],
+          [
+            "H",
+            "D"
+          ],
+          [
+            "L",
+            "A"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: K->G, A->F, B->C, C->K, J->I, I->H, D->B, F->E, G->L, E->J, H->D, L->A\nStart: E\nHops: 5",
+        "group": "graph",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h5-1",
+        "hops": 5,
+        "expected": "B",
+        "edges": [
+          [
+            "D",
+            "B"
+          ],
+          [
+            "J",
+            "I"
+          ],
+          [
+            "C",
+            "K"
+          ],
+          [
+            "F",
+            "E"
+          ],
+          [
+            "K",
+            "G"
+          ],
+          [
+            "L",
+            "A"
+          ],
+          [
+            "E",
+            "J"
+          ],
+          [
+            "A",
+            "F"
+          ],
+          [
+            "G",
+            "L"
+          ],
+          [
+            "I",
+            "H"
+          ],
+          [
+            "H",
+            "D"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: D->B, J->I, C->K, F->E, K->G, L->A, E->J, A->F, G->L, I->H, H->D, B->C\nStart: E\nHops: 5",
+        "group": "graph",
+        "variant": "reshuffled",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h6-1",
+        "hops": 6,
+        "expected": "J",
+        "edges": [
+          [
+            "H",
+            "K"
+          ],
+          [
+            "A",
+            "F"
+          ],
+          [
+            "F",
+            "B"
+          ],
+          [
+            "J",
+            "E"
+          ],
+          [
+            "G",
+            "A"
+          ],
+          [
+            "C",
+            "H"
+          ],
+          [
+            "K",
+            "G"
+          ],
+          [
+            "D",
+            "I"
+          ],
+          [
+            "L",
+            "J"
+          ],
+          [
+            "B",
+            "L"
+          ],
+          [
+            "E",
+            "D"
+          ],
+          [
+            "I",
+            "C"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: H->K, A->F, F->B, J->E, G->A, C->H, K->G, D->I, L->J, B->L, E->D, I->C\nStart: K\nHops: 6",
+        "group": "graph",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h6-1",
+        "hops": 6,
+        "expected": "J",
+        "edges": [
+          [
+            "L",
+            "J"
+          ],
+          [
+            "C",
+            "H"
+          ],
+          [
+            "D",
+            "I"
+          ],
+          [
+            "E",
+            "D"
+          ],
+          [
+            "K",
+            "G"
+          ],
+          [
+            "A",
+            "F"
+          ],
+          [
+            "G",
+            "A"
+          ],
+          [
+            "I",
+            "C"
+          ],
+          [
+            "B",
+            "L"
+          ],
+          [
+            "J",
+            "E"
+          ],
+          [
+            "H",
+            "K"
+          ],
+          [
+            "F",
+            "B"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: L->J, C->H, D->I, E->D, K->G, A->F, G->A, I->C, B->L, J->E, H->K, F->B\nStart: K\nHops: 6",
+        "group": "graph",
+        "variant": "reshuffled",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h1-2",
+        "hops": 1,
+        "expected": "E",
+        "edges": [
+          [
+            "D",
+            "H"
+          ],
+          [
+            "G",
+            "L"
+          ],
+          [
+            "F",
+            "J"
+          ],
+          [
+            "H",
+            "B"
+          ],
+          [
+            "L",
+            "A"
+          ],
+          [
+            "C",
+            "E"
+          ],
+          [
+            "A",
+            "K"
+          ],
+          [
+            "E",
+            "F"
+          ],
+          [
+            "I",
+            "C"
+          ],
+          [
+            "K",
+            "I"
+          ],
+          [
+            "J",
+            "D"
+          ],
+          [
+            "B",
+            "G"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: D->H, G->L, F->J, H->B, L->A, C->E, A->K, E->F, I->C, K->I, J->D, B->G\nStart: C\nHops: 1",
+        "group": "graph",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h2-2",
+        "hops": 2,
+        "expected": "C",
+        "edges": [
+          [
+            "J",
+            "B"
+          ],
+          [
+            "A",
+            "F"
+          ],
+          [
+            "I",
+            "D"
+          ],
+          [
+            "G",
+            "I"
+          ],
+          [
+            "D",
+            "L"
+          ],
+          [
+            "B",
+            "A"
+          ],
+          [
+            "C",
+            "H"
+          ],
+          [
+            "F",
+            "E"
+          ],
+          [
+            "H",
+            "K"
+          ],
+          [
+            "L",
+            "C"
+          ],
+          [
+            "E",
+            "G"
+          ],
+          [
+            "K",
+            "J"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: J->B, A->F, I->D, G->I, D->L, B->A, C->H, F->E, H->K, L->C, E->G, K->J\nStart: D\nHops: 2",
+        "group": "graph",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h3-2",
+        "hops": 3,
+        "expected": "D",
+        "edges": [
+          [
+            "H",
+            "A"
+          ],
+          [
+            "E",
+            "H"
+          ],
+          [
+            "A",
+            "K"
+          ],
+          [
+            "D",
+            "C"
+          ],
+          [
+            "K",
+            "J"
+          ],
+          [
+            "J",
+            "B"
+          ],
+          [
+            "B",
+            "I"
+          ],
+          [
+            "I",
+            "G"
+          ],
+          [
+            "F",
+            "L"
+          ],
+          [
+            "C",
+            "F"
+          ],
+          [
+            "G",
+            "D"
+          ],
+          [
+            "L",
+            "E"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: H->A, E->H, A->K, D->C, K->J, J->B, B->I, I->G, F->L, C->F, G->D, L->E\nStart: B\nHops: 3",
+        "group": "graph",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h4-2",
+        "hops": 4,
+        "expected": "E",
+        "edges": [
+          [
+            "F",
+            "I"
+          ],
+          [
+            "D",
+            "H"
+          ],
+          [
+            "K",
+            "J"
+          ],
+          [
+            "H",
+            "L"
+          ],
+          [
+            "A",
+            "E"
+          ],
+          [
+            "C",
+            "K"
+          ],
+          [
+            "I",
+            "A"
+          ],
+          [
+            "G",
+            "C"
+          ],
+          [
+            "J",
+            "F"
+          ],
+          [
+            "L",
+            "B"
+          ],
+          [
+            "E",
+            "D"
+          ],
+          [
+            "B",
+            "G"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: F->I, D->H, K->J, H->L, A->E, C->K, I->A, G->C, J->F, L->B, E->D, B->G\nStart: J\nHops: 4",
+        "group": "graph",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h5-2",
+        "hops": 5,
+        "expected": "H",
+        "edges": [
+          [
+            "G",
+            "A"
+          ],
+          [
+            "D",
+            "H"
+          ],
+          [
+            "A",
+            "K"
+          ],
+          [
+            "I",
+            "B"
+          ],
+          [
+            "F",
+            "J"
+          ],
+          [
+            "H",
+            "G"
+          ],
+          [
+            "C",
+            "I"
+          ],
+          [
+            "L",
+            "E"
+          ],
+          [
+            "K",
+            "F"
+          ],
+          [
+            "J",
+            "C"
+          ],
+          [
+            "E",
+            "D"
+          ],
+          [
+            "B",
+            "L"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: G->A, D->H, A->K, I->B, F->J, H->G, C->I, L->E, K->F, J->C, E->D, B->L\nStart: I\nHops: 5",
+        "group": "graph",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "heldout-h6-2",
+        "hops": 6,
+        "expected": "I",
+        "edges": [
+          [
+            "H",
+            "E"
+          ],
+          [
+            "D",
+            "C"
+          ],
+          [
+            "J",
+            "D"
+          ],
+          [
+            "K",
+            "A"
+          ],
+          [
+            "C",
+            "I"
+          ],
+          [
+            "G",
+            "K"
+          ],
+          [
+            "B",
+            "L"
+          ],
+          [
+            "L",
+            "F"
+          ],
+          [
+            "I",
+            "H"
+          ],
+          [
+            "A",
+            "J"
+          ],
+          [
+            "F",
+            "G"
+          ],
+          [
+            "E",
+            "B"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: H->E, D->C, J->D, K->A, C->I, G->K, B->L, L->F, I->H, A->J, F->G, E->B\nStart: G\nHops: 6",
+        "group": "graph",
+        "variant": "original",
+        "depths": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "test-h5-04",
+        "hops": 5,
+        "expected": "F",
+        "edges": [
+          [
+            "L",
+            "G"
+          ],
+          [
+            "A",
+            "F"
+          ],
+          [
+            "H",
+            "E"
+          ],
+          [
+            "G",
+            "I"
+          ],
+          [
+            "J",
+            "C"
+          ],
+          [
+            "B",
+            "J"
+          ],
+          [
+            "C",
+            "A"
+          ],
+          [
+            "K",
+            "D"
+          ],
+          [
+            "D",
+            "B"
+          ],
+          [
+            "F",
+            "L"
+          ],
+          [
+            "I",
+            "H"
+          ],
+          [
+            "E",
+            "K"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: L->G, A->F, H->E, G->I, J->C, B->J, C->A, K->D, D->B, F->L, I->H, E->K\nStart: D\nHops: 5",
+        "group": "budget",
+        "variant": "historical_cap_hit",
+        "depths": [
+          1
+        ],
+        "prior_max_tokens": 192,
+        "prior_correct": false,
+        "prior_generated_tokens": 192
+      },
+      {
+        "id": "test-h5-07",
+        "hops": 5,
+        "expected": "A",
+        "edges": [
+          [
+            "J",
+            "I"
+          ],
+          [
+            "D",
+            "L"
+          ],
+          [
+            "F",
+            "H"
+          ],
+          [
+            "C",
+            "K"
+          ],
+          [
+            "G",
+            "A"
+          ],
+          [
+            "K",
+            "B"
+          ],
+          [
+            "E",
+            "J"
+          ],
+          [
+            "H",
+            "D"
+          ],
+          [
+            "A",
+            "F"
+          ],
+          [
+            "I",
+            "C"
+          ],
+          [
+            "B",
+            "G"
+          ],
+          [
+            "L",
+            "E"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: J->I, D->L, F->H, C->K, G->A, K->B, E->J, H->D, A->F, I->C, B->G, L->E\nStart: I\nHops: 5",
+        "group": "budget",
+        "variant": "historical_cap_hit",
+        "depths": [
+          1
+        ],
+        "prior_max_tokens": 192,
+        "prior_correct": false,
+        "prior_generated_tokens": 192
+      },
+      {
+        "id": "test-h5-03",
+        "hops": 5,
+        "expected": "G",
+        "edges": [
+          [
+            "J",
+            "A"
+          ],
+          [
+            "H",
+            "K"
+          ],
+          [
+            "G",
+            "B"
+          ],
+          [
+            "L",
+            "J"
+          ],
+          [
+            "F",
+            "C"
+          ],
+          [
+            "B",
+            "I"
+          ],
+          [
+            "I",
+            "F"
+          ],
+          [
+            "A",
+            "E"
+          ],
+          [
+            "K",
+            "D"
+          ],
+          [
+            "C",
+            "H"
+          ],
+          [
+            "E",
+            "G"
+          ],
+          [
+            "D",
+            "L"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: J->A, H->K, G->B, L->J, F->C, B->I, I->F, A->E, K->D, C->H, E->G, D->L\nStart: D\nHops: 5",
+        "group": "budget",
+        "variant": "historical_cap_hit",
+        "depths": [
+          2
+        ],
+        "prior_max_tokens": 192,
+        "prior_correct": false,
+        "prior_generated_tokens": 192
+      },
+      {
+        "id": "test-h5-12",
+        "hops": 5,
+        "expected": "J",
+        "edges": [
+          [
+            "F",
+            "E"
+          ],
+          [
+            "E",
+            "J"
+          ],
+          [
+            "I",
+            "F"
+          ],
+          [
+            "B",
+            "K"
+          ],
+          [
+            "C",
+            "B"
+          ],
+          [
+            "H",
+            "G"
+          ],
+          [
+            "J",
+            "C"
+          ],
+          [
+            "D",
+            "H"
+          ],
+          [
+            "G",
+            "A"
+          ],
+          [
+            "K",
+            "D"
+          ],
+          [
+            "A",
+            "L"
+          ],
+          [
+            "L",
+            "I"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: F->E, E->J, I->F, B->K, C->B, H->G, J->C, D->H, G->A, K->D, A->L, L->I\nStart: A\nHops: 5",
+        "group": "budget",
+        "variant": "historical_cap_hit",
+        "depths": [
+          2
+        ],
+        "prior_max_tokens": 192,
+        "prior_correct": false,
+        "prior_generated_tokens": 192
+      },
+      {
+        "id": "test-h6-13",
+        "hops": 6,
+        "expected": "I",
+        "edges": [
+          [
+            "A",
+            "H"
+          ],
+          [
+            "D",
+            "L"
+          ],
+          [
+            "H",
+            "J"
+          ],
+          [
+            "L",
+            "G"
+          ],
+          [
+            "C",
+            "D"
+          ],
+          [
+            "F",
+            "I"
+          ],
+          [
+            "G",
+            "B"
+          ],
+          [
+            "K",
+            "C"
+          ],
+          [
+            "B",
+            "A"
+          ],
+          [
+            "I",
+            "E"
+          ],
+          [
+            "J",
+            "F"
+          ],
+          [
+            "E",
+            "K"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: A->H, D->L, H->J, L->G, C->D, F->I, G->B, K->C, B->A, I->E, J->F, E->K\nStart: G\nHops: 6",
+        "group": "budget",
+        "variant": "historical_cap_hit",
+        "depths": [
+          3
+        ],
+        "prior_max_tokens": 192,
+        "prior_correct": false,
+        "prior_generated_tokens": 192
+      },
+      {
+        "id": "test-h6-04",
+        "hops": 6,
+        "expected": "F",
+        "edges": [
+          [
+            "G",
+            "B"
+          ],
+          [
+            "B",
+            "J"
+          ],
+          [
+            "I",
+            "L"
+          ],
+          [
+            "A",
+            "H"
+          ],
+          [
+            "F",
+            "K"
+          ],
+          [
+            "E",
+            "C"
+          ],
+          [
+            "H",
+            "F"
+          ],
+          [
+            "J",
+            "E"
+          ],
+          [
+            "K",
+            "I"
+          ],
+          [
+            "D",
+            "A"
+          ],
+          [
+            "C",
+            "D"
+          ],
+          [
+            "L",
+            "G"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: G->B, B->J, I->L, A->H, F->K, E->C, H->F, J->E, K->I, D->A, C->D, L->G\nStart: J\nHops: 6",
+        "group": "budget",
+        "variant": "historical_cap_hit",
+        "depths": [
+          4
+        ],
+        "prior_max_tokens": 192,
+        "prior_correct": false,
+        "prior_generated_tokens": 192
+      },
+      {
+        "id": "test-h6-12",
+        "hops": 6,
+        "expected": "D",
+        "edges": [
+          [
+            "A",
+            "K"
+          ],
+          [
+            "F",
+            "A"
+          ],
+          [
+            "H",
+            "J"
+          ],
+          [
+            "I",
+            "H"
+          ],
+          [
+            "C",
+            "L"
+          ],
+          [
+            "D",
+            "E"
+          ],
+          [
+            "E",
+            "I"
+          ],
+          [
+            "B",
+            "F"
+          ],
+          [
+            "K",
+            "D"
+          ],
+          [
+            "G",
+            "C"
+          ],
+          [
+            "L",
+            "B"
+          ],
+          [
+            "J",
+            "G"
+          ]
+        ],
+        "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: A->K, F->A, H->J, I->H, C->L, D->E, E->I, B->F, K->D, G->C, L->B, J->G\nStart: C\nHops: 6",
+        "group": "budget",
+        "variant": "historical_cap_hit",
+        "depths": [
+          4
+        ],
+        "prior_max_tokens": 192,
+        "prior_correct": false,
+        "prior_generated_tokens": 192
+      }
+    ]
+  },
+  "runs": [
+    {
+      "passes": 1,
+      "layer_applications": 24,
+      "startup_seconds": 13.949804707895964,
+      "swap_start_mib": 22716.56,
+      "peak_sampled_swap_growth_mib": 2567.88
+    },
+    {
+      "passes": 3,
+      "layer_applications": 48,
+      "startup_seconds": 3.319318874971941,
+      "swap_start_mib": 25113.62,
+      "peak_sampled_swap_growth_mib": 638.32
+    },
+    {
+      "passes": 2,
+      "layer_applications": 36,
+      "startup_seconds": 1.8014087500050664,
+      "swap_start_mib": 25625.12,
+      "peak_sampled_swap_growth_mib": 194.5
+    },
+    {
+      "passes": 4,
+      "layer_applications": 60,
+      "startup_seconds": 2.3169083748944104,
+      "swap_start_mib": 25738.5,
+      "peak_sampled_swap_growth_mib": 254.75
+    }
+  ],
+  "answers": [
+    {
+      "id": "merge-intervals",
+      "group": "coding",
+      "variant": "original",
+      "visible_answer": "```python\ndef solve(intervals):\n    ivs = [list(map(int, iv)) for iv in intervals]\n    ivs.sort(key=lambda x: (x[0], x[1]))\n    merged = []\n    for l, r in ivs:\n        if not merged or l > merged[-1][1]:\n            merged.append([l, r])\n        elif r > merged[-1][1]:\n            merged[-1][1] = r\n    return merged\n```",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 122,
+        "prompt_ms": 734.863,
+        "prompt_per_token_ms": 6.023467213114754,
+        "prompt_per_second": 166.01733928637037,
+        "predicted_n": 482,
+        "predicted_ms": 12575.563,
+        "predicted_per_token_ms": 26.14462162162162,
+        "predicted_per_second": 38.24878456733906
+      },
+      "prompt_tokens": 122,
+      "completion_tokens": 482,
+      "max_tokens": 3958,
+      "seconds": 13.32502462505363,
+      "correct": true,
+      "status": "passed",
+      "tests_passed": 23,
+      "tests_total": 23,
+      "passes": 1,
+      "layer_tokens": 14496
+    },
+    {
+      "id": "longest-budget-window",
+      "group": "coding",
+      "variant": "original",
+      "visible_answer": "```python\ndef solve(nums, k):\n    left = 0\n    total = 0\n    best = 0\n    for right in range(len(nums)):\n        total += nums[right]\n        while total > k:\n            total -= nums[left]\n            left += 1\n        if right - left + 1 > best:\n            best = right - left + 1\n    return best\n```",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 122,
+        "prompt_ms": 398.996,
+        "prompt_per_token_ms": 3.2704590163934424,
+        "prompt_per_second": 305.76747636567785,
+        "predicted_n": 462,
+        "predicted_ms": 11749.731,
+        "predicted_per_token_ms": 25.48748590021692,
+        "predicted_per_second": 39.23494078289963
+      },
+      "prompt_tokens": 122,
+      "completion_tokens": 462,
+      "max_tokens": 3958,
+      "seconds": 12.158565665828064,
+      "correct": true,
+      "status": "passed",
+      "tests_passed": 25,
+      "tests_total": 25,
+      "passes": 1,
+      "layer_tokens": 14016
+    },
+    {
+      "id": "stable-top-frequency",
+      "group": "coding",
+      "variant": "original",
+      "visible_answer": "```python\ndef solve(nums, k):\n    if k <= 0:\n        return []\n    freq = {}\n    first = {}\n    for i, x in enumerate(nums):\n        if x not in freq:\n            freq[x] = 0\n            first[x] = i\n        freq[x] += 1\n    items = [(x, freq[x], first[x]) for x in freq]\n    items.sort(key=lambda item: (-item[1], item[2]))\n    return [item[0] for item in items[:k]]\n```",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 108,
+        "prompt_ms": 566.245,
+        "prompt_per_token_ms": 5.243009259259259,
+        "prompt_per_second": 190.7301609727238,
+        "predicted_n": 614,
+        "predicted_ms": 15042.368,
+        "predicted_per_token_ms": 24.53893637846656,
+        "predicted_per_second": 40.75156251994367
+      },
+      "prompt_tokens": 108,
+      "completion_tokens": 614,
+      "max_tokens": 3972,
+      "seconds": 15.6286568751093,
+      "correct": true,
+      "status": "passed",
+      "tests_passed": 24,
+      "tests_total": 24,
+      "passes": 1,
+      "layer_tokens": 17328
+    },
+    {
+      "id": "minimum-coins",
+      "group": "coding",
+      "variant": "original",
+      "visible_answer": "```python\ndef solve(coins, amount):\n    if amount == 0:\n        return 0\n    if not coins:\n        return -1\n\n    INF = float('inf')\n    dp = [INF] * (amount + 1)\n    dp[0] = 0\n\n    for c in coins:\n        if c > amount:\n            continue\n        for j in range(c, amount + 1):\n            prev = dp[j - c]\n            if prev != INF:\n                cand = prev + 1\n                if cand < dp[j]:\n                    dp[j] = cand\n\n    if dp[amount] == INF:\n        return -1\n    return dp[amount]\n```",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 123,
+        "prompt_ms": 585.727,
+        "prompt_per_token_ms": 4.7620081300813,
+        "prompt_per_second": 209.9954415623661,
+        "predicted_n": 760,
+        "predicted_ms": 18949.968,
+        "predicted_per_token_ms": 24.96701976284585,
+        "predicted_per_second": 40.05283808394822
+      },
+      "prompt_tokens": 123,
+      "completion_tokens": 760,
+      "max_tokens": 3957,
+      "seconds": 19.546500166878104,
+      "correct": true,
+      "status": "passed",
+      "tests_passed": 26,
+      "tests_total": 26,
+      "passes": 1,
+      "layer_tokens": 21192
+    },
+    {
+      "id": "arithmetic-chain-1",
+      "group": "arithmetic",
+      "variant": "original",
+      "visible_answer": "29",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 85,
+        "prompt_ms": 391.309,
+        "prompt_per_token_ms": 4.603635294117647,
+        "prompt_per_second": 217.21963972206106,
+        "predicted_n": 88,
+        "predicted_ms": 2104.504,
+        "predicted_per_token_ms": 24.189701149425286,
+        "predicted_per_second": 41.33990717052569
+      },
+      "prompt_tokens": 85,
+      "completion_tokens": 88,
+      "max_tokens": 3995,
+      "seconds": 2.509767916984856,
+      "prediction": "29",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 4152
+    },
+    {
+      "id": "arithmetic-chain-2",
+      "group": "arithmetic",
+      "variant": "original",
+      "visible_answer": "53",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 98,
+        "prompt_ms": 369.628,
+        "prompt_per_token_ms": 3.7717142857142854,
+        "prompt_per_second": 265.1314294371639,
+        "predicted_n": 147,
+        "predicted_ms": 3477.857,
+        "predicted_per_token_ms": 23.820938356164383,
+        "predicted_per_second": 41.979874388164895
+      },
+      "prompt_tokens": 98,
+      "completion_tokens": 147,
+      "max_tokens": 3982,
+      "seconds": 3.8488090420141816,
+      "prediction": "53",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 5880
+    },
+    {
+      "id": "arithmetic-chain-3",
+      "group": "arithmetic",
+      "variant": "original",
+      "visible_answer": "3",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 123,
+        "prompt_ms": 363.272,
+        "prompt_per_token_ms": 2.953430894308943,
+        "prompt_per_second": 338.58926644497785,
+        "predicted_n": 264,
+        "predicted_ms": 6541.476,
+        "predicted_per_token_ms": 24.872532319391635,
+        "predicted_per_second": 40.204993490765695
+      },
+      "prompt_tokens": 123,
+      "completion_tokens": 264,
+      "max_tokens": 3957,
+      "seconds": 6.907092833193019,
+      "prediction": "3",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 9288
+    },
+    {
+      "id": "heldout-h1-1",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "H",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 379.15,
+        "prompt_per_token_ms": 3.7171568627450977,
+        "prompt_per_second": 269.02281418963474,
+        "predicted_n": 112,
+        "predicted_ms": 2988.096,
+        "predicted_per_token_ms": 26.919783783783785,
+        "predicted_per_second": 37.1474008867185
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 112,
+      "max_tokens": 3978,
+      "seconds": 3.4114626250229776,
+      "prediction": "H",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 5136
+    },
+    {
+      "id": "heldout-h1-1",
+      "group": "graph",
+      "variant": "reshuffled",
+      "visible_answer": "H",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 370.439,
+        "prompt_per_token_ms": 3.6317549019607847,
+        "prompt_per_second": 275.34897783440726,
+        "predicted_n": 105,
+        "predicted_ms": 2595.423,
+        "predicted_per_token_ms": 24.955990384615383,
+        "predicted_per_second": 40.07053956137401
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 105,
+      "max_tokens": 3978,
+      "seconds": 2.96952270809561,
+      "prediction": "H",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 4968
+    },
+    {
+      "id": "heldout-h2-1",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "F",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 358.361,
+        "prompt_per_token_ms": 3.513343137254902,
+        "prompt_per_second": 284.6291867697657,
+        "predicted_n": 128,
+        "predicted_ms": 3177.822,
+        "predicted_per_token_ms": 25.022220472440946,
+        "predicted_per_second": 39.9644788159941
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 128,
+      "max_tokens": 3978,
+      "seconds": 3.537453250028193,
+      "prediction": "F",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 5520
+    },
+    {
+      "id": "heldout-h2-1",
+      "group": "graph",
+      "variant": "reshuffled",
+      "visible_answer": "F",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 348.492,
+        "prompt_per_token_ms": 3.416588235294118,
+        "prompt_per_second": 292.68964567335837,
+        "predicted_n": 140,
+        "predicted_ms": 3412.602,
+        "predicted_per_token_ms": 24.551093525179855,
+        "predicted_per_second": 40.731383267078904
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 140,
+      "max_tokens": 3978,
+      "seconds": 3.763922791928053,
+      "prediction": "F",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 5808
+    },
+    {
+      "id": "heldout-h3-1",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "B",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 350.223,
+        "prompt_per_token_ms": 3.433558823529412,
+        "prompt_per_second": 291.24300802631467,
+        "predicted_n": 138,
+        "predicted_ms": 3291.965,
+        "predicted_per_token_ms": 24.028941605839417,
+        "predicted_per_second": 41.61648134169105
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 138,
+      "max_tokens": 3978,
+      "seconds": 3.6442004998680204,
+      "prediction": "B",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 5760
+    },
+    {
+      "id": "heldout-h3-1",
+      "group": "graph",
+      "variant": "reshuffled",
+      "visible_answer": "B",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 345.461,
+        "prompt_per_token_ms": 3.386872549019608,
+        "prompt_per_second": 295.2576412388084,
+        "predicted_n": 128,
+        "predicted_ms": 3211.986,
+        "predicted_per_token_ms": 25.29122834645669,
+        "predicted_per_second": 39.53940023399853
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 128,
+      "max_tokens": 3978,
+      "seconds": 3.5594387920573354,
+      "prediction": "B",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 5520
+    },
+    {
+      "id": "heldout-h4-1",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "L",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 346.915,
+        "prompt_per_token_ms": 3.4011274509803924,
+        "prompt_per_second": 294.0201490278599,
+        "predicted_n": 134,
+        "predicted_ms": 3269.6,
+        "predicted_per_token_ms": 24.583458646616542,
+        "predicted_per_second": 40.677758747247374
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 134,
+      "max_tokens": 3978,
+      "seconds": 3.6183972498402,
+      "prediction": "L",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 5664
+    },
+    {
+      "id": "heldout-h4-1",
+      "group": "graph",
+      "variant": "reshuffled",
+      "visible_answer": "L",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 349.784,
+        "prompt_per_token_ms": 3.429254901960784,
+        "prompt_per_second": 291.6085355533701,
+        "predicted_n": 148,
+        "predicted_ms": 3612.338,
+        "predicted_per_token_ms": 24.573727891156462,
+        "predicted_per_second": 40.693866410064615
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 148,
+      "max_tokens": 3978,
+      "seconds": 3.9657424171455204,
+      "prediction": "L",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 6000
+    },
+    {
+      "id": "heldout-h5-1",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "B",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 350.799,
+        "prompt_per_token_ms": 3.439205882352941,
+        "prompt_per_second": 290.764796934997,
+        "predicted_n": 139,
+        "predicted_ms": 3326.462,
+        "predicted_per_token_ms": 24.104797101449275,
+        "predicted_per_second": 41.485518247315014
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 139,
+      "max_tokens": 3978,
+      "seconds": 3.6787599578965455,
+      "prediction": "B",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 5784
+    },
+    {
+      "id": "heldout-h5-1",
+      "group": "graph",
+      "variant": "reshuffled",
+      "visible_answer": "B",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 347.898,
+        "prompt_per_token_ms": 3.4107647058823534,
+        "prompt_per_second": 293.1893830950451,
+        "predicted_n": 204,
+        "predicted_ms": 5088.264,
+        "predicted_per_token_ms": 25.065339901477834,
+        "predicted_per_second": 39.89572868074455
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 204,
+      "max_tokens": 3978,
+      "seconds": 5.442764540901408,
+      "prediction": "B",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 7344
+    },
+    {
+      "id": "heldout-h6-1",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "J",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 349.037,
+        "prompt_per_token_ms": 3.4219313725490195,
+        "prompt_per_second": 292.2326286324946,
+        "predicted_n": 208,
+        "predicted_ms": 5253.646,
+        "predicted_per_token_ms": 25.379932367149756,
+        "predicted_per_second": 39.40120822758138
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 208,
+      "max_tokens": 3978,
+      "seconds": 5.604443792020902,
+      "prediction": "J",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 7440
+    },
+    {
+      "id": "heldout-h6-1",
+      "group": "graph",
+      "variant": "reshuffled",
+      "visible_answer": "J",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 353.726,
+        "prompt_per_token_ms": 3.467901960784314,
+        "prompt_per_second": 288.358786179133,
+        "predicted_n": 175,
+        "predicted_ms": 4238.256,
+        "predicted_per_token_ms": 24.357793103448277,
+        "predicted_per_second": 41.05462246735449
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 175,
+      "max_tokens": 3978,
+      "seconds": 4.593590500066057,
+      "prediction": "J",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 6648
+    },
+    {
+      "id": "heldout-h1-2",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "E",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 349.548,
+        "prompt_per_token_ms": 3.426941176470588,
+        "prompt_per_second": 291.8054172817467,
+        "predicted_n": 55,
+        "predicted_ms": 1390.244,
+        "predicted_per_token_ms": 25.745259259259257,
+        "predicted_per_second": 38.842102537396315
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 55,
+      "max_tokens": 3978,
+      "seconds": 1.74199074995704,
+      "prediction": "E",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 3768
+    },
+    {
+      "id": "heldout-h2-2",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "C",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 350.185,
+        "prompt_per_token_ms": 3.433186274509804,
+        "prompt_per_second": 291.2746119908049,
+        "predicted_n": 117,
+        "predicted_ms": 2842.289,
+        "predicted_per_token_ms": 24.502491379310346,
+        "predicted_per_second": 40.812176383189744
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 117,
+      "max_tokens": 3978,
+      "seconds": 3.193824459100142,
+      "prediction": "C",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 5256
+    },
+    {
+      "id": "heldout-h3-2",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "D",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 351.718,
+        "prompt_per_token_ms": 3.44821568627451,
+        "prompt_per_second": 290.0050608726309,
+        "predicted_n": 167,
+        "predicted_ms": 4184.766,
+        "predicted_per_token_ms": 25.209433734939758,
+        "predicted_per_second": 39.66768990189655
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 167,
+      "max_tokens": 3978,
+      "seconds": 4.537838082993403,
+      "prediction": "D",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 6456
+    },
+    {
+      "id": "heldout-h4-2",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "E",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 351.02,
+        "prompt_per_token_ms": 3.441372549019608,
+        "prompt_per_second": 290.58173323457356,
+        "predicted_n": 151,
+        "predicted_ms": 3766.756,
+        "predicted_per_token_ms": 25.111706666666667,
+        "predicted_per_second": 39.82206439705678
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 151,
+      "max_tokens": 3978,
+      "seconds": 4.119863042142242,
+      "prediction": "E",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 6072
+    },
+    {
+      "id": "heldout-h5-2",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "H",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 356.656,
+        "prompt_per_token_ms": 3.4966274509803923,
+        "prompt_per_second": 285.9898613790319,
+        "predicted_n": 179,
+        "predicted_ms": 4615.673,
+        "predicted_per_token_ms": 25.930747191011235,
+        "predicted_per_second": 38.564257043339076
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 179,
+      "max_tokens": 3978,
+      "seconds": 4.974319166038185,
+      "prediction": "H",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 6744
+    },
+    {
+      "id": "heldout-h6-2",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "I",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 359.83,
+        "prompt_per_token_ms": 3.5277450980392153,
+        "prompt_per_second": 283.4671928410639,
+        "predicted_n": 193,
+        "predicted_ms": 4973.175,
+        "predicted_per_token_ms": 25.901953125000002,
+        "predicted_per_second": 38.60712723762988
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 193,
+      "max_tokens": 3978,
+      "seconds": 5.334829166997224,
+      "prediction": "I",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 7080
+    },
+    {
+      "id": "test-h5-04",
+      "group": "budget",
+      "variant": "historical_cap_hit",
+      "visible_answer": "F",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 394.912,
+        "prompt_per_token_ms": 3.8716862745098037,
+        "prompt_per_second": 258.28539016287175,
+        "predicted_n": 153,
+        "predicted_ms": 4225.991,
+        "predicted_per_token_ms": 27.802572368421053,
+        "predicted_per_second": 35.96789486773635
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 153,
+      "max_tokens": 3978,
+      "seconds": 4.625779957976192,
+      "prediction": "F",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 6120
+    },
+    {
+      "id": "test-h5-07",
+      "group": "budget",
+      "variant": "historical_cap_hit",
+      "visible_answer": "A",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 410.018,
+        "prompt_per_token_ms": 4.01978431372549,
+        "prompt_per_second": 248.76956621416622,
+        "predicted_n": 205,
+        "predicted_ms": 5217.909,
+        "predicted_per_token_ms": 25.577985294117646,
+        "predicted_per_second": 39.09612068742479
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 205,
+      "max_tokens": 3978,
+      "seconds": 5.630254917079583,
+      "prediction": "A",
+      "status": "valid",
+      "correct": true,
+      "passes": 1,
+      "layer_tokens": 7368
+    },
+    {
+      "id": "merge-intervals",
+      "group": "coding",
+      "variant": "original",
+      "visible_answer": "```python\ndef solve(intervals):\n    if not intervals:\n        return []\n    iv = sorted([list(map(int, x)) for x in intervals], key=lambda x: (x[0], x[1]))\n    merged = [iv[0]]\n    for left, right in iv[1:]:\n        cur = merged[-1]\n        if left <= cur[1]:\n            if right > cur[1]:\n                cur[1] = right\n        else:\n            merged.append([left, right])\n    return merged\n```",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 122,
+        "prompt_ms": 1111.057,
+        "prompt_per_token_ms": 9.107024590163935,
+        "prompt_per_second": 109.80534752042423,
+        "predicted_n": 330,
+        "predicted_ms": 16720.969,
+        "predicted_per_token_ms": 50.82361398176292,
+        "predicted_per_second": 19.675893185376996
+      },
+      "prompt_tokens": 122,
+      "completion_tokens": 330,
+      "max_tokens": 3958,
+      "seconds": 17.84808374987915,
+      "correct": true,
+      "status": "passed",
+      "tests_passed": 23,
+      "tests_total": 23,
+      "passes": 3,
+      "layer_tokens": 21696
+    },
+    {
+      "id": "longest-budget-window",
+      "group": "coding",
+      "variant": "original",
+      "visible_answer": "```python\ndef solve(nums, k):\n    left = 0\n    total = 0\n    best = 0\n    for right in range(len(nums)):\n        total += nums[right]\n        while total > k:\n            total -= nums[left]\n            left += 1\n        if total <= k:\n            best = max(best, right - left + 1)\n    return best\n```",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 122,
+        "prompt_ms": 999.65,
+        "prompt_per_token_ms": 8.193852459016393,
+        "prompt_per_second": 122.0427149502326,
+        "predicted_n": 243,
+        "predicted_ms": 12067.264,
+        "predicted_per_token_ms": 49.86472727272727,
+        "predicted_per_second": 20.054255877720088
+      },
+      "prompt_tokens": 122,
+      "completion_tokens": 243,
+      "max_tokens": 3958,
+      "seconds": 13.069784041959792,
+      "correct": true,
+      "status": "passed",
+      "tests_passed": 25,
+      "tests_total": 25,
+      "passes": 3,
+      "layer_tokens": 17520
+    },
+    {
+      "id": "stable-top-frequency",
+      "group": "coding",
+      "variant": "original",
+      "visible_answer": "```python\ndef solve(nums, k):\n    if not nums or k <= 0:\n        return []\n    freq = {}\n    first = {}\n    for i, x in enumerate(nums):\n        freq[x] = freq.get(x, 0) + 1\n        if x not in first:\n            first[x] = i\n    distinct = list(dict.fromkeys(nums))\n    distinct.sort(key=lambda x: (-freq[x], first[x]))\n    return distinct[:k]\n```",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 108,
+        "prompt_ms": 1027.529,
+        "prompt_per_token_ms": 9.514157407407408,
+        "prompt_per_second": 105.10652254096965,
+        "predicted_n": 404,
+        "predicted_ms": 23402.919,
+        "predicted_per_token_ms": 58.071759305210925,
+        "predicted_per_second": 17.220074128359798
+      },
+      "prompt_tokens": 108,
+      "completion_tokens": 404,
+      "max_tokens": 3972,
+      "seconds": 24.44502108404413,
+      "correct": true,
+      "status": "passed",
+      "tests_passed": 24,
+      "tests_total": 24,
+      "passes": 3,
+      "layer_tokens": 24576
+    },
+    {
+      "id": "minimum-coins",
+      "group": "coding",
+      "variant": "original",
+      "visible_answer": "```python\ndef solve(coins, amount):\n    if amount == 0:\n        return 0\n    INF = amount + 1\n    dp = [INF] * (amount + 1)\n    dp[0] = 0\n    for x in range(1, amount + 1):\n        best = INF\n        for c in coins:\n            if c <= x and dp[x - c] != INF:\n                if dp[x - c] + 1 < best:\n                    best = dp[x - c] + 1\n        dp[x] = best\n    return -1 if dp[amount] == INF else dp[amount]\n```",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 123,
+        "prompt_ms": 1172.677,
+        "prompt_per_token_ms": 9.533959349593495,
+        "prompt_per_second": 104.88821730109827,
+        "predicted_n": 623,
+        "predicted_ms": 36881.178,
+        "predicted_per_token_ms": 59.29449839228296,
+        "predicted_per_second": 16.86497107006723
+      },
+      "prompt_tokens": 123,
+      "completion_tokens": 623,
+      "max_tokens": 3957,
+      "seconds": 38.075732458150014,
+      "correct": true,
+      "status": "passed",
+      "tests_passed": 26,
+      "tests_total": 26,
+      "passes": 3,
+      "layer_tokens": 35808
+    },
+    {
+      "id": "arithmetic-chain-1",
+      "group": "arithmetic",
+      "variant": "original",
+      "visible_answer": "29",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 85,
+        "prompt_ms": 1053.341,
+        "prompt_per_token_ms": 12.392247058823529,
+        "prompt_per_second": 80.69561519014262,
+        "predicted_n": 71,
+        "predicted_ms": 4585.09,
+        "predicted_per_token_ms": 65.50128571428571,
+        "predicted_per_second": 15.266875895565844
+      },
+      "prompt_tokens": 85,
+      "completion_tokens": 71,
+      "max_tokens": 3995,
+      "seconds": 5.649420083034784,
+      "prediction": "29",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 7488
+    },
+    {
+      "id": "arithmetic-chain-2",
+      "group": "arithmetic",
+      "variant": "original",
+      "visible_answer": "53",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 98,
+        "prompt_ms": 1152.249,
+        "prompt_per_token_ms": 11.757642857142857,
+        "prompt_per_second": 85.05106101198612,
+        "predicted_n": 136,
+        "predicted_ms": 7800.76,
+        "predicted_per_token_ms": 57.78340740740741,
+        "predicted_per_second": 17.30600608145873
+      },
+      "prompt_tokens": 98,
+      "completion_tokens": 136,
+      "max_tokens": 3982,
+      "seconds": 8.958491625031456,
+      "prediction": "53",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 11232
+    },
+    {
+      "id": "arithmetic-chain-3",
+      "group": "arithmetic",
+      "variant": "original",
+      "visible_answer": "3",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 123,
+        "prompt_ms": 1107.77,
+        "prompt_per_token_ms": 9.006260162601626,
+        "prompt_per_second": 111.03387887377343,
+        "predicted_n": 281,
+        "predicted_ms": 16679.051,
+        "predicted_per_token_ms": 59.568039285714285,
+        "predicted_per_second": 16.7875258610337
+      },
+      "prompt_tokens": 123,
+      "completion_tokens": 281,
+      "max_tokens": 3957,
+      "seconds": 17.79170145909302,
+      "prediction": "3",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 19392
+    },
+    {
+      "id": "heldout-h1-1",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "H",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1083.177,
+        "prompt_per_token_ms": 10.619382352941175,
+        "prompt_per_second": 94.16743523911605,
+        "predicted_n": 57,
+        "predicted_ms": 3231.93,
+        "predicted_per_token_ms": 57.71303571428571,
+        "predicted_per_second": 17.32710795097666
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 57,
+      "max_tokens": 3978,
+      "seconds": 4.318399165989831,
+      "prediction": "H",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 7632
+    },
+    {
+      "id": "heldout-h1-1",
+      "group": "graph",
+      "variant": "reshuffled",
+      "visible_answer": "H",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1039.451,
+        "prompt_per_token_ms": 10.190696078431372,
+        "prompt_per_second": 98.12872372050246,
+        "predicted_n": 56,
+        "predicted_ms": 3238.891,
+        "predicted_per_token_ms": 58.88892727272727,
+        "predicted_per_second": 16.981121007159548
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 56,
+      "max_tokens": 3978,
+      "seconds": 4.281078208005056,
+      "prediction": "H",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 7584
+    },
+    {
+      "id": "heldout-h2-1",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "F",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 976.854,
+        "prompt_per_token_ms": 9.577,
+        "prompt_per_second": 104.41683199331733,
+        "predicted_n": 115,
+        "predicted_ms": 6513.169,
+        "predicted_per_token_ms": 57.13306140350877,
+        "predicted_per_second": 17.50300045953053
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 115,
+      "max_tokens": 3978,
+      "seconds": 7.496908500092104,
+      "prediction": "F",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 10416
+    },
+    {
+      "id": "heldout-h2-1",
+      "group": "graph",
+      "variant": "reshuffled",
+      "visible_answer": "F",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1032.177,
+        "prompt_per_token_ms": 10.119382352941175,
+        "prompt_per_second": 98.82026047858072,
+        "predicted_n": 107,
+        "predicted_ms": 6111.83,
+        "predicted_per_token_ms": 57.65877358490566,
+        "predicted_per_second": 17.34341432925981
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 107,
+      "max_tokens": 3978,
+      "seconds": 7.145569124957547,
+      "prediction": "F",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 10032
+    },
+    {
+      "id": "heldout-h3-1",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "B",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1013.973,
+        "prompt_per_token_ms": 9.940911764705882,
+        "prompt_per_second": 100.59439452529801,
+        "predicted_n": 132,
+        "predicted_ms": 8679.778,
+        "predicted_per_token_ms": 66.25784732824428,
+        "predicted_per_second": 15.092551906281473
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 132,
+      "max_tokens": 3978,
+      "seconds": 9.71907729189843,
+      "prediction": "B",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 11232
+    },
+    {
+      "id": "heldout-h3-1",
+      "group": "graph",
+      "variant": "reshuffled",
+      "visible_answer": "B",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1185.75,
+        "prompt_per_token_ms": 11.625,
+        "prompt_per_second": 86.02150537634408,
+        "predicted_n": 113,
+        "predicted_ms": 6599.107,
+        "predicted_per_token_ms": 58.92059821428571,
+        "predicted_per_second": 16.97199333182505
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 113,
+      "max_tokens": 3978,
+      "seconds": 7.794909958029166,
+      "prediction": "B",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 10320
+    },
+    {
+      "id": "heldout-h4-1",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "L",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1176.573,
+        "prompt_per_token_ms": 11.535029411764707,
+        "prompt_per_second": 86.69245342192961,
+        "predicted_n": 119,
+        "predicted_ms": 6879.981,
+        "predicted_per_token_ms": 58.304923728813556,
+        "predicted_per_second": 17.15121015595828
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 119,
+      "max_tokens": 3978,
+      "seconds": 8.0608184998855,
+      "prediction": "L",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 10608
+    },
+    {
+      "id": "heldout-h4-1",
+      "group": "graph",
+      "variant": "reshuffled",
+      "visible_answer": "L",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1096.614,
+        "prompt_per_token_ms": 10.751117647058823,
+        "prompt_per_second": 93.01358545486379,
+        "predicted_n": 125,
+        "predicted_ms": 7596.702,
+        "predicted_per_token_ms": 61.26372580645162,
+        "predicted_per_second": 16.322872741355393
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 125,
+      "max_tokens": 3978,
+      "seconds": 8.696579791838303,
+      "prediction": "L",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 10896
+    },
+    {
+      "id": "heldout-h5-1",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "B",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 991.995,
+        "prompt_per_token_ms": 9.725441176470587,
+        "prompt_per_second": 102.82309890674853,
+        "predicted_n": 171,
+        "predicted_ms": 10410.57,
+        "predicted_per_token_ms": 61.23864705882353,
+        "predicted_per_second": 16.32955736333361
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 171,
+      "max_tokens": 3978,
+      "seconds": 11.406489374814555,
+      "prediction": "B",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 13104
+    },
+    {
+      "id": "heldout-h5-1",
+      "group": "graph",
+      "variant": "reshuffled",
+      "visible_answer": "B",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1003.619,
+        "prompt_per_token_ms": 9.839401960784315,
+        "prompt_per_second": 101.63219309319572,
+        "predicted_n": 169,
+        "predicted_ms": 9812.03,
+        "predicted_per_token_ms": 58.40494047619048,
+        "predicted_per_second": 17.1218392116616
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 169,
+      "max_tokens": 3978,
+      "seconds": 10.817954458063468,
+      "prediction": "B",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 13008
+    },
+    {
+      "id": "heldout-h6-1",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "J",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1042.645,
+        "prompt_per_token_ms": 10.22200980392157,
+        "prompt_per_second": 97.8281198298558,
+        "predicted_n": 156,
+        "predicted_ms": 9693.21,
+        "predicted_per_token_ms": 62.53683870967741,
+        "predicted_per_second": 15.990574845690954
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 156,
+      "max_tokens": 3978,
+      "seconds": 10.741398124955595,
+      "prediction": "J",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 12384
+    },
+    {
+      "id": "heldout-h6-1",
+      "group": "graph",
+      "variant": "reshuffled",
+      "visible_answer": "J",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1487.8,
+        "prompt_per_token_ms": 14.586274509803921,
+        "prompt_per_second": 68.5576018282027,
+        "predicted_n": 146,
+        "predicted_ms": 8940.724,
+        "predicted_per_token_ms": 61.66016551724138,
+        "predicted_per_second": 16.217925975569763
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 146,
+      "max_tokens": 3978,
+      "seconds": 10.444219833938405,
+      "prediction": "J",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 11904
+    },
+    {
+      "id": "heldout-h1-2",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "E",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1234.106,
+        "prompt_per_token_ms": 12.099078431372549,
+        "prompt_per_second": 82.65092301633733,
+        "predicted_n": 56,
+        "predicted_ms": 3347.752,
+        "predicted_per_token_ms": 60.86821818181818,
+        "predicted_per_second": 16.428934998769325
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 56,
+      "max_tokens": 3978,
+      "seconds": 4.589045041007921,
+      "prediction": "E",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 7584
+    },
+    {
+      "id": "heldout-h2-2",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "C",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 981.491,
+        "prompt_per_token_ms": 9.622460784313725,
+        "prompt_per_second": 103.92352043982063,
+        "predicted_n": 106,
+        "predicted_ms": 6242.216,
+        "predicted_per_token_ms": 59.4496761904762,
+        "predicted_per_second": 16.82094948332451
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 106,
+      "max_tokens": 3978,
+      "seconds": 7.2260760420467705,
+      "prediction": "C",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 9984
+    },
+    {
+      "id": "heldout-h3-2",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "D",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1113.849,
+        "prompt_per_token_ms": 10.920088235294116,
+        "prompt_per_second": 91.57435164012358,
+        "predicted_n": 110,
+        "predicted_ms": 6542.58,
+        "predicted_per_token_ms": 60.02366972477064,
+        "predicted_per_second": 16.660094335873616
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 110,
+      "max_tokens": 3978,
+      "seconds": 7.658475250005722,
+      "prediction": "D",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 10176
+    },
+    {
+      "id": "heldout-h4-2",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "E",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1063.833,
+        "prompt_per_token_ms": 10.429735294117648,
+        "prompt_per_second": 95.87971044327446,
+        "predicted_n": 125,
+        "predicted_ms": 7661.342,
+        "predicted_per_token_ms": 61.78501612903226,
+        "predicted_per_second": 16.18515398477186
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 125,
+      "max_tokens": 3978,
+      "seconds": 8.726907541044056,
+      "prediction": "E",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 10896
+    },
+    {
+      "id": "heldout-h5-2",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "H",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1095.081,
+        "prompt_per_token_ms": 10.736088235294117,
+        "prompt_per_second": 93.1437948425733,
+        "predicted_n": 185,
+        "predicted_ms": 11166.483,
+        "predicted_per_token_ms": 60.68740760869565,
+        "predicted_per_second": 16.47788296458249
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 185,
+      "max_tokens": 3978,
+      "seconds": 12.26359891681932,
+      "prediction": "H",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 13776
+    },
+    {
+      "id": "heldout-h6-2",
+      "group": "graph",
+      "variant": "original",
+      "visible_answer": "I",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1127.197,
+        "prompt_per_token_ms": 11.050950980392155,
+        "prompt_per_second": 90.48994984905036,
+        "predicted_n": 150,
+        "predicted_ms": 9510.146,
+        "predicted_per_token_ms": 63.826483221476515,
+        "predicted_per_second": 15.667477660174722
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 150,
+      "max_tokens": 3978,
+      "seconds": 10.645748875103891,
+      "prediction": "I",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 12096
+    },
+    {
+      "id": "test-h6-13",
+      "group": "budget",
+      "variant": "historical_cap_hit",
+      "visible_answer": "I",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 994.639,
+        "prompt_per_token_ms": 9.751362745098039,
+        "prompt_per_second": 102.54976931328852,
+        "predicted_n": 163,
+        "predicted_ms": 10078.264,
+        "predicted_per_token_ms": 62.2115061728395,
+        "predicted_per_second": 16.074196905340045
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 163,
+      "max_tokens": 3978,
+      "seconds": 11.075283250072971,
+      "prediction": "I",
+      "status": "valid",
+      "correct": true,
+      "passes": 3,
+      "layer_tokens": 12720
+    },
+    {
+      "id": "test-h5-03",
+      "group": "budget",
+      "variant": "historical_cap_hit",
+      "visible_answer": "G",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 537.639,
+        "prompt_per_token_ms": 5.270970588235294,
+        "prompt_per_second": 189.71837980503645,
+        "predicted_n": 194,
+        "predicted_ms": 9272.867,
+        "predicted_per_token_ms": 48.04594300518135,
+        "predicted_per_second": 20.813411860646767
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 194,
+      "max_tokens": 3978,
+      "seconds": 9.813453124836087,
+      "prediction": "G",
+      "status": "valid",
+      "correct": true,
+      "passes": 2,
+      "layer_tokens": 10656
+    },
+    {
+      "id": "test-h5-12",
+      "group": "budget",
+      "variant": "historical_cap_hit",
+      "visible_answer": "J",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 814.254,
+        "prompt_per_token_ms": 7.982882352941177,
+        "prompt_per_second": 125.26803675511572,
+        "predicted_n": 195,
+        "predicted_ms": 9522.178,
+        "predicted_per_token_ms": 49.08339175257732,
+        "predicted_per_second": 20.37349018260318
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 195,
+      "max_tokens": 3978,
+      "seconds": 10.340635291999206,
+      "prediction": "J",
+      "status": "valid",
+      "correct": true,
+      "passes": 2,
+      "layer_tokens": 10692
+    },
+    {
+      "id": "test-h6-04",
+      "group": "budget",
+      "variant": "historical_cap_hit",
+      "visible_answer": "F",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 924.54,
+        "prompt_per_token_ms": 9.064117647058824,
+        "prompt_per_second": 110.32513466156144,
+        "predicted_n": 140,
+        "predicted_ms": 10908.849,
+        "predicted_per_token_ms": 78.48092805755395,
+        "predicted_per_second": 12.741949219390605
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 140,
+      "max_tokens": 3978,
+      "seconds": 11.838532916968688,
+      "prediction": "F",
+      "status": "valid",
+      "correct": true,
+      "passes": 4,
+      "layer_tokens": 14520
+    },
+    {
+      "id": "test-h6-12",
+      "group": "budget",
+      "variant": "historical_cap_hit",
+      "visible_answer": "D",
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 102,
+        "prompt_ms": 1401.87,
+        "prompt_per_token_ms": 13.743823529411763,
+        "prompt_per_second": 72.7599563440262,
+        "predicted_n": 200,
+        "predicted_ms": 16546.647,
+        "predicted_per_token_ms": 83.14897989949749,
+        "predicted_per_second": 12.026605752815057
+      },
+      "prompt_tokens": 102,
+      "completion_tokens": 200,
+      "max_tokens": 3978,
+      "seconds": 17.95178862498142,
+      "prediction": "D",
+      "status": "valid",
+      "correct": true,
+      "passes": 4,
+      "layer_tokens": 18120
+    }
+  ],
+  "coding_grader": {
+    "seed": 36472,
+    "test_counts": {
+      "merge-intervals": 23,
+      "longest-budget-window": 25,
+      "stable-top-frequency": 24,
+      "minimum-coins": 26
+    },
+    "sha256": "55fb5d42414694900a534b8c5ac4b66ea7ea31329daa61f548bc8a46bee01d7e"
+  }
+}

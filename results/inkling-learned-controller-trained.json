@@ -1,0 +1,1523 @@
+{
+  "provenance": "trained and calibrated from previously measured paired responses",
+  "historical_sha256": "a4d641e1cd65e1c92f03d371d96f8b7f0131a7391adcf215c2a002966c5be8cd",
+  "seed": 916231,
+  "reference": [
+    3,
+    192
+  ],
+  "splits": {
+    "train": [
+      "test-h1-22",
+      "test-h1-24",
+      "test-h1-03",
+      "test-h1-11",
+      "test-h1-12",
+      "test-h1-14",
+      "test-h1-06",
+      "test-h1-08",
+      "test-h1-07",
+      "test-h1-04",
+      "test-h1-30",
+      "test-h1-15",
+      "test-h1-25",
+      "test-h1-02",
+      "test-h1-20",
+      "test-h2-22",
+      "test-h2-04",
+      "test-h2-21",
+      "test-h2-14",
+      "test-h2-13",
+      "test-h2-30",
+      "test-h2-17",
+      "test-h2-26",
+      "test-h2-09",
+      "test-h2-01",
+      "test-h2-10",
+      "test-h2-18",
+      "test-h2-24",
+      "test-h2-29",
+      "test-h2-19",
+      "test-h3-02",
+      "test-h3-17",
+      "test-h3-11",
+      "test-h3-20",
+      "test-h3-29",
+      "test-h3-24",
+      "test-h3-08",
+      "test-h3-12",
+      "test-h3-10",
+      "test-h3-27",
+      "test-h3-19",
+      "test-h3-16",
+      "test-h3-01",
+      "test-h3-05",
+      "test-h3-18",
+      "test-h4-28",
+      "test-h4-25",
+      "test-h4-03",
+      "test-h4-27",
+      "test-h4-18",
+      "test-h4-07",
+      "test-h4-02",
+      "test-h4-01",
+      "test-h4-26",
+      "test-h4-08",
+      "test-h4-16",
+      "test-h4-04",
+      "test-h4-06",
+      "test-h4-29",
+      "test-h4-05",
+      "test-h5-15",
+      "test-h5-19",
+      "test-h5-20",
+      "test-h5-05",
+      "test-h5-17",
+      "test-h5-02",
+      "test-h5-13",
+      "test-h5-16",
+      "test-h5-23",
+      "test-h5-14",
+      "test-h5-03",
+      "test-h5-06",
+      "test-h5-08",
+      "test-h5-24",
+      "test-h5-01",
+      "test-h6-04",
+      "test-h6-24",
+      "test-h6-18",
+      "test-h6-19",
+      "test-h6-07",
+      "test-h6-12",
+      "test-h6-16",
+      "test-h6-29",
+      "test-h6-22",
+      "test-h6-09",
+      "test-h6-23",
+      "test-h6-30",
+      "test-h6-01",
+      "test-h6-26",
+      "test-h6-25"
+    ],
+    "calibration": [
+      "test-h1-29",
+      "test-h1-26",
+      "test-h1-10",
+      "test-h1-21",
+      "test-h1-23",
+      "test-h1-18",
+      "test-h1-05",
+      "test-h2-16",
+      "test-h2-02",
+      "test-h2-20",
+      "test-h2-08",
+      "test-h2-06",
+      "test-h2-25",
+      "test-h2-23",
+      "test-h3-15",
+      "test-h3-26",
+      "test-h3-06",
+      "test-h3-07",
+      "test-h3-30",
+      "test-h3-03",
+      "test-h3-13",
+      "test-h4-15",
+      "test-h4-09",
+      "test-h4-23",
+      "test-h4-10",
+      "test-h4-11",
+      "test-h4-20",
+      "test-h4-24",
+      "test-h5-21",
+      "test-h5-04",
+      "test-h5-30",
+      "test-h5-18",
+      "test-h5-07",
+      "test-h5-29",
+      "test-h5-26",
+      "test-h6-17",
+      "test-h6-13",
+      "test-h6-14",
+      "test-h6-06",
+      "test-h6-08",
+      "test-h6-11",
+      "test-h6-02"
+    ],
+    "historical_test": [
+      "test-h1-19",
+      "test-h1-28",
+      "test-h1-01",
+      "test-h1-17",
+      "test-h1-16",
+      "test-h1-27",
+      "test-h1-09",
+      "test-h1-13",
+      "test-h2-11",
+      "test-h2-27",
+      "test-h2-05",
+      "test-h2-03",
+      "test-h2-28",
+      "test-h2-12",
+      "test-h2-07",
+      "test-h2-15",
+      "test-h3-23",
+      "test-h3-04",
+      "test-h3-28",
+      "test-h3-09",
+      "test-h3-21",
+      "test-h3-22",
+      "test-h3-25",
+      "test-h3-14",
+      "test-h4-21",
+      "test-h4-14",
+      "test-h4-30",
+      "test-h4-19",
+      "test-h4-17",
+      "test-h4-13",
+      "test-h4-22",
+      "test-h4-12",
+      "test-h5-10",
+      "test-h5-28",
+      "test-h5-25",
+      "test-h5-11",
+      "test-h5-22",
+      "test-h5-27",
+      "test-h5-09",
+      "test-h5-12",
+      "test-h6-05",
+      "test-h6-20",
+      "test-h6-28",
+      "test-h6-27",
+      "test-h6-15",
+      "test-h6-03",
+      "test-h6-21",
+      "test-h6-10"
+    ]
+  },
+  "model": {
+    "estimates": [
+      {
+        "depth": 1,
+        "cap": 96,
+        "success_weights": [
+          -3.9631616596432435,
+          -0.3619545225805676,
+          0.06858817077061581,
+          -0.25183033530612114
+        ],
+        "work_weights": [
+          4756.795545496974,
+          25.164717006954497,
+          -34.80918475616915,
+          20.521109612124935
+        ]
+      },
+      {
+        "depth": 1,
+        "cap": 128,
+        "success_weights": [
+          -0.9348081490749488,
+          -2.266532467054804,
+          0.5480250063826727,
+          -0.7388213173568792
+        ],
+        "work_weights": [
+          5501.572337079701,
+          194.70632360714728,
+          -197.6113895462681,
+          64.32068845597486
+        ]
+      },
+      {
+        "depth": 1,
+        "cap": 160,
+        "success_weights": [
+          1.61686412182194,
+          -1.3797164118195007,
+          -0.0016417629867739132,
+          -0.34361119255270944
+        ],
+        "work_weights": [
+          5734.280697678702,
+          497.2941749076072,
+          -123.23384570213038,
+          156.34550103908944
+        ]
+      },
+      {
+        "depth": 1,
+        "cap": 192,
+        "success_weights": [
+          3.034021423443409,
+          -1.3452187021208966,
+          -0.8144696407586922,
+          -0.2137616675505634
+        ],
+        "work_weights": [
+          5774.877731113646,
+          667.1912668206716,
+          11.223252124307356,
+          188.49197633840387
+        ]
+      },
+      {
+        "depth": 2,
+        "cap": 96,
+        "success_weights": [
+          -3.051188732916737,
+          -1.7844630618827184,
+          1.4584864909184718,
+          0.18599847943682626
+        ],
+        "work_weights": [
+          7206.881447061519,
+          435.4671753833177,
+          -626.4052260709561,
+          -13.118178843530762
+        ]
+      },
+      {
+        "depth": 2,
+        "cap": 128,
+        "success_weights": [
+          -0.210071260794657,
+          -1.8109920376294126,
+          0.09923428116308146,
+          -0.4797109695106293
+        ],
+        "work_weights": [
+          8289.893798444904,
+          840.570263777705,
+          -1039.4087926194156,
+          -35.99985585700254
+        ]
+      },
+      {
+        "depth": 2,
+        "cap": 160,
+        "success_weights": [
+          2.112211239997573,
+          -1.22432520757791,
+          -0.0782309405526544,
+          -0.004410140934962037
+        ],
+        "work_weights": [
+          8612.807199777066,
+          1251.3516109373854,
+          -957.9137679500208,
+          18.086084467910823
+        ]
+      },
+      {
+        "depth": 2,
+        "cap": 192,
+        "success_weights": [
+          3.18866987950637,
+          -1.0318179991964185,
+          -0.482654529334133,
+          -0.33625641181200056
+        ],
+        "work_weights": [
+          8653.030572167412,
+          1429.8048653110875,
+          -811.9581759854206,
+          23.367571627154355
+        ]
+      },
+      {
+        "depth": 3,
+        "cap": 96,
+        "success_weights": [
+          -2.7496219318275914,
+          -2.021234854613023,
+          1.516607040853737,
+          0.17293488867864906
+        ],
+        "work_weights": [
+          9577.910830651772,
+          725.3967465036146,
+          -953.2281325253263,
+          -22.36042654609392
+        ]
+      },
+      {
+        "depth": 3,
+        "cap": 128,
+        "success_weights": [
+          1.4609690958257318,
+          -2.5719954925150903,
+          -0.9537264516756828,
+          0.13471538907680397
+        ],
+        "work_weights": [
+          10684.112589815073,
+          1488.6867604418214,
+          -1258.2810998692494,
+          -31.466314777440928
+        ]
+      },
+      {
+        "depth": 3,
+        "cap": 160,
+        "success_weights": [
+          2.534061774596492,
+          -1.1347551640240028,
+          -0.08359004237781581,
+          -0.09108484534056333
+        ],
+        "work_weights": [
+          10834.209535671296,
+          2074.8626196000905,
+          -814.3392051302418,
+          -26.22729536764461
+        ]
+      },
+      {
+        "depth": 3,
+        "cap": 192,
+        "success_weights": [
+          4.505210488729782,
+          6.47050013602564e-05,
+          0.19648677450483476,
+          0.0034392245838601584
+        ],
+        "work_weights": [
+          10886.192868715998,
+          2189.1094576751557,
+          -764.6217548624574,
+          -24.974106865163847
+        ]
+      }
+    ],
+    "threshold": 0.87,
+    "features": [
+      "bias",
+      "centered_hops",
+      "centered_hops_squared",
+      "first_edge_position"
+    ]
+  },
+  "calibration_trials": [
+    {
+      "threshold": 0.5,
+      "solved": 29,
+      "n": 42,
+      "mean_work": 5659.428571428572
+    },
+    {
+      "threshold": 0.65,
+      "solved": 35,
+      "n": 42,
+      "mean_work": 5740.571428571428
+    },
+    {
+      "threshold": 0.75,
+      "solved": 35,
+      "n": 42,
+      "mean_work": 6273.142857142857
+    },
+    {
+      "threshold": 0.82,
+      "solved": 37,
+      "n": 42,
+      "mean_work": 6385.428571428572
+    },
+    {
+      "threshold": 0.87,
+      "solved": 41,
+      "n": 42,
+      "mean_work": 7052.857142857143
+    },
+    {
+      "threshold": 0.9,
+      "solved": 41,
+      "n": 42,
+      "mean_work": 7491.142857142857
+    },
+    {
+      "threshold": 0.93,
+      "solved": 41,
+      "n": 42,
+      "mean_work": 7856.857142857143
+    },
+    {
+      "threshold": 0.95,
+      "solved": 41,
+      "n": 42,
+      "mean_work": 8437.714285714286
+    },
+    {
+      "threshold": 0.97,
+      "solved": 41,
+      "n": 42,
+      "mean_work": 9812.285714285714
+    },
+    {
+      "threshold": 0.99,
+      "solved": 41,
+      "n": 42,
+      "mean_work": 10733.714285714286
+    },
+    {
+      "threshold": 1.0,
+      "solved": 41,
+      "n": 42,
+      "mean_work": 10733.714285714286
+    }
+  ],
+  "historical_test": {
+    "learned": {
+      "solved": 47,
+      "n": 48,
+      "mean_work": 6486.5
+    },
+    "hop_rule": {
+      "solved": 48,
+      "n": 48,
+      "mean_work": 7612.0
+    },
+    "hindsight_oracle": {
+      "solved": 48,
+      "n": 48,
+      "mean_work": 5651.25
+    },
+    "fixed": [
+      {
+        "action": [
+          1,
+          96
+        ],
+        "solved": 2,
+        "n": 48,
+        "mean_work": 4709.5
+      },
+      {
+        "action": [
+          1,
+          128
+        ],
+        "solved": 19,
+        "n": 48,
+        "mean_work": 5343.5
+      },
+      {
+        "action": [
+          1,
+          160
+        ],
+        "solved": 44,
+        "n": 48,
+        "mean_work": 5575.5
+      },
+      {
+        "action": [
+          1,
+          192
+        ],
+        "solved": 47,
+        "n": 48,
+        "mean_work": 5610.0
+      },
+      {
+        "action": [
+          2,
+          96
+        ],
+        "solved": 8,
+        "n": 48,
+        "mean_work": 6875.25
+      },
+      {
+        "action": [
+          2,
+          128
+        ],
+        "solved": 21,
+        "n": 48,
+        "mean_work": 7746.75
+      },
+      {
+        "action": [
+          2,
+          160
+        ],
+        "solved": 43,
+        "n": 48,
+        "mean_work": 8075.25
+      },
+      {
+        "action": [
+          2,
+          192
+        ],
+        "solved": 46,
+        "n": 48,
+        "mean_work": 8168.25
+      },
+      {
+        "action": [
+          3,
+          96
+        ],
+        "solved": 7,
+        "n": 48,
+        "mean_work": 9213.0
+      },
+      {
+        "action": [
+          3,
+          128
+        ],
+        "solved": 34,
+        "n": 48,
+        "mean_work": 10178.0
+      },
+      {
+        "action": [
+          3,
+          160
+        ],
+        "solved": 44,
+        "n": 48,
+        "mean_work": 10449.0
+      },
+      {
+        "action": [
+          3,
+          192
+        ],
+        "solved": 48,
+        "n": 48,
+        "mean_work": 10518.0
+      }
+    ],
+    "against_fixed_three_192": {
+      "accuracy_difference": -0.020833333333333332,
+      "accuracy_difference_ci": [
+        -0.0625,
+        0.0
+      ],
+      "work_savings": 0.3832953032895988,
+      "work_savings_ci": [
+        0.3558806468931651,
+        0.40846692840939236
+      ],
+      "controller_only": 0,
+      "baseline_only": 1
+    },
+    "selections": [
+      {
+        "id": "test-h1-19",
+        "hops": 1,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 114
+        }
+      },
+      {
+        "id": "test-h1-28",
+        "hops": 1,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 106
+        }
+      },
+      {
+        "id": "test-h1-01",
+        "hops": 1,
+        "action": [
+          1,
+          160
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 111
+        }
+      },
+      {
+        "id": "test-h1-17",
+        "hops": 1,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 111
+        }
+      },
+      {
+        "id": "test-h1-16",
+        "hops": 1,
+        "action": [
+          1,
+          160
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          96
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 54
+        }
+      },
+      {
+        "id": "test-h1-27",
+        "hops": 1,
+        "action": [
+          1,
+          160
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 112
+        }
+      },
+      {
+        "id": "test-h1-09",
+        "hops": 1,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 116
+        }
+      },
+      {
+        "id": "test-h1-13",
+        "hops": 1,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          96
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 53
+        }
+      },
+      {
+        "id": "test-h2-11",
+        "hops": 2,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 117
+        }
+      },
+      {
+        "id": "test-h2-27",
+        "hops": 2,
+        "action": [
+          1,
+          160
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 113
+        }
+      },
+      {
+        "id": "test-h2-05",
+        "hops": 2,
+        "action": [
+          1,
+          160
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 124
+        }
+      },
+      {
+        "id": "test-h2-03",
+        "hops": 2,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 152
+        }
+      },
+      {
+        "id": "test-h2-28",
+        "hops": 2,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 111
+        }
+      },
+      {
+        "id": "test-h2-12",
+        "hops": 2,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 136
+        }
+      },
+      {
+        "id": "test-h2-07",
+        "hops": 2,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 137
+        }
+      },
+      {
+        "id": "test-h2-15",
+        "hops": 2,
+        "action": [
+          1,
+          160
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 111
+        }
+      },
+      {
+        "id": "test-h3-23",
+        "hops": 3,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 114
+        }
+      },
+      {
+        "id": "test-h3-04",
+        "hops": 3,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 149
+        }
+      },
+      {
+        "id": "test-h3-28",
+        "hops": 3,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 123
+        }
+      },
+      {
+        "id": "test-h3-09",
+        "hops": 3,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 115
+        }
+      },
+      {
+        "id": "test-h3-21",
+        "hops": 3,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 130
+        }
+      },
+      {
+        "id": "test-h3-22",
+        "hops": 3,
+        "action": [
+          1,
+          160
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 151
+        }
+      },
+      {
+        "id": "test-h3-25",
+        "hops": 3,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 134
+        }
+      },
+      {
+        "id": "test-h3-14",
+        "hops": 3,
+        "action": [
+          1,
+          160
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 147
+        }
+      },
+      {
+        "id": "test-h4-21",
+        "hops": 4,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 130
+        }
+      },
+      {
+        "id": "test-h4-14",
+        "hops": 4,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 126
+        }
+      },
+      {
+        "id": "test-h4-30",
+        "hops": 4,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          192
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 161
+        }
+      },
+      {
+        "id": "test-h4-19",
+        "hops": 4,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 125
+        }
+      },
+      {
+        "id": "test-h4-17",
+        "hops": 4,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 129
+        }
+      },
+      {
+        "id": "test-h4-13",
+        "hops": 4,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 149
+        }
+      },
+      {
+        "id": "test-h4-22",
+        "hops": 4,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          128
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 123
+        }
+      },
+      {
+        "id": "test-h4-12",
+        "hops": 4,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 148
+        }
+      },
+      {
+        "id": "test-h5-10",
+        "hops": 5,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 133
+        }
+      },
+      {
+        "id": "test-h5-28",
+        "hops": 5,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 138
+        }
+      },
+      {
+        "id": "test-h5-25",
+        "hops": 5,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 139
+        }
+      },
+      {
+        "id": "test-h5-11",
+        "hops": 5,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 138
+        }
+      },
+      {
+        "id": "test-h5-22",
+        "hops": 5,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 133
+        }
+      },
+      {
+        "id": "test-h5-27",
+        "hops": 5,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 139
+        }
+      },
+      {
+        "id": "test-h5-09",
+        "hops": 5,
+        "action": [
+          1,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 147
+        }
+      },
+      {
+        "id": "test-h5-12",
+        "hops": 5,
+        "action": [
+          2,
+          192
+        ],
+        "correct": false,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": false,
+          "prompt_tokens": 102,
+          "generated_tokens": 192
+        }
+      },
+      {
+        "id": "test-h6-05",
+        "hops": 6,
+        "action": [
+          2,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 140
+        }
+      },
+      {
+        "id": "test-h6-20",
+        "hops": 6,
+        "action": [
+          3,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 143
+        }
+      },
+      {
+        "id": "test-h6-28",
+        "hops": 6,
+        "action": [
+          3,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          2,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 146
+        }
+      },
+      {
+        "id": "test-h6-27",
+        "hops": 6,
+        "action": [
+          3,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 177
+        }
+      },
+      {
+        "id": "test-h6-15",
+        "hops": 6,
+        "action": [
+          2,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 134
+        }
+      },
+      {
+        "id": "test-h6-03",
+        "hops": 6,
+        "action": [
+          3,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          160
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 133
+        }
+      },
+      {
+        "id": "test-h6-21",
+        "hops": 6,
+        "action": [
+          3,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          192
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 144
+        }
+      },
+      {
+        "id": "test-h6-10",
+        "hops": 6,
+        "action": [
+          2,
+          192
+        ],
+        "correct": true,
+        "oracle_action": [
+          1,
+          192
+        ],
+        "oracle_correct": true,
+        "outcome": {
+          "correct": true,
+          "prompt_tokens": 102,
+          "generated_tokens": 186
+        }
+      }
+    ]
+  }
+}

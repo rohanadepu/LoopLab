@@ -1,0 +1,1715 @@
+{
+  "schema_version": 2,
+  "provenance": "measured",
+  "model": "ggml-org/TML-d24-varloop-research-GGUF",
+  "model_revision": "7af7f5e17b57395455bd8a37d8cfefa98824ca6e",
+  "quantization": "IQ4_NL",
+  "gguf_sha256": "e9f70a167e54794bebce2d456b2118730b74fa7c35e23cb1abd4378f66b17bb2",
+  "llama_cpp": "version: 1.0.0-dev (build 12651, commit f5e6915c2)\nbuilt with AppleClang 21.0.0.21000101 for Darwin arm64",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "benchmark": "directed_cycle_traversal",
+  "data_seed": 20261123,
+  "split": "validation",
+  "phase1_data_seed": 1729,
+  "per_hop": 3,
+  "requested_passes": [
+    3
+  ],
+  "context_per_slot": 512,
+  "parallel": 8,
+  "requested_gpu_layers": "all",
+  "reasoning_effort": "low",
+  "reasoning_format": "deepseek",
+  "temperature": 0,
+  "max_tokens": 192,
+  "prompt_cache": false,
+  "prompt_instruction": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.",
+  "answer_grammar": null,
+  "runner_sha256": "13db0d6d7f7723b05641eccb8d55890e1e527a02b2a3aa0757da8401c12e4543",
+  "cases": [
+    {
+      "id": "validation-h2-02",
+      "hops": 2,
+      "edges": [
+        [
+          "H",
+          "K"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "B",
+          "D"
+        ],
+        [
+          "L",
+          "E"
+        ],
+        [
+          "K",
+          "J"
+        ],
+        [
+          "F",
+          "C"
+        ],
+        [
+          "G",
+          "L"
+        ],
+        [
+          "E",
+          "I"
+        ],
+        [
+          "A",
+          "F"
+        ],
+        [
+          "J",
+          "B"
+        ],
+        [
+          "I",
+          "H"
+        ],
+        [
+          "C",
+          "G"
+        ]
+      ],
+      "start": "A",
+      "target": "C"
+    },
+    {
+      "id": "validation-h3-03",
+      "hops": 3,
+      "edges": [
+        [
+          "J",
+          "E"
+        ],
+        [
+          "F",
+          "I"
+        ],
+        [
+          "G",
+          "A"
+        ],
+        [
+          "A",
+          "D"
+        ],
+        [
+          "D",
+          "B"
+        ],
+        [
+          "L",
+          "K"
+        ],
+        [
+          "E",
+          "L"
+        ],
+        [
+          "C",
+          "F"
+        ],
+        [
+          "B",
+          "H"
+        ],
+        [
+          "K",
+          "C"
+        ],
+        [
+          "I",
+          "G"
+        ],
+        [
+          "H",
+          "J"
+        ]
+      ],
+      "start": "J",
+      "target": "K"
+    },
+    {
+      "id": "validation-h6-02",
+      "hops": 6,
+      "edges": [
+        [
+          "J",
+          "G"
+        ],
+        [
+          "C",
+          "K"
+        ],
+        [
+          "H",
+          "C"
+        ],
+        [
+          "A",
+          "J"
+        ],
+        [
+          "G",
+          "F"
+        ],
+        [
+          "L",
+          "A"
+        ],
+        [
+          "F",
+          "B"
+        ],
+        [
+          "K",
+          "D"
+        ],
+        [
+          "I",
+          "H"
+        ],
+        [
+          "B",
+          "E"
+        ],
+        [
+          "E",
+          "I"
+        ],
+        [
+          "D",
+          "L"
+        ]
+      ],
+      "start": "L",
+      "target": "E"
+    },
+    {
+      "id": "validation-h6-01",
+      "hops": 6,
+      "edges": [
+        [
+          "D",
+          "G"
+        ],
+        [
+          "A",
+          "K"
+        ],
+        [
+          "H",
+          "C"
+        ],
+        [
+          "I",
+          "F"
+        ],
+        [
+          "L",
+          "I"
+        ],
+        [
+          "J",
+          "L"
+        ],
+        [
+          "C",
+          "A"
+        ],
+        [
+          "F",
+          "D"
+        ],
+        [
+          "G",
+          "B"
+        ],
+        [
+          "B",
+          "E"
+        ],
+        [
+          "K",
+          "J"
+        ],
+        [
+          "E",
+          "H"
+        ]
+      ],
+      "start": "D",
+      "target": "A"
+    },
+    {
+      "id": "validation-h6-03",
+      "hops": 6,
+      "edges": [
+        [
+          "G",
+          "C"
+        ],
+        [
+          "C",
+          "A"
+        ],
+        [
+          "F",
+          "G"
+        ],
+        [
+          "B",
+          "E"
+        ],
+        [
+          "J",
+          "L"
+        ],
+        [
+          "L",
+          "B"
+        ],
+        [
+          "K",
+          "H"
+        ],
+        [
+          "H",
+          "J"
+        ],
+        [
+          "I",
+          "D"
+        ],
+        [
+          "A",
+          "K"
+        ],
+        [
+          "D",
+          "F"
+        ],
+        [
+          "E",
+          "I"
+        ]
+      ],
+      "start": "A",
+      "target": "E"
+    },
+    {
+      "id": "validation-h2-01",
+      "hops": 2,
+      "edges": [
+        [
+          "A",
+          "C"
+        ],
+        [
+          "C",
+          "H"
+        ],
+        [
+          "E",
+          "F"
+        ],
+        [
+          "B",
+          "G"
+        ],
+        [
+          "G",
+          "D"
+        ],
+        [
+          "J",
+          "E"
+        ],
+        [
+          "I",
+          "J"
+        ],
+        [
+          "K",
+          "I"
+        ],
+        [
+          "F",
+          "B"
+        ],
+        [
+          "H",
+          "K"
+        ],
+        [
+          "D",
+          "L"
+        ],
+        [
+          "L",
+          "A"
+        ]
+      ],
+      "start": "C",
+      "target": "K"
+    },
+    {
+      "id": "validation-h3-01",
+      "hops": 3,
+      "edges": [
+        [
+          "A",
+          "I"
+        ],
+        [
+          "G",
+          "C"
+        ],
+        [
+          "D",
+          "J"
+        ],
+        [
+          "E",
+          "K"
+        ],
+        [
+          "I",
+          "F"
+        ],
+        [
+          "K",
+          "A"
+        ],
+        [
+          "F",
+          "L"
+        ],
+        [
+          "C",
+          "B"
+        ],
+        [
+          "H",
+          "E"
+        ],
+        [
+          "J",
+          "G"
+        ],
+        [
+          "B",
+          "H"
+        ],
+        [
+          "L",
+          "D"
+        ]
+      ],
+      "start": "I",
+      "target": "D"
+    },
+    {
+      "id": "validation-h5-02",
+      "hops": 5,
+      "edges": [
+        [
+          "G",
+          "E"
+        ],
+        [
+          "K",
+          "L"
+        ],
+        [
+          "L",
+          "J"
+        ],
+        [
+          "A",
+          "H"
+        ],
+        [
+          "J",
+          "G"
+        ],
+        [
+          "F",
+          "I"
+        ],
+        [
+          "H",
+          "B"
+        ],
+        [
+          "C",
+          "D"
+        ],
+        [
+          "E",
+          "F"
+        ],
+        [
+          "B",
+          "K"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "I",
+          "C"
+        ]
+      ],
+      "start": "L",
+      "target": "I"
+    },
+    {
+      "id": "validation-h5-03",
+      "hops": 5,
+      "edges": [
+        [
+          "L",
+          "D"
+        ],
+        [
+          "D",
+          "J"
+        ],
+        [
+          "F",
+          "A"
+        ],
+        [
+          "J",
+          "H"
+        ],
+        [
+          "C",
+          "L"
+        ],
+        [
+          "G",
+          "E"
+        ],
+        [
+          "H",
+          "K"
+        ],
+        [
+          "E",
+          "I"
+        ],
+        [
+          "B",
+          "G"
+        ],
+        [
+          "I",
+          "F"
+        ],
+        [
+          "K",
+          "B"
+        ],
+        [
+          "A",
+          "C"
+        ]
+      ],
+      "start": "B",
+      "target": "A"
+    },
+    {
+      "id": "validation-h3-02",
+      "hops": 3,
+      "edges": [
+        [
+          "G",
+          "J"
+        ],
+        [
+          "F",
+          "G"
+        ],
+        [
+          "L",
+          "H"
+        ],
+        [
+          "A",
+          "E"
+        ],
+        [
+          "H",
+          "A"
+        ],
+        [
+          "I",
+          "L"
+        ],
+        [
+          "K",
+          "C"
+        ],
+        [
+          "B",
+          "F"
+        ],
+        [
+          "J",
+          "K"
+        ],
+        [
+          "D",
+          "I"
+        ],
+        [
+          "C",
+          "D"
+        ],
+        [
+          "E",
+          "B"
+        ]
+      ],
+      "start": "E",
+      "target": "G"
+    },
+    {
+      "id": "validation-h4-01",
+      "hops": 4,
+      "edges": [
+        [
+          "F",
+          "J"
+        ],
+        [
+          "K",
+          "B"
+        ],
+        [
+          "E",
+          "A"
+        ],
+        [
+          "C",
+          "L"
+        ],
+        [
+          "G",
+          "C"
+        ],
+        [
+          "A",
+          "H"
+        ],
+        [
+          "H",
+          "K"
+        ],
+        [
+          "B",
+          "D"
+        ],
+        [
+          "I",
+          "E"
+        ],
+        [
+          "D",
+          "G"
+        ],
+        [
+          "L",
+          "F"
+        ],
+        [
+          "J",
+          "I"
+        ]
+      ],
+      "start": "D",
+      "target": "F"
+    },
+    {
+      "id": "validation-h1-03",
+      "hops": 1,
+      "edges": [
+        [
+          "I",
+          "C"
+        ],
+        [
+          "C",
+          "F"
+        ],
+        [
+          "L",
+          "H"
+        ],
+        [
+          "K",
+          "D"
+        ],
+        [
+          "E",
+          "B"
+        ],
+        [
+          "A",
+          "J"
+        ],
+        [
+          "B",
+          "A"
+        ],
+        [
+          "F",
+          "G"
+        ],
+        [
+          "G",
+          "E"
+        ],
+        [
+          "H",
+          "I"
+        ],
+        [
+          "J",
+          "K"
+        ],
+        [
+          "D",
+          "L"
+        ]
+      ],
+      "start": "C",
+      "target": "F"
+    },
+    {
+      "id": "validation-h4-03",
+      "hops": 4,
+      "edges": [
+        [
+          "J",
+          "B"
+        ],
+        [
+          "F",
+          "C"
+        ],
+        [
+          "A",
+          "K"
+        ],
+        [
+          "L",
+          "G"
+        ],
+        [
+          "K",
+          "F"
+        ],
+        [
+          "G",
+          "J"
+        ],
+        [
+          "I",
+          "H"
+        ],
+        [
+          "C",
+          "E"
+        ],
+        [
+          "H",
+          "L"
+        ],
+        [
+          "E",
+          "I"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "start": "H",
+      "target": "B"
+    },
+    {
+      "id": "validation-h5-01",
+      "hops": 5,
+      "edges": [
+        [
+          "I",
+          "E"
+        ],
+        [
+          "K",
+          "D"
+        ],
+        [
+          "H",
+          "I"
+        ],
+        [
+          "J",
+          "K"
+        ],
+        [
+          "E",
+          "F"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "F",
+          "C"
+        ],
+        [
+          "G",
+          "L"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "H"
+        ],
+        [
+          "L",
+          "J"
+        ],
+        [
+          "C",
+          "G"
+        ]
+      ],
+      "start": "F",
+      "target": "K"
+    },
+    {
+      "id": "validation-h4-02",
+      "hops": 4,
+      "edges": [
+        [
+          "J",
+          "F"
+        ],
+        [
+          "G",
+          "B"
+        ],
+        [
+          "I",
+          "E"
+        ],
+        [
+          "C",
+          "G"
+        ],
+        [
+          "E",
+          "K"
+        ],
+        [
+          "F",
+          "L"
+        ],
+        [
+          "A",
+          "C"
+        ],
+        [
+          "H",
+          "J"
+        ],
+        [
+          "D",
+          "A"
+        ],
+        [
+          "B",
+          "I"
+        ],
+        [
+          "L",
+          "D"
+        ],
+        [
+          "K",
+          "H"
+        ]
+      ],
+      "start": "G",
+      "target": "K"
+    },
+    {
+      "id": "validation-h1-02",
+      "hops": 1,
+      "edges": [
+        [
+          "C",
+          "A"
+        ],
+        [
+          "E",
+          "I"
+        ],
+        [
+          "J",
+          "D"
+        ],
+        [
+          "L",
+          "E"
+        ],
+        [
+          "B",
+          "C"
+        ],
+        [
+          "D",
+          "H"
+        ],
+        [
+          "G",
+          "K"
+        ],
+        [
+          "H",
+          "B"
+        ],
+        [
+          "I",
+          "F"
+        ],
+        [
+          "A",
+          "G"
+        ],
+        [
+          "F",
+          "J"
+        ],
+        [
+          "K",
+          "L"
+        ]
+      ],
+      "start": "I",
+      "target": "F"
+    },
+    {
+      "id": "validation-h1-01",
+      "hops": 1,
+      "edges": [
+        [
+          "K",
+          "H"
+        ],
+        [
+          "F",
+          "C"
+        ],
+        [
+          "G",
+          "J"
+        ],
+        [
+          "J",
+          "B"
+        ],
+        [
+          "L",
+          "E"
+        ],
+        [
+          "E",
+          "K"
+        ],
+        [
+          "H",
+          "G"
+        ],
+        [
+          "D",
+          "I"
+        ],
+        [
+          "I",
+          "A"
+        ],
+        [
+          "C",
+          "D"
+        ],
+        [
+          "A",
+          "L"
+        ],
+        [
+          "B",
+          "F"
+        ]
+      ],
+      "start": "I",
+      "target": "A"
+    },
+    {
+      "id": "validation-h2-03",
+      "hops": 2,
+      "edges": [
+        [
+          "E",
+          "J"
+        ],
+        [
+          "L",
+          "K"
+        ],
+        [
+          "G",
+          "B"
+        ],
+        [
+          "D",
+          "C"
+        ],
+        [
+          "J",
+          "I"
+        ],
+        [
+          "H",
+          "G"
+        ],
+        [
+          "C",
+          "F"
+        ],
+        [
+          "K",
+          "H"
+        ],
+        [
+          "F",
+          "E"
+        ],
+        [
+          "A",
+          "L"
+        ],
+        [
+          "I",
+          "A"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "start": "A",
+      "target": "K"
+    }
+  ],
+  "looplab_cpu": null,
+  "inkling": [
+    {
+      "passes": 3,
+      "verified_layer_applications": 48,
+      "gpu_offloaded_layers": "49/49",
+      "startup_seconds": 12.552601500181481,
+      "peak_sampled_rss_mib": 13539.015625,
+      "swap_start_mib": 23751.81,
+      "swap_peak_mib": 25672.31,
+      "median_answer_seconds": 23.710905229090713,
+      "benchmark_seconds": 57.16489179083146,
+      "median_generated_tokens": 120.0,
+      "answer_status_counts": {
+        "valid": 18
+      },
+      "truncated": 0,
+      "correct": 18,
+      "count": 18,
+      "controls": [
+        {
+          "prompt": "Reply with just the capital letter H.",
+          "target": "H",
+          "content": "H",
+          "prediction": "H",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 148,
+          "wall_seconds": 5.093373624840751,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 23,
+            "prompt_ms": 1648.661,
+            "prompt_per_token_ms": 71.68091304347827,
+            "prompt_per_second": 13.950715156117601,
+            "predicted_n": 41,
+            "predicted_ms": 3422.81,
+            "predicted_per_token_ms": 85.57025,
+            "predicted_per_second": 11.68630452756653
+          },
+          "tokens": {
+            "completion_tokens": 41,
+            "prompt_tokens": 23,
+            "total_tokens": 64,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt": "Which letter follows C in the list D, C, F, B? Reply with just the letter.",
+          "target": "F",
+          "content": "F",
+          "prediction": "F",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 194,
+          "wall_seconds": 7.129963500192389,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 36,
+            "prompt_ms": 1648.896,
+            "prompt_per_token_ms": 45.80266666666667,
+            "prompt_per_second": 21.832789939450397,
+            "predicted_n": 63,
+            "predicted_ms": 5466.606,
+            "predicted_per_token_ms": 88.17106451612902,
+            "predicted_per_second": 11.341589278612727
+          },
+          "tokens": {
+            "completion_tokens": 63,
+            "prompt_tokens": 36,
+            "total_tokens": 99,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "prompt": "Follow the directed edges for exactly the given number of hops. In your final answer, reply with just the final node letter.\nEdges: A->B, B->C, C->A\nStart: A\nHops: 1",
+          "target": "B",
+          "content": "B",
+          "prediction": "B",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 168,
+          "wall_seconds": 6.988003209000453,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 66,
+            "prompt_ms": 1648.808,
+            "prompt_per_token_ms": 24.981939393939395,
+            "prompt_per_second": 40.02891786066055,
+            "predicted_n": 60,
+            "predicted_ms": 5322.522,
+            "predicted_per_token_ms": 90.2122372881356,
+            "predicted_per_second": 11.084970621070237
+          },
+          "tokens": {
+            "completion_tokens": 60,
+            "prompt_tokens": 66,
+            "total_tokens": 126,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        }
+      ],
+      "answers": [
+        {
+          "case": "validation-h2-02",
+          "hops": 2,
+          "content": "C",
+          "prediction": "C",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 227,
+          "wall_seconds": 21.3609912910033,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 1646.44,
+            "prompt_per_token_ms": 16.14156862745098,
+            "prompt_per_second": 61.95184762274968,
+            "predicted_n": 106,
+            "predicted_ms": 19667.117,
+            "predicted_per_token_ms": 187.30587619047617,
+            "predicted_per_second": 5.338860799984055
+          },
+          "tokens": {
+            "completion_tokens": 106,
+            "prompt_tokens": 102,
+            "total_tokens": 208,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h3-03",
+          "hops": 3,
+          "content": "K",
+          "prediction": "K",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 240,
+          "wall_seconds": 24.126322750002146,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 1681.948,
+            "prompt_per_token_ms": 16.489686274509804,
+            "prompt_per_second": 60.64396758996116,
+            "predicted_n": 113,
+            "predicted_ms": 20789.26,
+            "predicted_per_token_ms": 185.61839285714285,
+            "predicted_per_second": 5.387397146411176
+          },
+          "tokens": {
+            "completion_tokens": 113,
+            "prompt_tokens": 102,
+            "total_tokens": 215,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h6-02",
+          "hops": 6,
+          "content": "E",
+          "prediction": "E",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 277,
+          "wall_seconds": 30.928967792075127,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 1479.294,
+            "prompt_per_token_ms": 14.502882352941178,
+            "prompt_per_second": 68.95181079623117,
+            "predicted_n": 139,
+            "predicted_ms": 26113.466,
+            "predicted_per_token_ms": 189.22801449275363,
+            "predicted_per_second": 5.284629776836211
+          },
+          "tokens": {
+            "completion_tokens": 139,
+            "prompt_tokens": 102,
+            "total_tokens": 241,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h6-01",
+          "hops": 6,
+          "content": "A",
+          "prediction": "A",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 271,
+          "wall_seconds": 29.35357483290136,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 1479.042,
+            "prompt_per_token_ms": 14.500411764705882,
+            "prompt_per_second": 68.96355884417075,
+            "predicted_n": 133,
+            "predicted_ms": 24537.236,
+            "predicted_per_token_ms": 185.88815151515152,
+            "predicted_per_second": 5.379579020228684
+          },
+          "tokens": {
+            "completion_tokens": 133,
+            "prompt_tokens": 102,
+            "total_tokens": 235,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h6-03",
+          "hops": 6,
+          "content": "E",
+          "prediction": "E",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 360,
+          "wall_seconds": 37.19043087493628,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 2020.364,
+            "prompt_per_token_ms": 19.807490196078433,
+            "prompt_per_second": 50.485952036365724,
+            "predicted_n": 174,
+            "predicted_ms": 31832.796,
+            "predicted_per_token_ms": 184.00460115606936,
+            "predicted_per_second": 5.434646708382136
+          },
+          "tokens": {
+            "completion_tokens": 174,
+            "prompt_tokens": 102,
+            "total_tokens": 276,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h2-01",
+          "hops": 2,
+          "content": "K",
+          "prediction": "K",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 234,
+          "wall_seconds": 22.590909874998033,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 3327.859,
+            "prompt_per_token_ms": 32.62606862745098,
+            "prompt_per_second": 30.65033704853481,
+            "predicted_n": 107,
+            "predicted_ms": 19256.179,
+            "predicted_per_token_ms": 181.66206603773585,
+            "predicted_per_second": 5.504726560757459
+          },
+          "tokens": {
+            "completion_tokens": 107,
+            "prompt_tokens": 102,
+            "total_tokens": 209,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h3-01",
+          "hops": 3,
+          "content": "D",
+          "prediction": "D",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 251,
+          "wall_seconds": 25.535095082828775,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 1681.651,
+            "prompt_per_token_ms": 16.486774509803922,
+            "prompt_per_second": 60.65467805151009,
+            "predicted_n": 118,
+            "predicted_ms": 22198.473,
+            "predicted_per_token_ms": 189.7305384615385,
+            "predicted_per_second": 5.270632804337487
+          },
+          "tokens": {
+            "completion_tokens": 118,
+            "prompt_tokens": 102,
+            "total_tokens": 220,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h5-02",
+          "hops": 5,
+          "content": "I",
+          "prediction": "I",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 290,
+          "wall_seconds": 28.42580091697164,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 1645.886,
+            "prompt_per_token_ms": 16.13613725490196,
+            "prompt_per_second": 61.97270041789042,
+            "predicted_n": 133,
+            "predicted_ms": 26770.958,
+            "predicted_per_token_ms": 202.81028787878788,
+            "predicted_per_second": 4.930716338205006
+          },
+          "tokens": {
+            "completion_tokens": 133,
+            "prompt_tokens": 102,
+            "total_tokens": 235,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h5-03",
+          "hops": 5,
+          "content": "A",
+          "prediction": "A",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 300,
+          "wall_seconds": 29.801229416858405,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 989.291,
+            "prompt_per_token_ms": 9.698931372549021,
+            "prompt_per_second": 103.10414225945652,
+            "predicted_n": 148,
+            "predicted_ms": 28568.305,
+            "predicted_per_token_ms": 194.34221088435373,
+            "predicted_per_second": 5.145562538624534
+          },
+          "tokens": {
+            "completion_tokens": 148,
+            "prompt_tokens": 102,
+            "total_tokens": 250,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h3-02",
+          "hops": 3,
+          "content": "G",
+          "prediction": "G",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 266,
+          "wall_seconds": 23.67758437502198,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 740.439,
+            "prompt_per_token_ms": 7.259205882352941,
+            "prompt_per_second": 137.75611495342628,
+            "predicted_n": 118,
+            "predicted_ms": 22933.755,
+            "predicted_per_token_ms": 196.01500000000001,
+            "predicted_per_second": 5.101650383899191
+          },
+          "tokens": {
+            "completion_tokens": 118,
+            "prompt_tokens": 102,
+            "total_tokens": 220,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h4-01",
+          "hops": 4,
+          "content": "F",
+          "prediction": "F",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 305,
+          "wall_seconds": 27.533663790905848,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 733.945,
+            "prompt_per_token_ms": 7.195539215686275,
+            "prompt_per_second": 138.97499131406303,
+            "predicted_n": 143,
+            "predicted_ms": 26616.336,
+            "predicted_per_token_ms": 187.43898591549296,
+            "predicted_per_second": 5.335069410004443
+          },
+          "tokens": {
+            "completion_tokens": 143,
+            "prompt_tokens": 102,
+            "total_tokens": 245,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h1-03",
+          "hops": 1,
+          "content": "F",
+          "prediction": "F",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 234,
+          "wall_seconds": 18.97620587493293,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 750.412,
+            "prompt_per_token_ms": 7.3569803921568635,
+            "prompt_per_second": 135.92533168446133,
+            "predicted_n": 99,
+            "predicted_ms": 18006.409,
+            "predicted_per_token_ms": 183.73886734693878,
+            "predicted_per_second": 5.442506609729903
+          },
+          "tokens": {
+            "completion_tokens": 99,
+            "prompt_tokens": 102,
+            "total_tokens": 201,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h4-03",
+          "hops": 4,
+          "content": "B",
+          "prediction": "B",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 251,
+          "wall_seconds": 23.415181915974244,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 759.529,
+            "prompt_per_token_ms": 7.446362745098039,
+            "prompt_per_second": 134.29375310225154,
+            "predicted_n": 125,
+            "predicted_ms": 22497.011,
+            "predicted_per_token_ms": 181.4275080645161,
+            "predicted_per_second": 5.511843328876
+          },
+          "tokens": {
+            "completion_tokens": 125,
+            "prompt_tokens": 102,
+            "total_tokens": 227,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h5-01",
+          "hops": 5,
+          "content": "K",
+          "prediction": "K",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 263,
+          "wall_seconds": 23.744226083159447,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 761.926,
+            "prompt_per_token_ms": 7.469862745098039,
+            "prompt_per_second": 133.87126833839505,
+            "predicted_n": 133,
+            "predicted_ms": 22799.92,
+            "predicted_per_token_ms": 172.72666666666666,
+            "predicted_per_second": 5.789493998224556
+          },
+          "tokens": {
+            "completion_tokens": 133,
+            "prompt_tokens": 102,
+            "total_tokens": 235,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h4-02",
+          "hops": 4,
+          "content": "K",
+          "prediction": "K",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 257,
+          "wall_seconds": 21.584127249894664,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 734.498,
+            "prompt_per_token_ms": 7.200960784313726,
+            "prompt_per_second": 138.87035771370375,
+            "predicted_n": 122,
+            "predicted_ms": 20676.337,
+            "predicted_per_token_ms": 170.8788181818182,
+            "predicted_per_second": 5.852100398634439
+          },
+          "tokens": {
+            "completion_tokens": 122,
+            "prompt_tokens": 102,
+            "total_tokens": 224,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h1-02",
+          "hops": 1,
+          "content": "F",
+          "prediction": "F",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 170,
+          "wall_seconds": 10.49203508393839,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 709.616,
+            "prompt_per_token_ms": 6.957019607843137,
+            "prompt_per_second": 143.73971274604855,
+            "predicted_n": 53,
+            "predicted_ms": 9637.924,
+            "predicted_per_token_ms": 185.34469230769233,
+            "predicted_per_second": 5.395352775141202
+          },
+          "tokens": {
+            "completion_tokens": 53,
+            "prompt_tokens": 102,
+            "total_tokens": 155,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h1-01",
+          "hops": 1,
+          "content": "A",
+          "prediction": "A",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 285,
+          "wall_seconds": 12.535935041029006,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 758.231,
+            "prompt_per_token_ms": 7.433637254901961,
+            "prompt_per_second": 134.52364780653917,
+            "predicted_n": 111,
+            "predicted_ms": 11586.596,
+            "predicted_per_token_ms": 105.3326909090909,
+            "predicted_per_second": 9.493728787989156
+          },
+          "tokens": {
+            "completion_tokens": 111,
+            "prompt_tokens": 102,
+            "total_tokens": 213,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "case": "validation-h2-03",
+          "hops": 2,
+          "content": "K",
+          "prediction": "K",
+          "answer_status": "valid",
+          "finish_reason": "stop",
+          "truncated": false,
+          "correct": true,
+          "reasoning_chars": 227,
+          "wall_seconds": 10.893584625096992,
+          "server_timings": {
+            "cache_n": 0,
+            "prompt_n": 102,
+            "prompt_ms": 750.222,
+            "prompt_per_token_ms": 7.355117647058823,
+            "prompt_per_second": 135.95975591225,
+            "predicted_n": 106,
+            "predicted_ms": 9960.889,
+            "predicted_per_token_ms": 94.86560952380951,
+            "predicted_per_second": 10.541227796033064
+          },
+          "tokens": {
+            "completion_tokens": 106,
+            "prompt_tokens": 102,
+            "total_tokens": 208,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
